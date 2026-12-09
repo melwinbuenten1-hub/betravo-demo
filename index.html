@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+  <meta name="robots" content="noindex, nofollow">
+  <!--
+    If you are serving your web app in a path other than the root, change the
+    href value below to reflect the base path you are serving from.
+
+    The path provided below has to start and end with a slash "/" in order for
+    it to work correctly.
+
+    For more details:
+    * https://developer.mozilla.org/en-US/docs/Web/HTML/Element/base
+
+    This is a placeholder for base href that will be replaced by the value of
+    the `--base-href` argument provided to `flutter build`.
+  -->
+  <base href="/betravo-demo/">
+
+  <meta charset="UTF-8">
+  <meta content="IE=Edge" http-equiv="X-UA-Compatible">
+  <meta name="description" content="Angebote, Rechnungen und E-Rechnungen für Handwerksbetriebe.">
+
+  <!--
+    Uncomment the tag below to lay the app out underneath the parts of the
+    screen that the device obstructs, such as a display cutout, the rounded
+    corners of the screen, or a home indicator.
+
+    Without it, the browser keeps the app clear of them, and `SafeArea` and
+    `MediaQuery.paddingOf` report no padding. With it, the app covers the whole
+    screen, and it is up to the app to keep its own content out of the way,
+    which is what `SafeArea` is for.
+  -->
+  <!-- <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover"> -->
+
+  <!-- Als App installierbar (Startbildschirm, ohne Store) -->
+  <meta name="theme-color" content="#02172A">
+  <meta name="application-name" content="betravo">
+  <meta name="mobile-web-app-capable" content="yes">
+  <!-- iPhone/iPad: „Teilen → Zum Home-Bildschirm“ -->
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-status-bar-style" content="black">
+  <meta name="apple-mobile-web-app-title" content="betravo">
+  <link rel="apple-touch-icon" sizes="180x180" href="icons/apple-touch-icon.png">
+
+  <!-- Favicon -->
+  <link rel="icon" type="image/png" href="favicon.png"/>
+
+  <title>betravo</title>
+  <link rel="manifest" href="manifest.json">
+</head>
+<body>
+  <!--
+    You can customize the "flutter_bootstrap.js" script.
+    This is useful to provide a custom configuration to the Flutter loader
+    or to give the user feedback during the initialization process.
+
+    For more details:
+    * https://docs.flutter.dev/platform-integration/web/initialization
+  -->
+  <!--
+    App installieren: Das Angebot des Browsers kommt oft, bevor Flutter
+    geladen ist. Darum hier auffangen und für die App bereithalten
+    (lib/utils/installieren/installieren_web.dart).
+  -->
+  <script>
+    (function () {
+      var ua = navigator.userAgent || '';
+      var iphone = /iPhone|iPad|iPod/.test(ua) ||
+        (navigator.platform === 'MacIntel' && navigator.maxTouchPoints > 1);
+      var b = {
+        angebot: null,
+        angeboten: false,
+        installiert: false,
+        iphone: iphone,
+        eigenesFenster:
+          window.matchMedia('(display-mode: standalone)').matches ||
+          navigator.standalone === true,
+        beiAenderung: null,
+        starten: function () {
+          if (!b.angebot) return Promise.resolve('fehlt');
+          var a = b.angebot;
+          a.prompt();
+          return a.userChoice.then(function (w) {
+            b.angebot = null;
+            b.angeboten = false;
+            if (b.beiAenderung) b.beiAenderung();
+            return w.outcome;
+          });
+        }
+      };
+      window.betravoInstall = b;
+      window.addEventListener('beforeinstallprompt', function (e) {
+        e.preventDefault();
+        b.angebot = e;
+        b.angeboten = true;
+        if (b.beiAenderung) b.beiAenderung();
+      });
+      window.addEventListener('appinstalled', function () {
+        b.angebot = null;
+        b.angeboten = false;
+        b.installiert = true;
+        if (b.beiAenderung) b.beiAenderung();
+      });
+    })();
+  </script>
+  <script src="flutter_bootstrap.js" async></script>
+</body>
+</html>
