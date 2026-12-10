@@ -152167,9 +152167,11 @@ A.aZq.prototype={
 $1(a){return a.gpj()},
 $S:87}
 A.aZB.prototype={
-$2(a,b){var s=null,r=this.a,q=r.e,p=q.a,o=p.aC3(q.b)
+$2(a,b){var s=null,r=this.a,q=r.e,p=q.a,o=p.c
+if(p.e===0)q=o
+else{p=p.aC3(q.b)
 q=q.b===B.uB&&q.a.e!==0?" (Jahresabo)":""
-return A.bY(!1,B.S,s,s,!0,s,s,!0,s,B.cmQ,B.awu,s,s,s,s,new A.aZA(r,a),!1,s,s,s,s,s,B.cg9,s,A.e("Tarif "+(p.c+" \xb7 "+o+q),s,s,s,s,s,s,s,s,s),s,s,B.fK,s)},
+q=o+" \xb7 "+p+q}return A.bY(!1,B.S,s,s,!0,s,s,!0,s,B.cmQ,B.awu,s,s,s,s,new A.aZA(r,a),!1,s,s,s,s,s,B.cg9,s,A.e("Tarif "+q,s,s,s,s,s,s,s,s,s),s,s,B.fK,s)},
 $S:297}
 A.aZA.prototype={
 $0(){return A.ai(this.b,!1).bS(A.bJ(new A.aZu(this.a),!1,null,t.z))},
