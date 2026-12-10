@@ -139911,8 +139911,10 @@ glB(){return!0},
 gae5(){var s=this.Q
 return A.bH(new A.bf(s,A.H(s).i("bf<1>")),t.Tf)},
 a_j(){var s,r,q,p=this,o=A.cvS(p.a),n=p.z
-if(o<=n)return
-s=o-n
+if(o===n)return
+if(o<n){p.x=Math.min(p.x,o)
+p.z=o
+return}s=o-n
 p.x+=s
 n=p.ga54()
 r=p.z
