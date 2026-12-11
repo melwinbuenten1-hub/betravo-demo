@@ -89,17 +89,18 @@ self.addEventListener('message', (e) => {
   }));
 });
 
-// Mitteilungen (Web Push, SQL 67): Die Nachricht vom Server ist leer;
+// Mitteilungen (Web Push, SQL 67, 83): Die Nachricht vom Server ist leer
+// (Einsatzplan oder Baustellen-Chat; das Gerät weiß nicht, welches);
 // der Text steht hier, in der Sprache des Geräts. Kein Kunde, kein Ort.
 const PUSH_TEXTE = {
-  de: ['betravo', 'Dein Einsatzplan hat sich geändert.'],
-  en: ['betravo', 'Your schedule has changed.'],
-  tr: ['betravo', 'İş planın değişti.'],
-  pl: ['betravo', 'Twój plan pracy się zmienił.'],
-  ro: ['betravo', 'Planul tău de lucru s-a schimbat.'],
-  ru: ['betravo', 'Ваш план работ изменился.'],
-  uk: ['betravo', 'Ваш план робіт змінився.'],
-  ar: ['betravo', 'تغيّر جدول عملك.'],
+  de: ['betravo', 'Neues im Einsatzplan oder im Baustellen-Chat.'],
+  en: ['betravo', 'News in your schedule or site chat.'],
+  tr: ['betravo', 'İş planında veya şantiye sohbetinde yenilik var.'],
+  pl: ['betravo', 'Nowości w planie pracy lub na czacie budowy.'],
+  ro: ['betravo', 'Noutăți în planul de lucru sau în chatul de șantier.'],
+  ru: ['betravo', 'Новое в плане работ или в чате объекта.'],
+  uk: ['betravo', 'Нове в плані робіт або в чаті об\'єкта.'],
+  ar: ['betravo', 'جديد في جدول العمل أو في محادثة الموقع.'],
 };
 
 self.addEventListener('push', (e) => {
