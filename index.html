@@ -56,6 +56,11 @@
       background: #F5F7FA; transition: opacity .2s; z-index: 10; }
     /* Groß genug, dass man die Marke beim Laden sofort erkennt. */
     #lade img { width: min(60vw, 260px); height: auto; }
+    /* Handy: oben, an derselben Stelle wie danach auf der Anmeldeseite. */
+    @media (max-width: 599px) {
+      #lade { justify-content: flex-start; padding-top: 9vh; box-sizing: border-box; }
+      #lade img { width: 57vw; }
+    }
     #lade .spur { width: min(40vw, 180px); height: 4px; border-radius: 2px;
       background: #E2E6EC; overflow: hidden; }
     #lade .spur::after { content: ""; display: block; width: 40%; height: 100%;
