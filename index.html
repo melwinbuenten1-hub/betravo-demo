@@ -54,8 +54,9 @@
     #lade { position: fixed; inset: 0; display: flex; flex-direction: column;
       align-items: center; justify-content: center; gap: 20px;
       background: #F5F7FA; transition: opacity .2s; z-index: 10; }
-    #lade img { width: 56px; height: 56px; border-radius: 14px; }
-    #lade .spur { width: 120px; height: 3px; border-radius: 2px;
+    /* Groß genug, dass man die Marke beim Laden sofort erkennt. */
+    #lade img { width: min(60vw, 260px); height: auto; }
+    #lade .spur { width: min(40vw, 180px); height: 4px; border-radius: 2px;
       background: #E2E6EC; overflow: hidden; }
     #lade .spur::after { content: ""; display: block; width: 40%; height: 100%;
       border-radius: 2px; background: #1A5CFF; animation: lade 1.2s ease-in-out infinite; }
@@ -119,7 +120,7 @@
     })();
   </script>
   <div id="lade" role="progressbar" aria-label="betravo wird geladen">
-    <img src="icons/apple-touch-icon.png" alt="">
+    <img src="icons/logo-laden.png" alt="betravo" width="260" height="260">
     <div class="spur"></div>
   </div>
   <script>
