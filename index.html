@@ -48,6 +48,20 @@
 
   <title>betravo</title>
   <link rel="manifest" href="manifest.json">
+  <!-- Ladeanzeige, bis die App ihr erstes Bild zeigt (statt weißer Seite,
+       gerade bei langsamem Netz auf der Baustelle). -->
+  <style>
+    #lade { position: fixed; inset: 0; display: flex; flex-direction: column;
+      align-items: center; justify-content: center; gap: 20px;
+      background: #F5F7FA; transition: opacity .2s; z-index: 10; }
+    #lade img { width: 56px; height: 56px; border-radius: 14px; }
+    #lade .spur { width: 120px; height: 3px; border-radius: 2px;
+      background: #E2E6EC; overflow: hidden; }
+    #lade .spur::after { content: ""; display: block; width: 40%; height: 100%;
+      border-radius: 2px; background: #1A5CFF; animation: lade 1.2s ease-in-out infinite; }
+    @keyframes lade { from { transform: translateX(-100%); } to { transform: translateX(250%); } }
+    @media (prefers-reduced-motion: reduce) { #lade .spur::after { animation: none; width: 100%; } }
+  </style>
 </head>
 <body>
   <!--
@@ -101,6 +115,49 @@
         b.angeboten = false;
         b.installiert = true;
         if (b.beiAenderung) b.beiAenderung();
+      });
+    })();
+  </script>
+  <div id="lade" role="progressbar" aria-label="betravo wird geladen">
+    <img src="icons/apple-touch-icon.png" alt="">
+    <div class="spur"></div>
+  </div>
+  <script>
+    window.addEventListener('flutter-first-frame', function () {
+      var l = document.getElementById('lade');
+      if (!l) return;
+      l.style.opacity = '0';
+      setTimeout(function () { l.remove(); }, 250);
+    });
+  </script>
+  <script>
+    // Ohne Netz starten (web/betravo_offline.js): speichert nur die Dateien
+    // der App, keine Daten. Nur über https (nicht beim Entwickeln), zum
+    // Ausprobieren lokal mit ?offline=1.
+    (function () {
+      if (!('serviceWorker' in navigator)) return;
+      if (location.protocol !== 'https:' &&
+          location.search.indexOf('offline=1') < 0) return;
+      var erstesBild = false;
+      var melden = null;
+      window.addEventListener('flutter-first-frame', function () {
+        erstesBild = true;
+        if (melden) melden();
+      });
+      window.addEventListener('load', function () {
+        navigator.serviceWorker.register('betravo_offline.js').then(function () {
+          return navigator.serviceWorker.ready;
+        }).then(function (reg) {
+          melden = function () {
+            setTimeout(function () {
+              var dateien = performance.getEntriesByType('resource')
+                .map(function (r) { return r.name; });
+              dateien.push(location.href);
+              if (reg.active) reg.active.postMessage({ betravoDateien: dateien });
+            }, 3000);
+          };
+          if (erstesBild) melden();
+        }).catch(function () {});
       });
     })();
   </script>
