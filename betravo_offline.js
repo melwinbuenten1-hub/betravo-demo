@@ -88,3 +88,40 @@ self.addEventListener('message', (e) => {
     }
   }));
 });
+
+// Mitteilungen (Web Push, SQL 67): Die Nachricht vom Server ist leer;
+// der Text steht hier, in der Sprache des Geräts. Kein Kunde, kein Ort.
+const PUSH_TEXTE = {
+  de: ['betravo', 'Dein Einsatzplan hat sich geändert.'],
+  en: ['betravo', 'Your schedule has changed.'],
+  tr: ['betravo', 'İş planın değişti.'],
+  pl: ['betravo', 'Twój plan pracy się zmienił.'],
+  ro: ['betravo', 'Planul tău de lucru s-a schimbat.'],
+  ru: ['betravo', 'Ваш план работ изменился.'],
+  uk: ['betravo', 'Ваш план робіт змінився.'],
+  ar: ['betravo', 'تغيّر جدول عملك.'],
+};
+
+self.addEventListener('push', (e) => {
+  const sprache = (self.navigator.language || 'de').slice(0, 2);
+  const [titel, text] = PUSH_TEXTE[sprache] || PUSH_TEXTE.de;
+  e.waitUntil(self.registration.showNotification(titel, {
+    body: text,
+    icon: 'icons/Icon-192.png',
+    badge: 'icons/Icon-192.png',
+    tag: 'betravo-einsatzplan',
+    // Gleiche Mitteilung ersetzt die alte still: kein Dauerklingeln.
+    renotify: false,
+  }));
+});
+
+self.addEventListener('notificationclick', (e) => {
+  e.notification.close();
+  e.waitUntil((async () => {
+    const offen = await self.clients.matchAll({ type: 'window', includeUncontrolled: true });
+    for (const c of offen) {
+      if (new URL(c.url).origin === self.location.origin) return c.focus();
+    }
+    return self.clients.openWindow('./');
+  })());
+});

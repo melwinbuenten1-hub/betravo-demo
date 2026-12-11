@@ -131,6 +131,69 @@
     });
   </script>
   <script>
+    // Mitteilungen aufs Handy (Web Push, SQL 67). Die App ruft das über
+    // lib/data/push_web.dart. Der Push-Dienst des Browsers bekommt keine
+    // Inhalte: die Mitteilung ist leer, den Text zeigt das Gerät selbst.
+    window.betravoPush = {
+      moeglich: function () {
+        return 'serviceWorker' in navigator && 'PushManager' in window &&
+          'Notification' in window && window.isSecureContext;
+      },
+      _reg: function () {
+        return navigator.serviceWorker.getRegistration().then(function (r) {
+          return r || navigator.serviceWorker.register('betravo_offline.js');
+        }).then(function () { return navigator.serviceWorker.ready; });
+      },
+      // 'an', 'aus', 'gesperrt' oder 'nicht' (Browser kann es nicht).
+      status: function () {
+        if (!window.betravoPush.moeglich()) return Promise.resolve('nicht');
+        if (Notification.permission === 'denied') return Promise.resolve('gesperrt');
+        return navigator.serviceWorker.getRegistration().then(function (r) {
+          if (!r) return 'aus';
+          return r.pushManager.getSubscription().then(function (a) {
+            return a ? 'an' : 'aus';
+          });
+        });
+      },
+      // Gibt die Adresse beim Push-Dienst zurück (oder '' bei Nein).
+      anmelden: function (schluessel) {
+        var roh = atob(schluessel.replace(/-/g, '+').replace(/_/g, '/') +
+          '='.repeat((4 - schluessel.length % 4) % 4));
+        var key = new Uint8Array(roh.length);
+        for (var i = 0; i < roh.length; i++) key[i] = roh.charCodeAt(i);
+        return Notification.requestPermission().then(function (erlaubt) {
+          if (erlaubt !== 'granted') return '';
+          return window.betravoPush._reg().then(function (reg) {
+            return reg.pushManager.subscribe({
+              userVisibleOnly: true, applicationServerKey: key,
+            });
+          }).then(function (a) { return a.endpoint; });
+        });
+      },
+      // Jetzige Adresse ('' wenn keine), ohne etwas zu ändern.
+      adresse: function () {
+        if (!window.betravoPush.moeglich()) return Promise.resolve('');
+        return navigator.serviceWorker.getRegistration().then(function (r) {
+          if (!r) return '';
+          return r.pushManager.getSubscription().then(function (a) {
+            return a ? a.endpoint : '';
+          });
+        });
+      },
+      // Gibt die bisherige Adresse zurück ('' wenn keine).
+      abmelden: function () {
+        return navigator.serviceWorker.getRegistration().then(function (r) {
+          if (!r) return '';
+          return r.pushManager.getSubscription().then(function (a) {
+            if (!a) return '';
+            var e = a.endpoint;
+            return a.unsubscribe().then(function () { return e; });
+          });
+        });
+      },
+    };
+  </script>
+  <script>
     // Ohne Netz starten (web/betravo_offline.js): speichert nur die Dateien
     // der App, keine Daten. Nur über https (nicht beim Entwickeln), zum
     // Ausprobieren lokal mit ?offline=1.
