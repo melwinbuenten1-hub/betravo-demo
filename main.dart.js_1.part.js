@@ -163,7 +163,7 @@ _.d=e
 _.e=f
 _.f=g
 _.a=h},
-l1:function l1(d,e,f){this.c=d
+l0:function l0(d,e,f){this.c=d
 this.d=e
 this.a=f},
 FI:function FI(d,e){this.a=d
@@ -1188,7 +1188,7 @@ rF(d,e){var w,v=B.uB(A.h(d==null?"":d))
 if(v==null)w="\u2013"
 else{w=C.j.aO(v,e)
 w=A.S(w,".",",")+" \u20ac"}return w},
-kR(d){var w,v=A.dd(A.h(d==null?"":d))
+ls(d){var w,v=A.dd(A.h(d==null?"":d))
 if(v==null)return null
 w=new B.cwH()
 return A.h(w.$1(A.ag(v)))+"."+A.h(w.$1(A.W(v)))+"."+A.T(v)},
@@ -1664,10 +1664,10 @@ B.RQ.prototype={
 aYZ(){return this.q(new B.c3n(this))},
 u(d){var w=this,v=w.d
 if(v===$)v=w.d=w.a.dS()
-return A.l4(new B.c3o(w),v,w.$ti.c)}}
+return A.l3(new B.c3o(w),v,w.$ti.c)}}
 B.AR.prototype={
 u(d){var w=null,v=$.u?C.fo:C.fm,u=this.d
-u=u==null?w:A.aZ(!1,D.cuS,w,w,!0,w,w,w,u,w,w)
+u=u==null?w:A.aZ(!1,D.cuT,w,w,!0,w,w,w,u,w,w)
 return new B.ir(this.c,w,v,C.oa,u,w)}}
 B.ir.prototype={
 u(d){var w,v,u,t,s,r=this,q=null,p=r.e
@@ -1697,7 +1697,7 @@ if(w!=null)s.push(new A.P(C.fX,A.c(w,t,t,t,t,t,A.Y(t,t,$.u?C.w:C.x,t,t,t,t,t,t,t
 s.push(C.W)
 s.push(u.f)
 return new A.P(D.awT,new A.my(A.dk(!1,C.am,!0,t,A.X(s,C.a6,t,C.p,C.t,0,C.v),C.C,t,0,t,t,t,t,t,C.e0),C.Oj,t),t)}}
-B.l1.prototype={
+B.l0.prototype={
 u(d){var w,v,u,t,s=null
 switch(this.d.a){case 1:w=$.u
 v=w?C.lE:C.lF
@@ -1984,10 +1984,10 @@ if(n.e.length===0)w.push(A.c("Noch kein Gespr\xe4ch. Frag zum Beispiel: \u201eWa
 for(v=n.e,u=v.length,t=0;t<v.length;v.length===u||(0,A.t)(v),++t)w.push(new B.aF6(v[t],m))
 if(n.r)w.push(D.caN)
 w.push(C.Q)
-v=A.at(A.aV(m,C.X,!1,m,!0,C.u,m,A.aX(),n.d,m,m,m,m,m,2,D.aK6,C.I,!0,m,m,!0,!n.r,!1,m,C.a2,m,m,m,D.cIW,m,m,m,m,m,6,1,m,!1,"\u2022",m,m,m,new B.c0O(n),m,!1,m,m,!1,m,!0,m,C.a1,m,m,m,m,m,m,m,m,m,m,m,m,!0,C.T,m,C.Y,m,m,m,m),1)
-w.push(A.aa(A.a([v,C.bf,A.bV(C.K2,D.cJ4,n.r?m:n.gaZf(),m)],k),C.eH,m,C.p,C.t,0,m))
+v=A.at(A.aV(m,C.X,!1,m,!0,C.u,m,A.aX(),n.d,m,m,m,m,m,2,D.aK6,C.I,!0,m,m,!0,!n.r,!1,m,C.a2,m,m,m,D.cIX,m,m,m,m,m,6,1,m,!1,"\u2022",m,m,m,new B.c0O(n),m,!1,m,m,!1,m,!0,m,C.a1,m,m,m,m,m,m,m,m,m,m,m,m,!0,C.T,m,C.Y,m,m,m,m),1)
+w.push(A.aa(A.a([v,C.bf,A.bV(C.K2,D.cJ5,n.r?m:n.gaZf(),m)],k),C.eH,m,C.p,C.t,0,m))
 j.push(new B.cw("Gespr\xe4ch mit JARVIS","JARVIS antwortet mit Claude \xfcber die API (eigener Schl\xfcssel, Budget-Manager). Er zieht bei Bedarf Abteilungen hinzu und legt Entscheidungskarten an. Diktieren geht \xfcber die Diktierfunktion deines Ger\xe4ts.",C.bi,A.X(w,C.a6,m,C.p,C.t,0,C.v),m))
-w=A.a([A.fk(D.cyO,D.cIT,new B.c0P(n,d),m)],k)
+w=A.a([A.fk(D.cyP,D.cIU,new B.c0P(n,d),m)],k)
 v=A.a([],x.t)
 for(u=i.length,t=0;t<i.length;i.length===u||(0,A.t)(i),++t){s=i[t]
 r=A.c(A.h(s.h(0,"titel")),m,m,m,m,m,m,m,m,m)
@@ -1999,7 +1999,7 @@ else p=o
 p=A.c(p,m,m,m,m,m,m,m,m,m)
 o=D.rP.h(0,A.h(s.h(0,l)))
 if(o==null)o=A.h(s.h(0,l))
-o=A.a([r,q,p,new B.l1(o,B.cue(A.h(s.h(0,l))),m),A.c(B.ia(s.h(0,"erstellt")),m,m,m,m,m,m,m,m,m)],k)
+o=A.a([r,q,p,new B.l0(o,B.cue(A.h(s.h(0,l))),m),A.c(B.ia(s.h(0,"erstellt")),m,m,m,m,m,m,m,m,m)],k)
 if(!J.e(s.h(0,"art"),"entwicklung"))o.push(A.aZ(!1,C.bm,m,m,!0,m,m,m,new B.c0Q(n,d,s),m,m))
 else o.push(C.bd)
 v.push(o)}j.push(new B.cw("Bearbeitungsstatus","Auftr\xe4ge arbeitet der Server alle 10 Minuten ab (h\xf6chstens zwei Schritte je Lauf, damit nichts gesammelt auf einmal l\xe4uft).",w,new B.f5(D.bDT,v,m,"Keine laufenden Auftr\xe4ge.",m),m))
@@ -2065,7 +2065,7 @@ v=A.h(o.h(0,p))
 u=J.e(o.h(0,p),"dringend")||J.e(o.h(0,p),"hoch")?D.lP:D.nP
 t=B.d_t(o.h(0,"abteilung"))
 s=x.p
-t=A.aa(A.a([new B.l1(l,w,r),C.dQ,new B.l1(v,u,r),C.eV,A.c(t,r,r,r,r,r,A.Y(r,r,$.u?C.w:C.x,r,r,r,r,r,r,r,r,13,r,r,r,r,r,!0,r,r,r,r,r,r,r,r),r,r,r)],s),C.A,r,C.p,C.t,0,r)
+t=A.aa(A.a([new B.l0(l,w,r),C.dQ,new B.l0(v,u,r),C.eV,A.c(t,r,r,r,r,r,A.Y(r,r,$.u?C.w:C.x,r,r,r,r,r,r,r,r,13,r,r,r,r,r,!0,r,r,r,r,r,r,r,r),r,r,r)],s),C.A,r,C.p,C.t,0,r)
 u=A.c(A.h(o.h(0,"titel")),r,r,r,r,r,C.hK,r,r,r)
 v=o.h(0,"nutzen")
 l=A.h(v==null?"\u2013":v)
@@ -2114,7 +2114,7 @@ o=v.h(0,r)
 if(C.h.A(A.h(o==null?"":o)).length!==0)q.push(new A.P(C.ed,A.X(A.a([A.c(s.b,h,h,h,h,h,C.aI,h,h,h),A.c(A.h(v.h(0,r)),h,h,h,h,h,h,h,h,h)],p),C.O,h,C.p,C.t,0,C.v),h))}t=e.h(0,"details")
 if(A.h(t==null?"":t).length!==0)q.push(A.aZ(!1,A.c(i.y?"Weiterf\xfchrende Analyse ausblenden":"Weiterf\xfchrende Analyse, Quellen und Berechnungen",h,h,h,h,h,h,h,h,h),h,h,!0,h,h,h,new B.bSO(i),h,h))
 if(i.y)q.push(new B.x7(A.h(e.h(0,"details")),h))
-if(i.z.length!==0){t=A.a([C.iJ,D.cxk],p)
+if(i.z.length!==0){t=A.a([C.iJ,D.cxl],p)
 for(s=i.z,r=s.length,n=0;n<s.length;s.length===r||(0,A.t)(s),++n){m=s[n]
 o=B.ia(m.h(0,"zeit"))
 l=A.h(m.h(0,g))
@@ -2124,20 +2124,20 @@ j=A.h(m.h(0,f)).length===0?"":": "+A.h(m.h(0,f))
 t.push(A.c(o+" \xb7 V"+l+" \xb7 "+k+j,h,h,h,h,h,h,h,h,h))}C.e.B(q,t)}if(u){t=i.d
 s=A.a([],x.I)
 for(r=D.HC.gfk(),r=r.gT(r),o=x.r;r.p();){l=r.gG()
-s.push(new A.bX(l.a,A.c(l.b,h,h,h,h,h,h,h,h,h),C.aL,h,o))}t=A.a([C.iJ,A.t5(D.aKk,h,t,!1,s,D.cHH,new B.bSP(i),w)],p)
+s.push(new A.bX(l.a,A.c(l.b,h,h,h,h,h,h,h,h,h),C.aL,h,o))}t=A.a([C.iJ,A.t5(D.aKk,h,t,!1,s,D.cHI,new B.bSP(i),w)],p)
 if(i.d==="teilweise")t.push(A.aV(h,C.X,!1,h,!0,C.u,h,A.aX(),i.r,h,h,h,h,h,2,D.aJ2,C.I,!0,h,h,!0,h,!1,h,C.a2,h,h,h,h,h,h,h,h,h,1,h,h,!1,"\u2022",h,h,h,h,h,!1,h,h,!1,h,!0,h,C.a1,h,h,h,h,h,h,h,h,h,h,h,h,!0,C.T,h,C.Y,h,h,h,h))
 if(i.d==="bedingt")t.push(A.aV(h,C.X,!1,h,!0,C.u,h,A.aX(),i.w,h,h,h,h,h,2,D.aJc,C.I,!0,h,h,!0,h,!1,h,C.a2,h,h,h,h,h,h,h,h,h,1,h,h,!1,"\u2022",h,h,h,h,h,!1,h,h,!1,h,!0,h,C.a1,h,h,h,h,h,h,h,h,h,h,h,h,!0,C.T,h,C.Y,h,h,h,h))
 if(i.d==="budget")t.push(A.aV(h,C.X,!1,h,!0,C.u,h,A.aX(),i.x,h,h,h,h,h,2,D.aJ4,C.I,!0,h,h,!0,h,!1,h,C.a2,h,h,h,h,h,C.cj,h,h,h,1,h,h,!1,"\u2022",h,h,h,h,h,!1,h,h,!1,h,!0,h,C.a1,h,h,h,h,h,h,h,h,h,h,h,h,!0,C.T,h,C.Y,h,h,h,h))
 if(i.d==="prioritaet"){s=i.e
 r=x.h
 r=A.G(new A.af(D.bUb,new B.bSQ(),r),r.i("ay.E"))
-t.push(A.t5(D.aK2,h,s,!1,r,h,new B.bSR(i),w))}t.push(A.aV(h,C.X,!1,h,!0,C.u,h,A.aX(),i.f,h,h,h,h,h,2,D.aJW,C.I,!0,h,h,!0,h,!1,h,C.a2,h,h,h,D.cHI,h,h,h,h,h,5,2,h,!1,"\u2022",h,h,h,h,h,!1,h,h,!1,h,!0,h,C.a1,h,h,h,h,h,h,h,h,h,h,h,h,!0,C.T,h,C.Y,h,h,h,h))
+t.push(A.t5(D.aK2,h,s,!1,r,h,new B.bSR(i),w))}t.push(A.aV(h,C.X,!1,h,!0,C.u,h,A.aX(),i.f,h,h,h,h,h,2,D.aJW,C.I,!0,h,h,!0,h,!1,h,C.a2,h,h,h,D.cHJ,h,h,h,h,h,5,2,h,!1,"\u2022",h,h,h,h,h,!1,h,h,!1,h,!0,h,C.a1,h,h,h,h,h,h,h,h,h,h,h,h,!0,C.T,h,C.Y,h,h,h,h))
 t.push(C.Q)
 w=A.h(e.h(0,g))
 t.push(A.c("Die Freigabe gilt nur f\xfcr Version "+w+". Wird die Vorlage \xfcberarbeitet, ist eine neue Freigabe n\xf6tig.",h,h,h,h,h,A.Y(h,h,$.u?C.w:C.x,h,h,h,h,h,h,h,h,13,h,h,h,h,h,!0,h,h,h,h,h,h,h,h),h,h,h))
 C.e.B(q,t)}w=A.e1(A.X(q,C.a6,h,C.p,C.t,0,C.v),h,C.I,h,h,h,h,C.aD)
 p=A.a([A.aZ(!1,C.jX,h,h,!0,h,h,h,new B.bSS(a0),h,h)],p)
-if(u)p.push(A.bV(D.cvd,D.cHJ,i.gb4x(),h))
+if(u)p.push(A.bV(D.cve,D.cHK,i.gb4x(),h))
 return A.cr(p,new A.au(760,h,w,h),h,h,h,d)}}
 B.aeI.prototype={
 Lv(d,e){return this.aYG(d,e)},
@@ -2179,7 +2179,7 @@ v=A.c(A.h(w.h(0,"titel")),n,n,n,n,n,n,n,n,n)
 u=x.p
 t=A.a([],u)
 s=w.h(0,m)
-if(A.h(s==null?"":s).length!==0)C.e.B(t,A.a([D.czL,new B.x7(A.h(w.h(0,m)),n),C.iJ],u))
+if(A.h(s==null?"":s).length!==0)C.e.B(t,A.a([D.czM,new B.x7(A.h(w.h(0,m)),n),C.iJ],u))
 for(w=l.length,r=0;s=l.length,r<s;l.length===w||(0,A.t)(l),++r){q=l[r]
 s=q.h(0,"abteilung")
 p=D.kR.h(0,A.h(s))
@@ -2233,7 +2233,7 @@ u(d){return new B.eM(this.gaZg(),new B.byf(this),null,x.dE)}}
 B.am8.prototype={
 u(d){var w,v=null,u=this.c,t=u.e.$1(this.d),s=$.u,r=A.f3(s?C.ar:C.aq,1),q=$.f2(),p=x.p,o=A.a([A.aa(A.a([A.at(A.c(u.b,v,v,v,v,v,A.Y(v,v,s?C.w:C.x,v,v,v,v,v,v,v,v,13,v,v,v,v,v,!0,v,v,v,v,v,v,v,v),v,v,v),1),A.bT(v,v,v,C.Qp,18,v,new B.b7N(this,d,t),v,v,v,"Definition",C.fd)],p),C.A,v,C.p,C.t,0,v)],p)
 s=t.c
-if(s==null){s=A.a([A.c(t.a,v,v,v,v,v,D.crc,v,v,v)],p)
+if(s==null){s=A.a([A.c(t.a,v,v,v,v,v,D.crd,v,v,v)],p)
 w=t.b
 if(w.length!==0)C.e.B(s,A.a([C.cF,A.c(w,v,v,v,v,v,A.Y(v,v,$.u?C.w:C.x,v,v,v,v,v,v,v,v,13,v,v,v,v,v,!0,v,v,v,v,v,v,v,v),v,v,v)],p))
 C.e.B(o,s)}else{w=A.c("Keine Daten",v,v,v,v,v,A.Y(v,v,$.u?C.v_:C.uW,v,v,v,v,v,v,v,v,16,v,v,C.a3,v,v,!0,v,v,v,v,v,v,v,v),v,v,v)
@@ -2280,9 +2280,9 @@ t=A.a([],u)
 if(J.e(m.gey().h(0,"ist_test"),!0))t.push(D.aDg)
 if(J.e(m.gey().h(0,k),!0)){s=$.u?C.fo:C.fm
 t.push(new B.ir("Gesperrt: "+A.h(m.gey().h(0,"gesperrt_grund")),l,s,D.Pz,l,l))}t.push(A.hd(new B.c2v(m,j)))
-s=A.cl(!1,l,l,D.aGF,l,l,l,D.czY,l,l,l,new B.c2w(m,d),l,l)
-r=A.cl(!1,l,l,C.QA,l,l,l,D.cAC,l,l,l,new B.c2x(m,d),l,l)
-q=A.cl(!1,l,l,D.aHg,l,l,l,D.cxZ,l,l,l,new B.c2y(m,d),l,l)
+s=A.cl(!1,l,l,D.aGF,l,l,l,D.czZ,l,l,l,new B.c2w(m,d),l,l)
+r=A.cl(!1,l,l,C.QA,l,l,l,D.cAD,l,l,l,new B.c2x(m,d),l,l)
+q=A.cl(!1,l,l,D.aHg,l,l,l,D.cy_,l,l,l,new B.c2y(m,d),l,l)
 p=A.qF(l,l,l,l,l,l,l,l,l,$.u?C.aw:C.av,l,l,l,l,l,l,l,l,l,l)
 o=A.b7(J.e(m.gey().h(0,k),!0)?D.aDV:D.Pz,l,l,l,18)
 t.push(new B.cw("Eingriffe","Jeder Eingriff braucht einen Grund und steht im Protokoll.",C.bi,A.cd(C.a_,A.a([s,r,q,A.cl(!1,l,l,o,l,l,l,A.c(J.e(m.gey().h(0,k),!0)?"Entsperren":"Sperren",l,l,l,l,l,l,l,l,l),l,l,l,new B.c2z(m,d),l,p)],u),C.aN,l,C.a_,8,8),l))
@@ -2296,13 +2296,13 @@ U(){return new B.aM1()}}
 B.aM1.prototype={
 gt9(){var w,v,u,t=this,s=t.d
 if(s===$){w=A.C(x.N,x.z)
-for(v=0;v<9;++v){u=D.Hb[v].a
+for(v=0;v<9;++v){u=D.GS[v].a
 w.j(0,u,t.a.d.h(0,u))}t.d!==$&&A.aq()
 t.d=w
 s=w}return s},
 ga7g(){var w,v,u,t,s,r=this,q=r.e
 if(q===$){w=A.C(x.N,x.c)
-for(v=0;v<9;++v){u=D.Hb[v]
+for(v=0;v<9;++v){u=D.GS[v]
 t=u.c
 if(t===D.bT||t===D.eu){t=u.a
 s=r.gt9().h(0,t)
@@ -2315,7 +2315,7 @@ for(w=this.ga7g(),w=new A.dP(w,w.r,w.e);w.p();){v=w.d
 v.cy$=$.V()
 v.cx$=0}this.ac()},
 u(d){var w,v,u,t,s,r,q,p,o,n,m,l=this,k=null,j=x.p,i=A.a([],j)
-for(w=x.N,v=x.r,u=x.I,t=0;t<9;++t){s=D.Hb[t]
+for(w=x.N,v=x.r,u=x.I,t=0;t<9;++t){s=D.GS[t]
 r=s.c
 q=s.a
 switch(r.a){case 2:r=A.h(l.gt9().h(0,q))
@@ -2334,10 +2334,10 @@ r=r?6:1
 p=A.aV(k,C.X,!1,k,!0,C.u,k,A.aX(),q,k,k,k,k,k,2,new A.ba(k,k,k,s.b,k,k,k,k,s.f,k,k,k,k,k,k,k,k,!0,!0,!1,k,k,k,k,k,k,k,k,k,k,k,k,k,k,k,k,k,k,k,k,k,k,k,k,k,k,k,k,k,k,k,k,k,k,!0,k,k,k,k,k),C.I,!0,k,k,!0,k,!1,k,C.a2,k,k,k,k,k,k,k,k,k,r,p,k,!1,"\u2022",k,k,k,k,k,!1,k,k,!1,k,!0,k,C.a1,k,k,k,k,k,k,k,k,k,k,k,k,!0,C.T,k,C.Y,k,k,k,k)
 r=p
 break}i.push(new A.P(C.dN,r,k))}i=A.e1(A.X(i,C.A,k,C.p,C.ae,0,C.v),k,C.I,k,k,k,k,C.aD)
-return A.cr(A.a([A.aZ(!1,C.bm,k,k,!0,k,k,k,new B.coC(d),k,k),A.bV(C.dt,k,new B.coD(l,d),k)],j),new A.au(520,k,i,k),k,k,k,D.cvk)}}
+return A.cr(A.a([A.aZ(!1,C.bm,k,k,!0,k,k,k,new B.coC(d),k,k),A.bV(C.dt,k,new B.coD(l,d),k)],j),new A.au(520,k,i,k),k,k,k,D.cvl)}}
 B.Z_.prototype={
 u(d){var w=null
-return A.cl(!1,w,w,D.aH5,w,w,new A.o("ki_auftrag_"+this.d,x.O),D.cxc,w,w,w,new B.b8g(this,d),w,w)}}
+return A.cl(!1,w,w,D.aH5,w,w,new A.o("ki_auftrag_"+this.d,x.O),D.cxd,w,w,w,new B.b8g(this,d),w,w)}}
 B.Ka.prototype={
 U(){return new B.a82(new A.ax(C.ap,$.V()))}}
 B.a82.prototype={
@@ -2367,20 +2367,20 @@ q=A.c(q==null?"KI-Entwurf":q,r,r,r,r,r,r,r,r,r)
 w=x.p
 v=A.a([],w)
 if(s.a.r)v.push(D.aDf)
-v.push(D.cvT)
+v.push(D.cvU)
 v.push(C.Q)
 u=$.u?C.bP:C.bQ
 t=$.f2()
 v.push(A.aS(r,A.e1(A.kI(s.a.e,r,C.JX,r),r,C.I,r,r,r,r,C.aD),C.C,r,D.ap9,new A.aY(u,r,r,t,r,r,C.af),r,r,r,r,C.kt,r,r,r))
-v.push(new A.bE(C.bg,r,r,A.dy(C.FD,r,r,D.cA5,new B.c1j(s,d),r),r))
+v.push(new A.bE(C.bg,r,r,A.dy(C.FD,r,r,D.cA6,new B.c1j(s,d),r),r))
 v.push(C.Q)
-v.push(D.cvf)
+v.push(D.cvg)
 v.push(C.Q)
 t=s.d
-v.push(A.aV(r,C.X,!1,r,!0,C.u,r,A.aX(),t,r,r,r,r,r,2,D.aKe,C.I,!0,r,r,!0,r,!1,r,C.a2,r,r,r,D.cJh,r,r,r,r,r,12,5,r,!1,"\u2022",r,new B.c1k(s),r,r,r,!1,r,r,!1,r,!0,r,C.a1,r,r,r,r,r,r,r,r,r,r,r,r,!0,C.T,r,C.Y,r,r,r,r))
+v.push(A.aV(r,C.X,!1,r,!0,C.u,r,A.aX(),t,r,r,r,r,r,2,D.aKe,C.I,!0,r,r,!0,r,!1,r,C.a2,r,r,r,D.cJi,r,r,r,r,r,12,5,r,!1,"\u2022",r,new B.c1k(s),r,r,r,!1,r,r,!1,r,!0,r,C.a1,r,r,r,r,r,r,r,r,r,r,r,r,!0,C.T,r,C.Y,r,r,r,r))
 v=A.e1(A.X(v,C.a6,r,C.p,C.ae,0,C.v),r,C.I,r,r,r,r,C.aD)
 u=A.aZ(!1,C.jX,r,r,!0,r,r,r,new B.c1l(d),r,r)
-return A.cr(A.a([u,A.bV(D.cBB,r,C.h.A(t.a.a).length===0?r:s.gaZh(),r)],w),new A.au(640,r,v,r),r,r,r,q)}}
+return A.cr(A.a([u,A.bV(D.cBC,r,C.h.A(t.a.a).length===0?r:s.gaZh(),r)],w),new A.au(640,r,v,r),r,r,r,q)}}
 B.amh.prototype={
 qP(d){return this.b1M(d)},
 b1M(a4){var w=0,v=A.n(x.K),u,t=this,s,r,q,p,o,n,m,l,k,j,i,h,g,f,e,d,a0,a1,a2,a3
@@ -2497,8 +2497,8 @@ w=m===3
 if(w)v=D.nQ
 else v=m===2?D.lP:D.nP
 u=x.p
-v=A.a([new B.l1(j,v,r)],u)
-if(J.e(e.h(0,q),"hoch")||J.e(e.h(0,q),"dringend"))v.push(new B.l1(A.h(e.h(0,q)),D.nQ,r))
+v=A.a([new B.l0(j,v,r)],u)
+if(J.e(e.h(0,q),"hoch")||J.e(e.h(0,q),"dringend"))v.push(new B.l0(A.h(e.h(0,q)),D.nQ,r))
 j=D.Hz.h(0,e.h(0,"agent"))
 if(j==null)j=e.h(0,"agent")
 j=A.h(j==null?"":j)
@@ -2522,12 +2522,12 @@ B.aJs.prototype={
 gaxe(){var w=this.e
 return w===$?this.e=this.aor():w},
 aor(){return this.a.c.a.a38(300,this.d)},
-u(d){var w,v,u,t,s,r=this,q=null,p=x.p,o=A.a([B.Nz("compliance",!1,y.k,new B.cio(r),r.a.c,q)],p),n=r.a.c.a,m=B.r_(!1,!0,n,D.bKZ,q,q,q,"Frist anlegen",q,"faellig","id","betreiber_fristen",C.d8,q)
+u(d){var w,v,u,t,s,r=this,q=null,p=x.p,o=A.a([B.Nz("compliance",!1,y.k,new B.cio(r),r.a.c,q)],p),n=r.a.c.a,m=B.r_(!1,!0,n,D.bKY,q,q,q,"Frist anlegen",q,"faellig","id","betreiber_fristen",C.d8,q)
 n=B.r_(!0,!1,n,D.bRi,q,q,q,"Anfrage erfassen",q,"geaendert","id","betreiber_dsr",C.d8,q)
 w=r.d
 v=A.a([D.aw1],x.ac)
 for(u=x.d,t=0;t<13;++t){s=D.bWH[t]
-v.push(new A.bX(s,A.c(s,q,q,q,q,q,q,q,q,q),C.aL,q,u))}return new B.ee(A.a([D.aDa,new B.cw("Fristen und Pflichten","Mit \u201ePr\xfcfung n\xf6tig\u201c markiert: geh\xf6rt zu Anwalt oder Steuerberater. Quellen stehen im Eintrag und in docs/betreiber/recht_und_datenschutz.md.",o,m,q),new B.cw("Anfragen betroffener Personen (DSGVO)","Frist: grunds\xe4tzlich ein Monat ab Eingang (Art. 12 Abs. 3 DSGVO), wird automatisch berechnet. Nur so viele Angaben wie n\xf6tig eintragen.",C.bi,n,q),new B.cw("Protokoll","Wer hat wann was ge\xe4ndert. Kann niemand \xe4ndern oder l\xf6schen.",A.a([B.cH9(q,D.ajW,!1,v,q,new B.cip(r),q,w,x.u),A.fk(D.akg,q,new B.ciq(r,d),q)],p),A.l4(new B.cir(),r.gaxe(),x.D),q)],p),q)}}
+v.push(new A.bX(s,A.c(s,q,q,q,q,q,q,q,q,q),C.aL,q,u))}return new B.ee(A.a([D.aDa,new B.cw("Fristen und Pflichten","Mit \u201ePr\xfcfung n\xf6tig\u201c markiert: geh\xf6rt zu Anwalt oder Steuerberater. Quellen stehen im Eintrag und in docs/betreiber/recht_und_datenschutz.md.",o,m,q),new B.cw("Anfragen betroffener Personen (DSGVO)","Frist: grunds\xe4tzlich ein Monat ab Eingang (Art. 12 Abs. 3 DSGVO), wird automatisch berechnet. Nur so viele Angaben wie n\xf6tig eintragen.",C.bi,n,q),new B.cw("Protokoll","Wer hat wann was ge\xe4ndert. Kann niemand \xe4ndern oder l\xf6schen.",A.a([B.cH9(q,D.ajW,!1,v,q,new B.cip(r),q,w,x.u),A.fk(D.akg,q,new B.ciq(r,d),q)],p),A.l3(new B.cir(),r.gaxe(),x.D),q)],p),q)}}
 B.afN.prototype={
 bun(d,e){var w=null,v=x.T.a(e.h(0,"inhalt"))
 if(v==null)v=C.fE
@@ -2570,7 +2570,7 @@ w=A.G(w,w.$ti.i("x.E"))
 return w},
 u(d){var w=this,v=w.r
 if(v===$)v=w.r=w.Vf()
-return A.l4(new B.cl0(w),v,x.Q)}}
+return A.l3(new B.cl0(w),v,x.Q)}}
 B.aqG.prototype={
 u(d){return new B.eM(new B.bj9(this),new B.bja(this),null,x.x)}}
 B.au2.prototype={
@@ -3019,7 +3019,7 @@ t=A.h(g.$1(A.ei(h)))
 s=A.h(g.$1(A.ho(h)))
 r=A.h(g.$1(A.vS(h)))
 q=A.h(g.$1(A.OE(h)/10|0))
-return A.aa(A.a([f,C.bf,u,A.X(A.a([A.c(t+":"+s+":"+r+"."+q,j,j,j,j,j,D.bD.afj(e?28:15,2),j,j,j),A.c(A.h(g.$1(A.ag(h)))+"."+A.h(g.$1(A.W(h)))+"."+A.T(h),j,j,j,j,j,D.bD,j,j,j),A.bT(D.eb,j,j,C.Fx,j,D.cIX,k.gb4h(),j,j,j,"Systemeinstellungen (Stimme, Protokoll)",j)],l),C.eH,j,C.p,C.t,0,C.v)],l),C.O,j,C.p,C.t,0,j)},
+return A.aa(A.a([f,C.bf,u,A.X(A.a([A.c(t+":"+s+":"+r+"."+q,j,j,j,j,j,D.bD.afj(e?28:15,2),j,j,j),A.c(A.h(g.$1(A.ag(h)))+"."+A.h(g.$1(A.W(h)))+"."+A.T(h),j,j,j,j,j,D.bD,j,j,j),A.bT(D.eb,j,j,C.Fx,j,D.cIY,k.gb4h(),j,j,j,"Systemeinstellungen (Stimme, Protokoll)",j)],l),C.eH,j,C.p,C.t,0,C.v)],l),C.O,j,C.p,C.t,0,j)},
 Hb(d,e){var w=null,v=A.f3(e?D.kl:D.aul,1)
 return A.aS(w,A.aa(A.a([A.aS(w,w,C.C,w,w,new A.aY(e?D.eb:D.hn,w,w,w,w,w,C.di),w,6,w,w,w,w,w,6),C.dQ,new A.df(1,C.bh,A.c(d,w,w,C.ax,w,w,D.bD.oV(10),w,w,w),w)],x.p),C.A,w,C.p,C.ae,0,w),C.C,w,w,new A.aY(w,w,v,w,w,w,C.af),w,w,w,w,C.qx,w,w,w)},
 Cw(d,e){var w=null,v=A.f3(D.kl,1)
@@ -3057,7 +3057,7 @@ if(i.h(0,a7)==null)g="KEIN MESSBARER STAND"
 else{f=C.h.A(A.h(i.h(0,a7)))
 g=A.dL(f,a4)
 if(g==null)g=A.ex(f)
-g=""+C.j.Y((g==null?0:g)*100)+" %"}e=B.kR(i.h(0,a5))==null?"":" \xb7 BIS "+A.h(B.kR(i.h(0,a5)))
+g=""+C.j.Y((g==null?0:g)*100)+" %"}e=B.ls(i.h(0,a5))==null?"":" \xb7 BIS "+A.h(B.ls(i.h(0,a5)))
 k.push(A.cO(!1,a4,!0,new A.P(C.iM,A.c("\u203a "+(h+"\n  "+g+e),a4,a4,a4,a4,a4,D.bD.bv(J.e(i.h(0,"ueberfaellig"),!0)?D.hn:C.E),a4,a4,a4),a4),a4,!0,a4,a4,a4,a4,a4,a4,a4,a4,a4,a4,a4,a4,a4,a4,a4,a4,a4,a4,a4))}p=a3.Cg("UNTERNEHMENSZIELE",k,new B.c09(a3))
 k=A.a([],m)
 if(n&&v.a===0)k.push(A.c("KEINE OFFENEN",a4,a4,a4,a4,a4,D.bD.bv(C.fS),a4,a4,a4))
@@ -3073,11 +3073,11 @@ l=a3.z
 if(l!=null){l=a3.lz("Offene Kontakte",a3.tg(l.h(0,a9)).h(0,"offen"))
 k=a3.lz("Gespr\xe4che",a3.tg(a3.z.h(0,a9)).h(0,"gespraeche"))
 j=a3.lz("Ohne n\xe4chsten Schritt",a3.tg(a3.z.h(0,a9)).h(0,"ohne_naechsten_schritt"))
-i=a3.lz("Pilotbetriebe",a3.tg(a3.z.h(0,b0)).h(0,"pilotbetriebe"))
+i=a3.lz("Kunden",a3.tg(a3.z.h(0,b0)).h(0,"pilotbetriebe"))
 h=a3.tg(a3.z.h(0,b0)).h(0,"aktiv_28")
 h=A.h(h==null?0:h)
 g=a3.tg(a3.z.h(0,b0)).h(0,a6)
-p.push(a3.Cw("VERTRIEB UND PILOT",A.X(A.a([l,k,j,i,a3.lz("Aktiv (28 Tage)",h+" VON "+A.h(g==null?0:g)),a3.lz("Aufgaben ohne Abnahme",a3.z.h(0,"aufgaben_ohne_abnahme"))],m),C.A,D.cJa,C.p,C.t,0,C.v)))}l=A.a([a3.lz("Entwicklungsauftr\xe4ge",B.js(t.h(0,"auftraege")).length)],m)
+p.push(a3.Cw("VERTRIEB",A.X(A.a([l,k,j,i,a3.lz("Aktiv (28 Tage)",h+" VON "+A.h(g==null?0:g)),a3.lz("Aufgaben ohne Abnahme",a3.z.h(0,"aufgaben_ohne_abnahme"))],m),C.A,D.cJb,C.p,C.t,0,C.v)))}l=A.a([a3.lz("Entwicklungsauftr\xe4ge",B.js(t.h(0,"auftraege")).length)],m)
 for(k=new A.cp(s,A.D(s).i("cp<1,2>")).gT(0);k.p();){d=k.d
 j=d.a
 i=d.b
@@ -3085,7 +3085,7 @@ j=A.c(("Produkt: "+j).toUpperCase(),a4,a4,a4,a4,a4,D.bD,a4,a4,a4)
 i=i==null?a8:A.h(i)
 l.push(new A.P(C.nJ,A.aa(A.a([new A.cV(1,C.aX,j,a4),A.c(i,a4,a4,a4,a4,a4,D.bD.bv(C.E),a4,a4,a4)],m),C.A,a4,C.p,C.t,0,a4),a4))}p.push(a3.Cg("ENTWICKLUNG",l,new B.c0d(a3)))
 l=A.a([],m)
-if(o!=null){k=B.kR(q.h(0,a5))
+if(o!=null){k=B.ls(q.h(0,a5))
 j=a3.r
 l.push(a3.lz("Tage bis "+A.h(k),C.f.Z(o.ez(A.ac(A.T(j),A.W(j),A.ag(j),0,0,0,0)).a,864e8)))}l.push(a3.lz("P1 erledigt",r.h(0,"p1_fertig")))
 l.push(a3.lz("P1 offen",r.h(0,"p1_offen")))
@@ -3117,12 +3117,12 @@ s=a7.h(0,"monat")
 s=A.h(s==null?"":s)
 r=a7.h(0,"gesamt_grenze_eur")
 r=B.rF(r==null?100:r,0)
-q=A.c(B.rF(a7.h(0,"kosten_eur"),2)+" / "+B.rF(a7.h(0,"grenze_eur"),2),D.cIV,e,e,e,e,D.bD.r6(C.E,16),e,e,e)
+q=A.c(B.rF(a7.h(0,"kosten_eur"),2)+" / "+B.rF(a7.h(0,"grenze_eur"),2),D.cIW,e,e,e,e,D.bD.r6(C.E,16),e,e,e)
 p=f.aYV(u<=0?0:v/u)
 o=f.lz("Noch frei",B.rF(a7.h(0,"rest_eur"),2))
 if(a7.h(0,d)==null)n="NOCH KEINER (1:1)"
 else{n=A.h(a7.h(0,"kurs"))
-n=A.S(n,".",",")+" $ \xb7 "+A.h(B.kR(a7.h(0,d)))}m=x.p
+n=A.S(n,".",",")+" $ \xb7 "+A.h(B.ls(a7.h(0,d)))}m=x.p
 n=f.Cw("KI-BUDGET "+s+" \xb7 JARVIS UND BOB H\xd6CHSTENS "+r,A.X(A.a([q,C.Q,p,C.br,o,f.lz("Kurs EZB",n)],m),C.a6,e,C.p,C.t,0,C.v))
 o=w.length
 p=A.a([],m)
@@ -3153,7 +3153,7 @@ o=A.a([],m)
 if(B.js(f.gmo().h(0,"termine")).length===0)o.push(A.c(a0,e,e,e,e,e,D.bD.bv(C.fS),e,e,e))
 for(l=B.js(f.gmo().h(0,"termine")),l=A.dv(l,0,A.ec(5,a1,s),A.H(l).c),k=l.$ti,l=new A.b6(l,l.gt(0),k.i("b6<ay.E>")),k=k.i("ay.E");l.p();){j=l.d
 if(j==null)j=k.a(j)
-i=B.kR(j.h(0,"datum"))
+i=B.ls(j.h(0,"datum"))
 if(i==null)i=""
 j=A.h(j.h(0,a2))
 o.push(A.cO(!1,e,!0,new A.P(C.iM,A.c("\u203a "+(i+" "+j),e,e,e,e,e,D.bD.bv(C.E),e,e,e),e),e,!0,e,e,e,e,e,e,e,e,e,e,e,e,e,e,e,e,e,e,e))}o=f.Cw("TERMINE (30 TAGE)",A.X(o,C.a6,e,C.p,C.t,0,C.v))
@@ -3167,7 +3167,7 @@ h=A.h(i.h(0,a2))
 g=J.e(i.h(0,"status"),"faellig")?" \xb7 F\xc4LLIG":""
 k.push(A.cO(!1,e,!0,new A.P(C.iM,A.c("\u203a "+(h+g),e,e,e,e,e,D.bD.bv(J.e(i.h(0,"status"),"faellig")?D.hn:C.E),e,e,e),e),e,!0,e,e,e,e,e,e,e,e,e,e,e,e,e,e,e,e,e,e,e))}return A.a([n,r,q,p,o,f.Cg("WIEDERVORLAGEN ("+l+" OFFEN)",k,new B.c0i(f))],m)},
 bqh(d,e){var w,v=this,u=null
-switch(d){case 0:w=A.X(A.a([A.kI(v.aiq(),u,u,u),C.W,new A.bE(C.bg,u,u,A.cl(!1,u,u,C.Fu,u,u,u,D.cxR,u,u,u,new B.c0u(v,e),u,u),u)],x.p),C.a6,u,C.p,C.t,0,C.v)
+switch(d){case 0:w=A.X(A.a([A.kI(v.aiq(),u,u,u),C.W,new A.bE(C.bg,u,u,A.cl(!1,u,u,C.Fu,u,u,u,D.cxS,u,u,u,new B.c0u(v,e),u,u),u)],x.p),C.a6,u,C.p,C.t,0,C.v)
 break
 case 1:w=new B.LE(v.a.c,u)
 break
@@ -3219,15 +3219,15 @@ break
 case 2:s=0.6
 break
 default:s=1
-break}v.push(A.at(A.bJ(q,!0,q,A.jy(q,A.hl(q,q,q,new B.aDU(u,s,t,q),C.Jc),C.I,!1,D.cJ1,q,q,q,q,q,q,q,q,q,q,q,q,q,q,q,q,q,q,q,q,q,r.gbeN(),q,q,q,q,q,q,q,q,q,!1,C.dy),!1,q,q,q,!1,q,!1,q,q,q,q,q,q,q,q,q,q,"JARVIS ansprechen",q,q,q,q,q,q,q,q,q,q,q,q,q,q,q,q,q,q,q,q,q,q,q,q,q,q,q,q,C.an,q),1))
+break}v.push(A.at(A.bJ(q,!0,q,A.jy(q,A.hl(q,q,q,new B.aDU(u,s,t,q),C.Jc),C.I,!1,D.cJ2,q,q,q,q,q,q,q,q,q,q,q,q,q,q,q,q,q,q,q,q,q,r.gbeN(),q,q,q,q,q,q,q,q,q,!1,C.dy),!1,q,q,q,!1,q,!1,q,q,q,q,q,q,q,q,q,q,"JARVIS ansprechen",q,q,q,q,q,q,q,q,q,q,q,q,q,q,q,q,q,q,q,q,q,q,q,q,q,q,q,q,C.an,q),1))
 t=r.e
 u=r.CW
 s=u===D.lr||u===D.ls
 v.push(new A.au(320,36,A.hl(q,q,q,new B.aMa(t,s,u===D.ls&&r.f>=0?0.15+0.85*r.f:1,q),C.b0),q))
 v.push(A.c(w,q,q,q,q,q,D.bD,q,q,q))
 w=r.as
-if(w!=null&&r.CW===D.hP)v.push(A.c(w,D.cJ6,q,q,q,q,D.bD.r6(C.fS,10),q,q,q))
-if(r.CW===D.lr)v.push(A.c("HINWEIS: IN CHROME VERARBEITET GOOGLE DIE SPRACHEINGABE. SAFARI ERKENNT AUF DEM MAC LOKAL.",D.cIZ,q,q,q,q,D.bD.r6(D.kl,10),C.bM,q,q))
+if(w!=null&&r.CW===D.hP)v.push(A.c(w,D.cJ7,q,q,q,q,D.bD.r6(C.fS,10),q,q,q))
+if(r.CW===D.lr)v.push(A.c("HINWEIS: IN CHROME VERARBEITET GOOGLE DIE SPRACHEINGABE. SAFARI ERKENNT AUF DEM MAC LOKAL.",D.cJ_,q,q,q,q,D.bD.r6(D.kl,10),C.bM,q,q))
 v.push(C.Q)
 if(r.CW===D.lr)w=r.ch
 else{w=r.ay
@@ -3235,26 +3235,26 @@ if(!(w.length!==0)){w=r.a9s()
 u=r.w
 u=u==null?"":" Dein letzter Besuch: "+B.ia(u.h(0,"seit"))+". Frag mich etwas."
 u=w+", Mr. B."+u
-w=u}}v.push(new A.cD(D.aoX,A.e1(A.kI(w,q,D.csd,C.bM),q,C.I,q,q,q,q,C.aD),q))
+w=u}}v.push(new A.cD(D.aoX,A.e1(A.kI(w,q,D.cse,C.bM),q,C.I,q,q,q,q,C.aD),q))
 return A.X(v,C.A,q,C.p,C.t,0,C.v)},
 aBd(d){var w,v,u,t,s=null,r=this.bpT(d),q=x.p,p=A.a([],q)
 for(w=x.O,v=0;v<8;++v){u=A.qF(s,s,s,s,s,s,s,s,s,D.eb,s,s,s,s,C.eS,D.uf,s,s,s,C.fd)
 t=D.YW[v]
-p.push(A.cl(!1,s,s,A.b7(t.b,s,s,s,16),s,s,new A.o("jarvis_schnell_"+v,w),A.c(t.a.toUpperCase(),s,s,s,s,s,D.cs2,s,s,s),s,s,s,new B.c0z(this,v),s,u))}return A.X(A.a([r,C.c1,A.cd(C.mV,p,C.aN,s,C.a_,8,8)],q),C.a6,s,C.p,C.ae,0,C.v)},
+p.push(A.cl(!1,s,s,A.b7(t.b,s,s,s,16),s,s,new A.o("jarvis_schnell_"+v,w),A.c(t.a.toUpperCase(),s,s,s,s,s,D.cs3,s,s,s),s,s,s,new B.c0z(this,v),s,u))}return A.X(A.a([r,C.c1,A.cd(C.mV,p,C.aN,s,C.a_,8,8)],q),C.a6,s,C.p,C.ae,0,C.v)},
 bpT(d){var w,v,u,t=this,s=null,r=d?C.bw:C.aD,q=d?C.A:C.a6,p=A.qF(s,s,s,s,s,s,s,s,s,D.eb,s,s,s,s,C.eS,D.uf,s,s,s,s),o=x.p
-p=A.a([A.cl(!1,s,s,C.Fu,s,s,D.cIU,D.cxX,s,s,s,t.w==null||t.CW===D.BY?s:new B.c0o(t),s,p)],o)
+p=A.a([A.cl(!1,s,s,C.Fu,s,s,D.cIV,D.cxY,s,s,s,t.w==null||t.CW===D.BY?s:new B.c0o(t),s,p)],o)
 t.gN5()
 if(b.G.navigator.mediaDevices!=null){w=t.id
 v=w?D.hn:D.eb
 v=A.qF(s,s,s,s,s,s,s,s,s,v,s,s,s,s,C.eS,new A.aK(w?D.hn:D.kl,1,C.a0,-1),s,s,s,s)
 w=t.id
 u=A.b7(w?C.wc:D.aDY,s,s,s,18)
-v=A.a([D.Jd,A.cl(!1,s,s,u,s,s,D.cJ0,A.c(w?"KLATSCHEN AN \xb7 MIKROFON AN":"KLATSCHEN AUS",s,s,s,s,s,s,s,s,s),s,s,s,t.gbeA(),s,v)],o)
+v=A.a([D.Jd,A.cl(!1,s,s,u,s,s,D.cJ1,A.c(w?"KLATSCHEN AN \xb7 MIKROFON AN":"KLATSCHEN AUS",s,s,s,s,s,s,s,s,s),s,s,s,t.gbeA(),s,v)],o)
 if(t.id){w=d?70:s
-v.push(new A.au(w,8,new A.P(D.az8,new A.fn(t.fx,new B.c0p(),s,s,x.cl),s),s))}C.e.B(p,v)}if(t.fr)C.e.B(p,A.a([D.Jd,A.cl(!1,s,s,D.aH4,s,s,D.cIY,D.cwE,s,s,s,new B.c0q(t),s,A.qF(s,s,s,s,s,s,s,s,s,D.eb,s,s,s,s,C.eS,D.uf,s,s,s,s))],o))
+v.push(new A.au(w,8,new A.P(D.az8,new A.fn(t.fx,new B.c0p(),s,s,x.cl),s),s))}C.e.B(p,v)}if(t.fr)C.e.B(p,A.a([D.Jd,A.cl(!1,s,s,D.aH4,s,s,D.cIZ,D.cwF,s,s,s,new B.c0q(t),s,A.qF(s,s,s,s,s,s,s,s,s,D.eb,s,s,s,s,C.eS,D.uf,s,s,s,s))],o))
 p.push(D.Jd)
 o=d?C.aX:C.bh
-p.push(new A.df(1,o,A.aV(s,C.X,!1,s,!0,C.u,s,A.aX(),t.cx,s,s,s,s,s,2,D.aJg,C.I,!0,s,s,!0,t.CW!==D.BY,!1,s,C.a2,s,s,s,D.cJ_,s,s,s,s,s,1,s,s,!1,"\u2022",s,s,s,new B.c0r(t),s,!1,s,s,!1,s,!0,s,C.a1,s,s,s,s,s,s,s,s,s,s,s,C.crx,!0,C.T,s,C.Y,s,s,s,s),s))
+p.push(new A.df(1,o,A.aV(s,C.X,!1,s,!0,C.u,s,A.aX(),t.cx,s,s,s,s,s,2,D.aJg,C.I,!0,s,s,!0,t.CW!==D.BY,!1,s,C.a2,s,s,s,D.cJ0,s,s,s,s,s,1,s,s,!1,"\u2022",s,s,s,new B.c0r(t),s,!1,s,s,!1,s,!0,s,C.a1,s,s,s,s,s,s,s,s,s,s,s,C.cry,!0,C.T,s,C.Y,s,s,s,s),s))
 return A.cHk(p,q,r,s,C.p,C.ae,0,s,s,C.v)}}
 B.aH5.prototype={
 b5(d,e){var w,v,u,t,s
@@ -3296,7 +3296,7 @@ e=A.bp()
 e.b=C.cL
 e.r=D.kl.gv()
 e.c=1
-for(b4=[D.ci2,D.ckF],k=b4.length,v=0.4+v,d=0;d<k;++d){a0=b4[d]
+for(b4=[D.ci5,D.ckG],k=b4.length,v=0.4+v,d=0;d<k;++d){a0=b4[d]
 a1=b2*a0.a
 b5.ix(b1,a1,e)
 for(a2=0;a2<72;++a2){a3=a2*3.141592653589793/36
@@ -3416,10 +3416,10 @@ case 4:e.$0()
 case 1:return A.l(u,v)}})
 return A.m($async$NA,v)},
 beE(d,e,f,g){var w=this,v=null
-if(f==="abgeschlossen"&&J.e(e.h(0,"quelle"),"jarvis"))return A.aZ(!1,D.cv_,v,v,!0,v,v,v,new B.bHM(w,d,e,g),v,v)
-if(f==="fehlgeschlagen"&&J.e(e.h(0,"quelle"),"jarvis")&&!J.e(e.h(0,"art"),"entwicklung"))return A.aZ(!1,D.cuZ,v,v,!0,v,v,v,new B.bHN(w,d,e,g),v,v)
-if(J.e(e.h(0,"ohne_abnahme"),!0)&&!w.d)return A.aZ(!1,D.cv1,v,v,!0,v,v,v,new B.bHO(w,d,e,g),v,v)
-if(J.e(e.h(0,"von_hand"),!0)&&A.cP(["geplant","wartet_bearbeitung","wartet_freigabe"],x.N).m(0,f))return A.aZ(!1,D.cxP,v,v,!0,v,v,v,new B.bHP(w,d,e,g),v,v)
+if(f==="abgeschlossen"&&J.e(e.h(0,"quelle"),"jarvis"))return A.aZ(!1,D.cv0,v,v,!0,v,v,v,new B.bHM(w,d,e,g),v,v)
+if(f==="fehlgeschlagen"&&J.e(e.h(0,"quelle"),"jarvis")&&!J.e(e.h(0,"art"),"entwicklung"))return A.aZ(!1,D.cv_,v,v,!0,v,v,v,new B.bHN(w,d,e,g),v,v)
+if(J.e(e.h(0,"ohne_abnahme"),!0)&&!w.d)return A.aZ(!1,D.cv2,v,v,!0,v,v,v,new B.bHO(w,d,e,g),v,v)
+if(J.e(e.h(0,"von_hand"),!0)&&A.cP(["geplant","wartet_bearbeitung","wartet_freigabe"],x.N).m(0,f))return A.aZ(!1,D.cxQ,v,v,!0,v,v,v,new B.bHP(w,d,e,g),v,v)
 return v},
 u(d){return new B.eM(new B.bI2(this),new B.bI3(this),new A.o(this.d,x.hf),x.v)}}
 B.a4v.prototype={
@@ -3456,8 +3456,8 @@ n(){var w=this.d
 w.cy$=$.V()
 w.cx$=0
 this.ac()},
-u(d){var w=this,v=null,u=A.aV(v,C.X,!1,v,!0,C.u,v,A.aX(),w.d,v,v,v,v,v,2,D.aK1,C.I,!0,v,v,!0,v,!1,v,C.a2,v,v,v,D.cI5,v,v,v,v,v,1,v,v,!1,"\u2022",v,v,v,new B.bW6(w),v,!1,v,v,!1,v,!0,v,C.a1,v,v,v,v,v,v,v,v,v,v,v,v,!0,C.T,v,C.Y,v,v,v,v),t=w.f
-return A.X(A.a([u,A.k2(C.R,v,!0,v,v,new B.bW7(w),v,D.cB4,t),new B.eM(new B.bW8(w),new B.bW9(),new A.o(w.e+"|"+t,x.O),x.v)],x.p),C.a6,v,C.p,C.t,0,C.v)}}
+u(d){var w=this,v=null,u=A.aV(v,C.X,!1,v,!0,C.u,v,A.aX(),w.d,v,v,v,v,v,2,D.aK1,C.I,!0,v,v,!0,v,!1,v,C.a2,v,v,v,D.cI6,v,v,v,v,v,1,v,v,!1,"\u2022",v,v,v,new B.bW6(w),v,!1,v,v,!1,v,!0,v,C.a1,v,v,v,v,v,v,v,v,v,v,v,v,!0,C.T,v,C.Y,v,v,v,v),t=w.f
+return A.X(A.a([u,A.k2(C.R,v,!0,v,v,new B.bW7(w),v,D.cB5,t),new B.eM(new B.bW8(w),new B.bW9(),new A.o(w.e+"|"+t,x.O),x.v)],x.p),C.a6,v,C.p,C.t,0,C.v)}}
 B.arX.prototype={
 u(d){return new B.eM(new B.bnP(this),new B.bnQ(),null,x.v)}}
 B.asE.prototype={
@@ -3575,7 +3575,7 @@ w.c=null
 v=w.a
 if(v==null)v=null
 else{v=v.getTracks()
-v=x.k.b(v)?v:new A.eR(v,A.H(v).i("eR<1,bZ>"))}v=J.ap(v==null?D.bMo:v)
+v=x.k.b(v)?v:new A.eR(v,A.H(v).i("eR<1,bZ>"))}v=J.ap(v==null?D.bMn:v)
 while(v.p())v.gG().stop()
 w.a=null
 v=w.b
@@ -3666,7 +3666,7 @@ case 16:w=new B.ajD(v.gkM(),v.a.d,u)
 break
 default:w=u}return w},
 avK(d){var w,v,u,t,s,r,q=this,p=null,o=$.u,n=o?C.nv:C.E,m=A.c("betravo",p,p,p,p,p,C.JW,p,p,p),l=A.c("Betreiber-Portal \xb7 intern",p,p,p,p,p,A.Y(p,p,o?C.w:C.x,p,p,p,p,p,p,p,p,13,p,p,p,p,p,!0,p,p,p,p,p,p,p,p),p,p,p),k=x.p,j=A.a([],k)
-for(o=x.O,w=0;w<17;++w){v=D.bNp[w]
+for(o=x.O,w=0;w<17;++w){v=D.bNo[w]
 u=q.d
 if(u===$){q.a.toString
 u=q.d=D.Cg}t=$.u
@@ -3680,7 +3680,7 @@ j=j.a
 s=D.oT.h(0,j)
 j=s==null?j:s
 return new A.au(272,p,A.dk(!1,C.am,!0,p,A.eY(!0,A.X(A.a([new A.P(D.ayv,m,p),new A.P(D.ayi,l,p),o,C.iI,new A.P(D.ayp,A.X(A.a([t,A.c(j,p,p,p,p,p,A.Y(p,p,$.u?C.w:C.x,p,p,p,p,p,p,p,p,13,p,p,p,p,p,!0,p,p,p,p,p,p,p,p),p,p,p)],k),C.O,p,C.p,C.t,0,C.v),p)],k),C.a6,p,C.p,C.t,0,C.v),!1,C.R,!0,!0),C.C,n,0,p,p,p,p,p,C.bH),p)},
-u(d){var w,v,u=this,t=null,s=A.aC(d,C.b8,x.m).w.a.a<900,r=$.u?C.cO:C.cT,q=A.c(u.ga71().c,t,t,t,t,t,t,t,t,t),p=x.p,o=A.cy(A.a([new A.fn(u.gkM().e,new B.ccC(u,s),t,t,x.h0),A.bT(t,t,t,D.QC,t,D.cIS,new B.ccD(u,d),t,t,t,"JARVIS-Ansicht (sprechen)",t),A.bT(t,t,t,C.iT,t,t,new B.ccE(u),t,t,t,"Neu laden",t),C.bf],p),!0,r,t,t,C.ai,q,t,t)
+u(d){var w,v,u=this,t=null,s=A.aC(d,C.b8,x.m).w.a.a<900,r=$.u?C.cO:C.cT,q=A.c(u.ga71().c,t,t,t,t,t,t,t,t,t),p=x.p,o=A.cy(A.a([new A.fn(u.gkM().e,new B.ccC(u,s),t,t,x.h0),A.bT(t,t,t,D.QC,t,D.cIT,new B.ccD(u,d),t,t,t,"JARVIS-Ansicht (sprechen)",t),A.bT(t,t,t,C.iT,t,t,new B.ccE(u),t,t,t,"Neu laden",t),C.bf],p),!0,r,t,t,C.ai,q,t,t)
 r=$.u?C.cO:C.cT
 q=u.ga71()
 w=u.f
@@ -3922,7 +3922,7 @@ if(o!=null)o.$0()}return A.l(null,v)}})
 return A.m($async$LB,v)},
 u(d){var w=this,v=w.d
 if(v===$)v=w.d=w.auX()
-return A.l4(new B.bvJ(w),v,x.D)}}
+return A.l3(new B.bvJ(w),v,x.D)}}
 B.KT.prototype={
 U(){return new B.acq(A.C(x.N,x.c))},
 BO(d){return this.r.$1(d)}}
@@ -4037,7 +4037,7 @@ p=A.e1(A.X(p,C.a6,s,C.p,C.ae,0,C.v),s,C.I,s,s,s,s,C.aD)
 q=A.a([],q)
 if(t.a.w!=null){w=t.r?s:new B.cr6(t,d)
 q.push(A.aZ(!1,A.c("L\xf6schen",s,s,s,s,s,A.Y(s,s,$.u?C.aw:C.av,s,s,s,s,s,s,s,s,s,s,s,s,s,s,!0,s,s,s,s,s,s,s,s),s,s,s),s,s,!0,s,s,s,w,s,s))}q.push(A.aZ(!1,C.bm,s,s,!0,s,s,s,new B.cr7(d),s,s))
-q.push(A.bV(C.dt,D.cQj,t.r?s:t.gbqd(),s))
+q.push(A.bV(C.dt,D.cQk,t.r?s:t.gbqd(),s))
 return A.cr(q,new A.au(560,s,p,s),s,s,s,r)}}
 B.ajv.prototype={
 u(d){var w,v,u,t,s,r,q,p,o,n=null,m=A.cQY(d),l=A.d0(d,C.ba,x.g4)
@@ -4093,9 +4093,9 @@ $1(d){var w=this
 return new A.m_(new B.cz6(w.a,w.b,w.c,w.d,w.e),null)},
 $S:81}
 B.cz6.prototype={
-$2(d,e){var w=this,v=null,u=A.c(w.a,v,v,v,v,v,v,v,v,v),t=w.c,s=w.d,r=x.p,q=A.X(A.a([A.c(w.b,v,v,v,v,v,v,v,v,v),C.as,A.aV(v,C.X,!0,v,!0,C.u,v,A.aX(),t,v,v,v,v,v,2,A.cX(v,v,v,v,v,v,v,v,!0,v,v,v,v,v,v,v,v,v,v,v,v,v,v,v,v,v,"Mindestens "+s+" Zeichen",v,v,v,v,v,v,v,v,v,v,v,v,v,"Grund",v,!0,!0,!1,v,v,v,v,v,v,v,v,v,v,v,v,v,v,v),C.I,!0,v,v,!0,v,!1,v,C.a2,v,v,v,D.cIr,v,v,v,v,v,2,v,v,!1,"\u2022",v,new B.cz3(e),v,v,v,!1,v,v,!1,v,!0,v,C.a1,v,v,v,v,v,v,v,v,v,v,v,v,!0,C.T,v,C.Y,v,v,v,v)],r),C.a6,v,C.p,C.ae,0,C.v),p=A.aZ(!1,C.bm,v,v,!0,v,v,v,new B.cz4(d),v,v)
+$2(d,e){var w=this,v=null,u=A.c(w.a,v,v,v,v,v,v,v,v,v),t=w.c,s=w.d,r=x.p,q=A.X(A.a([A.c(w.b,v,v,v,v,v,v,v,v,v),C.as,A.aV(v,C.X,!0,v,!0,C.u,v,A.aX(),t,v,v,v,v,v,2,A.cX(v,v,v,v,v,v,v,v,!0,v,v,v,v,v,v,v,v,v,v,v,v,v,v,v,v,v,"Mindestens "+s+" Zeichen",v,v,v,v,v,v,v,v,v,v,v,v,v,"Grund",v,!0,!0,!1,v,v,v,v,v,v,v,v,v,v,v,v,v,v,v),C.I,!0,v,v,!0,v,!1,v,C.a2,v,v,v,D.cIs,v,v,v,v,v,2,v,v,!1,"\u2022",v,new B.cz3(e),v,v,v,!1,v,v,!1,v,!0,v,C.a1,v,v,v,v,v,v,v,v,v,v,v,v,!0,C.T,v,C.Y,v,v,v,v)],r),C.a6,v,C.p,C.ae,0,C.v),p=A.aZ(!1,C.bm,v,v,!0,v,v,v,new B.cz4(d),v,v)
 t=C.h.A(t.a.a).length<s?v:new B.cz5(d)
-return A.cr(A.a([p,A.bV(A.c(w.e,v,v,v,v,v,v,v,v,v),D.cIs,t,v)],r),new A.au(420,v,q,v),v,v,v,u)},
+return A.cr(A.a([p,A.bV(A.c(w.e,v,v,v,v,v,v,v,v,v),D.cIt,t,v)],r),new A.au(420,v,q,v),v,v,v,u)},
 $S:111}
 B.cz3.prototype={
 $1(d){return this.a.$1(new B.cz2())},
@@ -4193,7 +4193,7 @@ B.cm7.prototype={
 $0(){return A.a([],x.Y)},
 $S:1577}
 B.cm8.prototype={
-$0(){var w,v,u,t=null,s=this.a,r=s.b,q=J.aP(r),p=q.gt(r),o=q.ci(r,0,new B.cm3())/p,n=A.cf(new A.y(D.bKe,new B.cm4(s),x.fp)),m=n==null,l=m?t:n.c
+$0(){var w,v,u,t=null,s=this.a,r=s.b,q=J.aP(r),p=q.gt(r),o=q.ci(r,0,new B.cm3())/p,n=A.cf(new A.y(D.bKd,new B.cm4(s),x.fp)),m=n==null,l=m?t:n.c
 s=A.c(l==null?s.a:l,t,t,t,t,t,t,t,t,t)
 l=A.c(""+p,t,t,t,t,t,t,t,t,t)
 w=C.j.aO(o,1)
@@ -4258,7 +4258,7 @@ if(m<11)l="Guten Morgen"
 else l=m<18?"Guten Tag":"Guten Abend"
 a7=this.a
 w=x.p
-v=A.cd(C.a_,A.a([A.c(l+", Melwin.",a3,a3,a3,a3,a3,A.K(a8).ok.f,a3,a3,a3),A.da(!1,C.C,a3,D.QC,a3,a3,D.cJ5,D.cuc,a3,a3,a3,new B.aV6(a7,a8),a3,a3)],w),C.e5,a3,C.a_,8,16)
+v=A.cd(C.a_,A.a([A.c(l+", Melwin.",a3,a3,a3,a3,a3,A.K(a8).ok.f,a3,a3,a3),A.da(!1,C.C,a3,D.QC,a3,a3,D.cJ6,D.cuc,a3,a3,a3,new B.aV6(a7,a8),a3,a3)],w),C.e5,a3,C.a_,8,16)
 k=B.ia(a9.h(0,"seit"))
 v=A.a([v,C.b_,A.c("Seit deinem letzten Besuch ("+k+").",a3,a3,a3,a3,a3,A.Y(a3,a3,$.u?C.w:C.x,a3,a3,a3,a3,a3,a3,a3,a3,13,a3,a3,a3,a3,a3,!0,a3,a3,a3,a3,a3,a3,a3,a3),a3,a3,a3),C.as],w)
 if(n){k=$.u?C.fR:C.fP
@@ -4275,7 +4275,7 @@ v.push(C.bu)
 j=o==null
 i=j?"Noch kein Briefing. JARVIS schreibt es jeden Morgen ab 6 Uhr, sobald der API-Schl\xfcssel hinterlegt ist.":"Erstellt "+B.ia(o.h(0,"erstellt"))
 v.push(new B.cw("Executive Briefing",i,C.bi,j?C.bd:new B.x7(A.h(o.h(0,"inhalt")),a3),a3))
-if(k.gt(p)!==0){k=A.a([A.aZ(!1,D.cAf,a3,a3,!0,a3,a3,a3,new B.aVd(a7),a3,a3)],w)
+if(k.gt(p)!==0){k=A.a([A.aZ(!1,D.cAg,a3,a3,!0,a3,a3,a3,new B.aVd(a7),a3,a3)],w)
 j=A.a([],w)
 for(i=A.dv(p,0,A.ec(5,"count",x.S),A.H(p).c),h=i.$ti,i=new A.b6(i,i.gt(0),h.i("b6<ay.E>")),h=h.i("ay.E");i.p();){g=i.d
 if(g==null)g=h.a(g)
@@ -4457,7 +4457,7 @@ $S:48}
 B.bW3.prototype={
 $3(d,e,f){var w,v,u=null,t=this.a,s=x.p,r=A.a([A.fk(D.cuh,u,new B.bW0(t,d,f),u)],s),q=A.a([],x.t)
 for(w=J.ap(e);w.p();){v=w.gG()
-q.push(A.a([A.c(A.h(v.h(0,"kategorie")),u,u,u,u,u,u,u,u,u),A.c(A.h(v.h(0,"titel")),u,u,u,u,u,u,u,u,u),A.c(A.h(v.h(0,"quelle")),u,u,u,u,u,u,u,u,u),A.c(B.iY(v.h(0,"geaendert")),u,u,u,u,u,u,u,u,u)],s))}return new B.cw("Unternehmensged\xe4chtnis","Das liest JARVIS bei jeder Anfrage. Deine Vorgaben kann JARVIS nicht \xfcberschreiben.",r,new B.f5(D.bLI,q,new B.bW1(t,d,e,f),"Noch keine Eintr\xe4ge.",u),u)},
+q.push(A.a([A.c(A.h(v.h(0,"kategorie")),u,u,u,u,u,u,u,u,u),A.c(A.h(v.h(0,"titel")),u,u,u,u,u,u,u,u,u),A.c(A.h(v.h(0,"quelle")),u,u,u,u,u,u,u,u,u),A.c(B.iY(v.h(0,"geaendert")),u,u,u,u,u,u,u,u,u)],s))}return new B.cw("Unternehmensged\xe4chtnis","Das liest JARVIS bei jeder Anfrage. Deine Vorgaben kann JARVIS nicht \xfcberschreiben.",r,new B.f5(D.bLH,q,new B.bW1(t,d,e,f),"Noch keine Eintr\xe4ge.",u),u)},
 $S:z+9}
 B.bW0.prototype={
 $0(){return this.a.Gi(this.b,null,this.c)},
@@ -4475,7 +4475,7 @@ if(q.d)w=e
 else{v=J.fH(e,new B.bT_())
 w=A.G(v,v.$ti.i("x.E"))}v=J.dg(e)
 u=x.p
-v=A.a([A.cd(C.a_,A.a([A.qg(r,A.c("Offen ("+v.ht(e,new B.bT0()).gt(0)+")",r,r,r,r,r,r,r,r,r),new B.bT1(q),!q.d),A.qg(r,A.c("Alle ("+v.gt(e)+")",r,r,r,r,r,r,r,r,r),new B.bT2(q),q.d),A.aZ(!1,D.cyH,r,r,!0,r,r,r,new B.bT3(q),r,r)],u),C.e5,r,C.a_,0,8),C.W],u)
+v=A.a([A.cd(C.a_,A.a([A.qg(r,A.c("Offen ("+v.ht(e,new B.bT0()).gt(0)+")",r,r,r,r,r,r,r,r,r),new B.bT1(q),!q.d),A.qg(r,A.c("Alle ("+v.gt(e)+")",r,r,r,r,r,r,r,r,r),new B.bT2(q),q.d),A.aZ(!1,D.cyI,r,r,!0,r,r,r,new B.bT3(q),r,r)],u),C.e5,r,C.a_,0,8),C.W],u)
 t=J.aP(w)
 if(t.ga7(w))v.push(D.aDb)
 u=A.a([],u)
@@ -4654,7 +4654,7 @@ B.brD.prototype={
 $2(d,e){var w,v,u,t=null,s=A.aV(t,C.X,!1,t,!0,C.u,t,A.aX(),this.a,t,t,t,t,t,2,D.R0,C.I,!0,t,t,!0,t,!1,t,C.a2,t,t,t,t,t,t,t,t,t,1,t,t,!1,"\u2022",t,t,t,t,t,!1,t,t,!1,t,!0,t,C.a1,t,t,t,t,t,t,t,t,t,t,t,t,!0,C.T,t,C.Y,t,t,t,t),r=A.aV(t,C.X,!1,t,!0,C.u,t,A.aX(),this.b,t,t,t,t,t,2,D.aKj,C.I,!0,t,t,!0,t,!1,t,C.a2,t,t,t,t,t,t,t,t,t,6,2,t,!1,"\u2022",t,t,t,t,t,!1,t,t,!1,t,!0,t,C.a1,t,t,t,t,t,t,t,t,t,t,t,t,!0,C.T,t,C.Y,t,t,t,t),q=A.c("Nur die n\xf6tigen Abteilungen (jede kostet KI-Budget):",t,t,t,t,t,A.Y(t,t,$.u?C.w:C.x,t,t,t,t,t,t,t,t,13,t,t,t,t,t,!0,t,t,t,t,t,t,t,t),t,t,t),p=x.p,o=A.a([],p)
 for(w=D.kR.gfk(),w=w.gT(w),v=this.c;w.p();){u=w.gG()
 o.push(A.xH(t,A.c(u.b,t,t,t,t,t,t,t,t,t),new B.brA(e,v,u),v.m(0,u.a)))}s=A.X(A.a([s,r,C.W,q,A.cd(C.a_,o,C.aN,t,C.a_,0,6)],p),C.O,t,C.p,C.ae,0,C.v)
-return A.cr(A.a([A.aZ(!1,C.bm,t,t,!0,t,t,t,new B.brB(d),t,t),A.bV(D.cxt,t,new B.brC(d),t)],p),new A.au(560,t,s,t),t,t,t,D.ctB)},
+return A.cr(A.a([A.aZ(!1,C.bm,t,t,!0,t,t,t,new B.brB(d),t,t),A.bV(D.cxu,t,new B.brC(d),t)],p),new A.au(560,t,s,t),t,t,t,D.ctB)},
 $S:111}
 B.brA.prototype={
 $1(d){return this.a.$1(new B.brz(d,this.b,this.c))},
@@ -4682,7 +4682,7 @@ $S:48}
 B.brM.prototype={
 $3(d,e,f){var w,v,u,t,s,r,q,p,o,n,m,l,k=null,j="status",i=J.fH(e,new B.brI()),h=A.G(i,i.$ti.i("x.E"))
 i=x.p
-w=A.a([A.bV(D.cv9,k,new B.brJ(this.a,d,f),k)],i)
+w=A.a([A.bV(D.cva,k,new B.brJ(this.a,d,f),k)],i)
 v=A.a([],x.t)
 for(u=h.length,t=x.g,s=x.s,r=0;r<h.length;h.length===u||(0,A.t)(h),++r){q=h[r]
 p=A.c(A.h(q.h(0,"titel")),k,k,k,k,k,k,k,k,k)
@@ -4695,7 +4695,7 @@ if(l==null)l=m==null?"JARVIS":A.h(m).toUpperCase()
 o.push(l)}o=A.c(C.e.ab(o,", "),k,k,k,k,k,k,k,k,k)
 n=D.rP.h(0,A.h(q.h(0,j)))
 if(n==null)n=A.h(q.h(0,j))
-v.push(A.a([p,o,new B.l1(n,B.cue(A.h(q.h(0,j))),k),A.c(B.ia(q.h(0,"erstellt")),k,k,k,k,k,k,k,k,k)],i))}return new B.ee(A.a([new B.cw("Managementsitzungen","Ablauf: Jede Abteilung schreibt ihren Beitrag, dann pr\xfcfen sie gegenseitig (Einw\xe4nde, Risiken, Wirtschaftlichkeit), dann fasst JARVIS zusammen. Abweichende Meinungen bleiben sichtbar. W\xf6chentlich montags automatisch, monatlich am 1.",w,new B.f5(D.bFc,v,new B.brK(d,h,e),"Noch keine Sitzung.",k),k)],i),k)},
+v.push(A.a([p,o,new B.l0(n,B.cue(A.h(q.h(0,j))),k),A.c(B.ia(q.h(0,"erstellt")),k,k,k,k,k,k,k,k,k)],i))}return new B.ee(A.a([new B.cw("Managementsitzungen","Ablauf: Jede Abteilung schreibt ihren Beitrag, dann pr\xfcfen sie gegenseitig (Einw\xe4nde, Risiken, Wirtschaftlichkeit), dann fasst JARVIS zusammen. Abweichende Meinungen bleiben sichtbar. W\xf6chentlich montags automatisch, monatlich am 1.",w,new B.f5(D.bFc,v,new B.brK(d,h,e),"Noch keine Sitzung.",k),k)],i),k)},
 $S:z+3}
 B.brI.prototype={
 $1(d){return J.e(d.h(0,"art"),"sitzung")},
@@ -4728,7 +4728,7 @@ B.b7l.prototype={
 $0(){return this.a.c.a.lj("jarvis_berichte",200,"erstellt")},
 $S:48}
 B.b7m.prototype={
-$3(d,e,f){var w,v,u=null,t=x.p,s=A.a([A.fk(D.cwF,u,new B.b7j(this.a,d,f),u)],t),r=A.a([],x.t)
+$3(d,e,f){var w,v,u=null,t=x.p,s=A.a([A.fk(D.cwG,u,new B.b7j(this.a,d,f),u)],t),r=A.a([],x.t)
 for(w=J.ap(e);w.p();){v=w.gG()
 r.push(A.a([A.c(A.h(v.h(0,"art")),u,u,u,u,u,u,u,u,u),A.c(A.h(v.h(0,"titel")),u,u,u,u,u,u,u,u,u),A.c(B.ia(v.h(0,"erstellt")),u,u,u,u,u,u,u,u,u)],t))}return new B.ee(A.a([new B.cw("Berichte von JARVIS und den Abteilungen","T\xe4glich ein Briefing, w\xf6chentlich die Managementbewertung, monatlich die Unternehmensbewertung, dazu Analysen auf Auftrag. H\xe4ufigkeit und Umfang passen sich dem Restbudget an.",s,new B.f5(D.bx8,r,new B.b7k(d,e),"Noch keine Berichte.",u),u)],t),u)},
 $S:z+3}
@@ -4766,7 +4766,7 @@ $S:48}
 B.bjA.prototype={
 $3(d,e,f){var w,v,u,t,s,r,q,p,o,n,m,l=null,k="status",j=J.fH(e,new B.bjx()),i=A.G(j,j.$ti.i("x.E"))
 j=x.p
-w=A.a([A.fk(D.czv,l,new B.bjy(this.a,d,f),l)],j)
+w=A.a([A.fk(D.czw,l,new B.bjy(this.a,d,f),l)],j)
 v=A.a([],x.t)
 for(u=i.length,t=0;t<i.length;i.length===u||(0,A.t)(i),++t){s=i[t]
 r=A.c(A.h(s.h(0,"titel")),l,l,l,l,l,l,l,l,l)
@@ -4779,7 +4779,7 @@ n=s.h(0,"entwickelt_von")
 n=A.c(A.h(n==null?"":n),l,l,l,l,l,l,l,l,l)
 if(J.e(s.h(0,"qa_ok"),!0))m="bestanden ("+A.h(s.h(0,"qa_von"))+")"
 else m=J.e(s.h(0,"qa_ok"),!1)?"nicht bestanden":"\u2013"
-v.push(A.a([r,new B.l1(q,p,l),o,n,A.c(m,l,l,l,l,l,l,l,l,l),A.c(B.ia(s.h(0,"erstellt")),l,l,l,l,l,l,l,l,l)],j))}return new B.ee(A.a([D.aDh,new B.cw("Entwicklungsauftr\xe4ge",l,w,new B.f5(D.bEa,v,l,"Noch keine freigegebenen Entwicklungsauftr\xe4ge.",l),l)],j),l)},
+v.push(A.a([r,new B.l0(q,p,l),o,n,A.c(m,l,l,l,l,l,l,l,l,l),A.c(B.ia(s.h(0,"erstellt")),l,l,l,l,l,l,l,l,l)],j))}return new B.ee(A.a([D.aDh,new B.cw("Entwicklungsauftr\xe4ge",l,w,new B.f5(D.bEa,v,l,"Noch keine freigegebenen Entwicklungsauftr\xe4ge.",l),l)],j),l)},
 $S:z+3}
 B.bjx.prototype={
 $1(d){return J.e(d.h(0,"art"),"entwicklung")},
@@ -4797,8 +4797,8 @@ B.bjw.prototype={
 $0(){return this.a.c.a.a.cV("jarvis_auftrag_erteilen",A.O(["p_art","analyse","p_titel","Release-Bereitschaft f\xfcr den Testbetrieb","p_beschreibung","Bewerte die Release-Bereitschaft anhand der Daten: offene Fehler, Tests, Risiken, fehlende Kundenprozesse.","p_abteilung","qa","p_teilnehmer",A.a([],x.s)],x.N,x.z),x.X)},
 $S:40}
 B.b8j.prototype={
-$1(d){var w=null,v=A.c("Abgleich mit der Claude Console ("+this.a+")",w,w,w,w,w,w,w,w,w),u=x.p,t=A.X(A.a([D.cvj,A.aV(w,C.X,!1,w,!0,C.u,w,A.aX(),this.b,w,w,w,w,w,2,D.aJM,C.I,!0,w,w,!0,w,!1,w,C.a2,w,w,w,w,w,C.cj,w,w,w,1,w,w,!1,"\u2022",w,w,w,w,w,!1,w,w,!1,w,!0,w,C.a1,w,w,w,w,w,w,w,w,w,w,w,w,!0,C.T,w,C.Y,w,w,w,w)],u),C.A,w,C.p,C.ae,0,C.v)
-return A.cr(A.a([A.aZ(!1,C.bm,w,w,!0,w,w,w,new B.b8h(d),w,w),A.bV(D.cwk,w,new B.b8i(d),w)],u),new A.au(460,w,t,w),w,w,w,v)},
+$1(d){var w=null,v=A.c("Abgleich mit der Claude Console ("+this.a+")",w,w,w,w,w,w,w,w,w),u=x.p,t=A.X(A.a([D.cvk,A.aV(w,C.X,!1,w,!0,C.u,w,A.aX(),this.b,w,w,w,w,w,2,D.aJM,C.I,!0,w,w,!0,w,!1,w,C.a2,w,w,w,w,w,C.cj,w,w,w,1,w,w,!1,"\u2022",w,w,w,w,w,!1,w,w,!1,w,!0,w,C.a1,w,w,w,w,w,w,w,w,w,w,w,w,!0,C.T,w,C.Y,w,w,w,w)],u),C.A,w,C.p,C.ae,0,C.v)
+return A.cr(A.a([A.aZ(!1,C.bm,w,w,!0,w,w,w,new B.b8h(d),w,w),A.bV(D.cwl,w,new B.b8i(d),w)],u),new A.au(460,w,t,w),w,w,w,v)},
 $S:14}
 B.b8h.prototype={
 $0(){A.a4(this.a,!1).am(!1)
@@ -4856,9 +4856,9 @@ k=B.pZ(n,2)
 j=B.pZ(b9.h(0,"bob_grenze_usd"),0)
 i=B.pZ(b9.h(0,"anbieter_grenze_usd"),0)
 h=this.a
-g=A.a([A.fk(D.cw3,b0,new B.b8p(h,c4,c3,c6),b0),A.fk(D.cze,D.cIR,new B.b8q(h,c4,c6),b0)],w)
-if(J.e(b9.h(0,b3),!0))g.push(A.bV(D.cxd,b0,new B.b8r(h,c4,c6),b0))
-else g.push(A.fk(D.ctz,D.cJ2,new B.b8s(h,c4,c6),b0))
+g=A.a([A.fk(D.cw4,b0,new B.b8p(h,c4,c3,c6),b0),A.fk(D.czf,D.cIS,new B.b8q(h,c4,c6),b0)],w)
+if(J.e(b9.h(0,b3),!0))g.push(A.bV(D.cxe,b0,new B.b8r(h,c4,c6),b0))
+else g.push(A.fk(D.ctz,D.cJ3,new B.b8s(h,c4,c6),b0))
 h=B.uB(A.h(b9.h(0,b1)))
 if(h==null)h=0
 f=B.rF(b9.h(0,"kosten_eur"),2)
@@ -4991,7 +4991,7 @@ else s=J.e(t.h(0,m),"warnung")?"Warnung":"Info"
 if(J.e(t.h(0,m),l))r=D.nQ
 else r=J.e(t.h(0,m),"warnung")?D.lP:D.nP
 q=A.c(A.h(t.h(0,"titel")),n,n,n,n,n,n,n,n,n)
-w.push(A.bq(!1,C.R,!0,n,!0,n,n,n,!0,n,n,new B.l1(s,r,n),n,n,n,n,n,!1,n,n,n,n,n,A.c(A.h(t.h(0,"text")),n,n,n,n,n,n,n,n,n),n,q,n,n,n,n))}v.push(new B.cw("Warnungen",n,C.bi,A.X(w,C.A,n,C.p,C.t,0,C.v),n))}v.push(new B.cw("Kennzahlen","Jede Zahl ist gemessen. Wo eine Datenquelle fehlt, steht der Grund. Tippe auf \u24d8 f\xfcr die Definition.",C.bi,A.hd(new B.bye(g)),n))
+w.push(A.bq(!1,C.R,!0,n,!0,n,n,n,!0,n,n,new B.l0(s,r,n),n,n,n,n,n,!1,n,n,n,n,n,A.c(A.h(t.h(0,"text")),n,n,n,n,n,n,n,n,n),n,q,n,n,n,n))}v.push(new B.cw("Warnungen",n,C.bi,A.X(w,C.A,n,C.p,C.t,0,C.v),n))}v.push(new B.cw("Kennzahlen","Jede Zahl ist gemessen. Wo eine Datenquelle fehlt, steht der Grund. Tippe auf \u24d8 f\xfcr die Definition.",C.bi,A.hd(new B.bye(g)),n))
 k=A.a([],x.t)
 for(w=B.rL(j.h(0,"wachstum")),t=w.length,p=0;p<w.length;w.length===t||(0,A.t)(w),++p){o=w[p]
 k.push(A.a([A.c(A.h(o.h(0,"monat")),n,n,n,n,n,n,n,n,n),A.c(A.h(o.h(0,"neu")),n,n,n,n,n,n,n,n,n)],u))}v.push(new B.cw("Neue Betriebe je Monat",n,C.bi,new B.f5(D.b4B,k,n,"Noch keine Registrierungen in den letzten 12 Monaten.",n),n))
@@ -5057,7 +5057,7 @@ if(J.e(n.h(0,"gesperrt"),!0))C.e.B(m,A.a([C.dQ,D.azr],a6))
 m=A.aa(m,C.A,a3,C.p,C.ae,0,a3)
 l=A.c(A.h(n.h(0,"gewerk")),a3,a3,a3,a3,a3,a3,a3,a3,a3)
 k=A.c(B.iY(n.h(0,"registriert")),a3,a3,a3,a3,a3,a3,a3,a3,a3)
-j=A.cf(new A.el(new A.y(D.Hi,new B.c2d(n),p),new B.c2e(),o))
+j=A.cf(new A.el(new A.y(D.H0,new B.c2d(n),p),new B.c2e(),o))
 j=A.c(j==null?A.h(n.h(0,"kundenstatus")):j,a3,a3,a3,a3,a3,a3,a3,a3,a3)
 i=A.c(A.h(n.h(0,"tarif")),a3,a3,a3,a3,a3,a3,a3,a3,a3)
 h=A.c(A.h(n.h(0,"mitarbeiter")),a3,a3,a3,a3,a3,a3,a3,a3,a3)
@@ -5070,7 +5070,7 @@ a0=q.a(n.h(0,"risiko"))
 a0=J.ap(a0==null?C.bc:a0)
 while(a0.p()){a1=a0.gG()
 a2=D.HA.h(0,a1)
-d.push(new B.l1(a2==null?A.h(a1):a2,D.lP,a3))}s.push(A.a([m,l,k,j,i,h,g,f,e,new A.wq(C.a_,4,C.a_,0,C.aN,d,a3)],a6))}return new B.ee(A.a([new B.cw("Betriebe","Zahlen je Betrieb. Kontaktdaten nur mit Grund (steht im Protokoll); Belege, Kunden und Dateien der Betriebe sind hier nie sichtbar.",a7,A.X(A.a([w,C.W,t,C.Q,new B.f5(D.bBR,s,new B.c2f(a4,a9,a8,b1),a5,a3)],a6),C.a6,a3,C.p,C.t,0,C.v),a3)],a6),a3)},
+d.push(new B.l0(a2==null?A.h(a1):a2,D.lP,a3))}s.push(A.a([m,l,k,j,i,h,g,f,e,new A.wq(C.a_,4,C.a_,0,C.aN,d,a3)],a6))}return new B.ee(A.a([new B.cw("Betriebe","Zahlen je Betrieb. Kontaktdaten nur mit Grund (steht im Protokoll); Belege, Kunden und Dateien der Betriebe sind hier nie sichtbar.",a7,A.X(A.a([w,C.W,t,C.Q,new B.f5(D.bBR,s,new B.c2f(a4,a9,a8,b1),a5,a3)],a6),C.a6,a3,C.p,C.t,0,C.v),a3)],a6),a3)},
 $S:z+3}
 B.c27.prototype={
 $1(d){return B.d0N(d,this.a.d)},
@@ -5164,9 +5164,9 @@ o=J.aP(p)
 if(o.ga7(p))q.push(D.azt)
 for(p=o.gT(p);p.p();){n=p.gG()
 o=D.HA.h(0,n)
-q.push(new B.l1(o==null?A.h(n):o,D.lP,k))}m=new B.cw("Nutzung und Verbrauch",k,C.bi,A.X(A.a([new B.cY("Gewerk",d,k),new B.cY("Ort",a0,k),new B.cY("Registriert",a1,k),new B.cY("Letzte Anmeldung",a2+" ("+a3+")",k),new B.cY("Mitarbeiter (aktiv)",a4,k),new B.cY("Konten",a5,k),new B.cY("Aktionen 30 Tage",a6+" (davor "+a7+")",k),new B.cY("KI diesen Monat",a8+" $ \xb7 "+w+" Anfragen",k),new B.cY("Speicher",v+" von "+u,k),new B.cY("Tickets",t+" offen \xb7 "+s+" gesamt",k),C.Q,A.cd(C.a_,q,C.aN,k,C.a_,6,6)],r),C.A,k,C.p,C.t,0,C.v),k)
+q.push(new B.l0(o==null?A.h(n):o,D.lP,k))}m=new B.cw("Nutzung und Verbrauch",k,C.bi,A.X(A.a([new B.cY("Gewerk",d,k),new B.cY("Ort",a0,k),new B.cY("Registriert",a1,k),new B.cY("Letzte Anmeldung",a2+" ("+a3+")",k),new B.cY("Mitarbeiter (aktiv)",a4,k),new B.cY("Konten",a5,k),new B.cY("Aktionen 30 Tage",a6+" (davor "+a7+")",k),new B.cY("KI diesen Monat",a8+" $ \xb7 "+w+" Anfragen",k),new B.cY("Speicher",v+" von "+u,k),new B.cY("Tickets",t+" offen \xb7 "+s+" gesamt",k),C.Q,A.cd(C.a_,q,C.aN,k,C.a_,6,6)],r),C.A,k,C.p,C.t,0,C.v),k)
 d=A.a([A.fk(C.K0,k,e.gbth(),k)],r)
-a0=A.cf(new A.el(new A.y(D.Hi,new B.c2t(e),x.F),new B.c2u(),x.B))
+a0=A.cf(new A.el(new A.y(D.H0,new B.c2t(e),x.F),new B.c2u(),x.B))
 if(a0==null)a0=A.h(e.gey().h(0,"kundenstatus"))
 a1=A.h(e.gey().h(0,"tarif"))
 a2=e.gey().h(0,"tarif_gebucht")==null?" \xb7 nicht gebucht":""
@@ -5272,7 +5272,7 @@ return A.m($async$$0,v)},
 $S:1}
 B.c2p.prototype={
 $1(d){var w=null,v=this.a,u=A.aV(w,C.X,!1,w,!0,C.u,w,A.aX(),v,w,w,w,w,w,2,D.aKw,C.I,!0,w,w,!0,w,!1,w,C.a2,w,w,w,w,w,C.cj,w,w,w,1,w,w,!1,"\u2022",w,w,w,w,w,!1,w,w,!1,w,!0,w,C.a1,w,w,w,w,w,w,w,w,w,w,w,w,!0,C.T,w,C.Y,w,w,w,w)
-return A.cr(A.a([A.aZ(!1,C.bm,w,w,!0,w,w,w,new B.c2l(d),w,w),A.bV(C.AG,w,new B.c2m(d,v),w)],x.p),u,w,w,w,D.cwG)},
+return A.cr(A.a([A.aZ(!1,C.bm,w,w,!0,w,w,w,new B.c2l(d),w,w),A.bV(C.AG,w,new B.c2m(d,v),w)],x.p),u,w,w,w,D.cwH)},
 $S:14}
 B.c2l.prototype={
 $0(){A.a4(this.a,!1).am(null)
@@ -5328,7 +5328,7 @@ o=A.c(B.ia(p.h(0,"zeit")),k,k,k,k,k,k,k,k,k)
 n=A.c(A.h(p.h(0,"aktion")),k,k,k,k,k,k,k,k,k)
 m=A.c(A.h(p.h(0,"von")),k,k,k,k,k,k,k,k,k)
 l=p.h(0,"grund")
-j.push(A.a([o,n,m,A.c(A.h(l==null?"":l),k,k,k,k,k,k,k,k,k)],u))}return A.X(A.a([new B.cw("Supportverlauf",k,C.bi,new B.f5(D.bV8,i,k,"Keine Tickets.",k),k),new B.cw("Aktivit\xe4t je Monat","Rechnungen, Zahlungen, Abnahmen (Ereignisse ohne Inhalte).",C.bi,new B.f5(D.bCj,w,k,"Keine Aktivit\xe4t in 12 Monaten.",k),k),new B.cw("Kundenhistorie (Protokoll)",k,C.bi,new B.f5(D.bHQ,j,k,"Noch keine Eingriffe.",k),k)],u),C.a6,k,C.p,C.t,0,C.v)},
+j.push(A.a([o,n,m,A.c(A.h(l==null?"":l),k,k,k,k,k,k,k,k,k)],u))}return A.X(A.a([new B.cw("Supportverlauf",k,C.bi,new B.f5(D.bV8,i,k,"Keine Tickets.",k),k),new B.cw("Aktivit\xe4t je Monat","Rechnungen, Zahlungen, Abnahmen (Ereignisse ohne Inhalte).",C.bi,new B.f5(D.bCj,w,k,"Keine Aktivit\xe4t in 12 Monaten.",k),k),new B.cw("Kundenhistorie (Protokoll)",k,C.bi,new B.f5(D.bHP,j,k,"Noch keine Eingriffe.",k),k)],u),C.a6,k,C.p,C.t,0,C.v)},
 $S:188}
 B.coy.prototype={
 $1(d){this.a.gt9().j(0,this.b.a,d)
@@ -5405,7 +5405,7 @@ n=t.b
 if(n.e==null){w=1
 break}s=o.h(0,"ki_anbieter")
 r=A.h(s==null?"zwischenablage":s)
-if(r==="keiner"){n.L(x.q).f.a6(D.cpd)
+if(r==="keiner"){n.L(x.q).f.a6(D.cpe)
 w=1
 break}s=p.d
 q=D.Hz.h(0,s)
@@ -5416,7 +5416,7 @@ return A.d(p.f.$0(),$async$$0)
 case 4:q=m.cK0(e,null,"  ")
 if(n.e==null){w=1
 break}w=5
-return A.d(A.cb(null,null,!0,null,new B.b8f(p,"Du bist der "+s+" von betravo, einer jungen Software f\xfcr Handwerksbetriebe in Deutschland (Angebote, Auftr\xe4ge, Rechnungen, Team; Web-App; Tarif betravo 29 \u20ac + 9 \u20ac je Mitarbeiter im Monat netto). Es gibt noch keine zahlenden Kunden; ab Januar 2027 starten 3\u20135 kostenlose Pilotbetriebe.\n\nAUFGABE\n"+p.e+"\n\nDATEN (echte Messwerte aus dem Betreiber-Portal, ohne Personendaten)\n"+q+"\n\nREGELN\n- Erfinde keine Zahlen. Wo Daten fehlen, sag das und nenne, welche Daten man br\xe4uchte.\n- Kennzeichne Annahmen als Annahmen.\n- Alles ist ein Vorschlag: Ein Mensch entscheidet. Schlage nichts vor, das Geld kostet, ohne die Kosten zu nennen.\n- Rechtliche Punkte nur als \u201ebitte pr\xfcfen lassen\u201c, nicht als Rechtsrat.\n- Antworte auf Deutsch, h\xf6chstens 400 W\xf6rter, erste Zeile = kurzer Titel.\n",r),n,null,!0,x.y),$async$$0)
+return A.d(A.cb(null,null,!0,null,new B.b8f(p,"Du bist der "+s+" von betravo, einer jungen Software f\xfcr Handwerksbetriebe in Deutschland (Angebote, Auftr\xe4ge, Rechnungen, Team; Web-App; Tarif betravo 29 \u20ac + 9 \u20ac je Mitarbeiter im Monat netto). Es gibt noch keine zahlenden Kunden. Verkauft wird direkt, ohne Gratis-Pilot: Preis ab dem ersten Tag, monatlich k\xfcndbar, Erfolgsgarantie f\xfcr den ersten Monat. Bis zur Gewerbeanmeldung gibt es nur Gespr\xe4che und eine unverbindliche Warteliste.\n\nAUFGABE\n"+p.e+"\n\nDATEN (echte Messwerte aus dem Betreiber-Portal, ohne Personendaten)\n"+q+"\n\nREGELN\n- Erfinde keine Zahlen. Wo Daten fehlen, sag das und nenne, welche Daten man br\xe4uchte.\n- Kennzeichne Annahmen als Annahmen.\n- Alles ist ein Vorschlag: Ein Mensch entscheidet. Schlage nichts vor, das Geld kostet, ohne die Kosten zu nennen.\n- Rechtliche Punkte nur als \u201ebitte pr\xfcfen lassen\u201c, nicht als Rechtsrat.\n- Antworte auf Deutsch, h\xf6chstens 400 W\xf6rter, erste Zeile = kurzer Titel.\n",r),n,null,!0,x.y),$async$$0)
 case 5:if(e===!0){p=p.w
 if(p!=null)p.$0()}case 1:return A.l(u,v)}})
 return A.m($async$$0,v)},
@@ -5600,7 +5600,7 @@ a5=a5.ht(a7,new B.aTj())
 a5=A.z4(a5,50,a5.$ti.i("x.E"))
 u=A.G(a5,A.D(a5).i("x.E"))
 a5=this.a
-a6=A.CL(C.R,D.cFm,new B.aTk(a5,b1,b3),a0,D.czM,J.e(b0.h(0,"automatik_aktiv"),!0))
+a6=A.CL(C.R,D.cFn,new B.aTk(a5,b1,b3),a0,D.czN,J.e(b0.h(0,"automatik_aktiv"),!0))
 t=w.length
 if(t===0)s=A.c(a1,a0,a0,a0,a0,a0,A.Y(a0,a0,$.u?C.w:C.x,a0,a0,a0,a0,a0,a0,a0,a0,13,a0,a0,a0,a0,a0,!0,a0,a0,a0,a0,a0,a0,a0,a0),a0,a0,a0)
 else{s=A.a([],x.p)
@@ -5610,7 +5610,7 @@ if(r===0)p=A.c(a1,a0,a0,a0,a0,a0,A.Y(a0,a0,$.u?C.w:C.x,a0,a0,a0,a0,a0,a0,a0,a0,1
 else{p=A.a([],x.p)
 for(o=v.length,q=0;q<v.length;v.length===o||(0,A.t)(v),++q)p.push(a5.ao9(b1,v[q],b3))
 p=A.X(p,C.a6,a0,C.p,C.t,0,C.v)}o=x.p
-n=A.a([A.da(!1,C.C,a0,D.aH6,a0,a0,D.cEp,D.cu0,a0,a0,a0,new B.aTl(a5,b1,b3),a0,a0)],o)
+n=A.a([A.da(!1,C.C,a0,D.aH6,a0,a0,D.cEq,D.cu0,a0,a0,a0,new B.aTl(a5,b1,b3),a0,a0)],o)
 m=x.t
 l=A.a([],m)
 for(k=J.ap(a8);k.p();){j=k.gG()
@@ -5621,7 +5621,7 @@ g=A.c(j.h(0,"zuletzt")==null?"noch nie":B.ia(j.h(0,"zuletzt")),a0,a0,a0,a0,a0,a0
 f=j.h(0,a3)!=null?"Fehler: "+A.h(j.h(0,a3)):A.h(j.h(0,"letztes_ergebnis"))
 if(j.h(0,a3)!=null)e=$.u?C.aw:C.av
 else e=a0
-l.push(A.a([new A.PQ(i,new B.aTm(a5,b1,j,b3),a0,a0,a0,a0,a0,a0,a0,a0,a0,a0,a0,a0,a0,a0,C.Lf,!1,C.I,a0,a0,a0,a0,!1,a0),new A.cD(D.LW,h,a0),g,A.c(f,a0,a0,a0,a0,a0,new A.R(!0,e,a0,a0,a0,a0,a0,a0,a0,a0,a0,a0,a0,a0,a0,a0,a0,a0,a0,a0,a0,a0,a0,a0,a0,a0),a0,a0,a0),A.aZ(!1,D.cuQ,a0,a0,!0,a0,a0,a0,new B.aTn(a5,b1,j,b3),a0,a0)],o))}a5=A.a([],m)
+l.push(A.a([new A.PQ(i,new B.aTm(a5,b1,j,b3),a0,a0,a0,a0,a0,a0,a0,a0,a0,a0,a0,a0,a0,a0,C.Lf,!1,C.I,a0,a0,a0,a0,!1,a0),new A.cD(D.LW,h,a0),g,A.c(f,a0,a0,a0,a0,a0,new A.R(!0,e,a0,a0,a0,a0,a0,a0,a0,a0,a0,a0,a0,a0,a0,a0,a0,a0,a0,a0,a0,a0,a0,a0,a0,a0),a0,a0,a0),A.aZ(!1,D.cuR,a0,a0,!0,a0,a0,a0,new B.aTn(a5,b1,j,b3),a0,a0)],o))}a5=A.a([],m)
 for(k=J.ap(a9);k.p();){j=k.gG()
 i=D.a8t.h(0,B.ki(j.h(0,"stufe")))
 i=A.c(i==null?A.h(j.h(0,"stufe")):i,a0,a0,a0,a0,a0,a0,a0,a0,a0)
@@ -5770,7 +5770,7 @@ u.push(A.c("nichts",s,s,s,s,s,new A.R(!0,t,s,s,s,s,13,s,s,s,s,s,s,s,s,s,s,s,s,s,
 t=J.ap(t==null?C.bc:t)
 while(t.p())u.push(new A.P(C.fX,A.c("\xb7 "+A.h(t.gG()),s,s,s,s,s,s,s,s,s),s))
 C.e.B(m,u)}o=A.e1(A.X(m,C.O,s,C.p,C.t,0,C.v),s,C.I,s,s,s,s,C.aD)
-return A.cr(A.a([A.aZ(!1,D.cvo,s,s,!0,s,s,s,new B.aUw(d,r,p),s,s),A.bV(C.jX,s,new B.aUx(d),s)],l),new A.au(620,s,o,s),s,s,s,q)},
+return A.cr(A.a([A.aZ(!1,D.cvp,s,s,!0,s,s,s,new B.aUw(d,r,p),s,s),A.bV(C.jX,s,new B.aUx(d),s)],l),new A.au(620,s,o,s),s,s,s,q)},
 $S:14}
 B.aUw.prototype={
 $0(){var w,v,u,t,s,r,q,p=x.s,o=A.a([A.h(this.b.h(0,"titel"))],p)
@@ -5793,7 +5793,7 @@ B.aUF.prototype={
 $3(d,e,a0){var w,v,u,t,s,r,q,p,o,n,m,l,k,j,i=null,h=J.aP(e),g=h.h(e,0),f=h.h(e,1)
 h=this.a
 w=x.p
-v=A.a([A.bV(D.czZ,i,new B.aUA(h,d,a0),i),B.Nz("gf",!1,"Erstelle einen Monatsbericht: Lage, drei Chancen, drei Risiken und die drei wichtigsten Ma\xdfnahmen der n\xe4chsten 30 Tage in Reihenfolge.",new B.aUB(h),h.c,i)],w)
+v=A.a([A.bV(D.cA_,i,new B.aUA(h,d,a0),i),B.Nz("gf",!1,"Erstelle einen Monatsbericht: Lage, drei Chancen, drei Risiken und die drei wichtigsten Ma\xdfnahmen der n\xe4chsten 30 Tage in Reihenfolge.",new B.aUB(h),h.c,i)],w)
 u=x.t
 t=A.a([],u)
 for(s=J.ap(g);s.p();){r=s.gG()
@@ -5865,8 +5865,8 @@ B.b_G.prototype={
 $2(d,e){var w,v,u,t=null,s=A.aV(t,C.X,!1,t,!0,C.u,t,A.aX(),this.b,t,t,t,t,t,2,C.FH,C.I,!0,t,t,!0,t,!1,t,C.a2,t,t,t,t,t,t,t,t,t,1,t,t,!1,"\u2022",t,t,t,t,t,!1,t,t,!1,t,!0,t,C.a1,t,t,t,t,t,t,t,t,t,t,t,t,!0,C.T,t,C.Y,t,t,t,t),r=this.a,q=r.a,p=A.a([],x.I)
 for(w=D.oT.gfk(),w=w.ht(w,new B.b_C()),w=w.gT(w),v=x.r;w.p();){u=w.gG()
 p.push(new A.bX(u.a,A.c(u.b,t,t,t,t,t,t,t,t,t),C.aL,t,v))}w=x.p
-r=A.X(A.a([D.cAc,s,A.t5(D.aJh,t,q,!1,p,t,new B.b_D(r,e),x.N)],w),C.a6,t,C.p,C.ae,0,C.v)
-return A.cr(A.a([A.aZ(!1,C.bm,t,t,!0,t,t,t,new B.b_E(d),t,t),A.bV(D.ak5,t,new B.b_F(d),t)],w),new A.au(440,t,r,t),t,t,t,D.cxr)},
+r=A.X(A.a([D.cAd,s,A.t5(D.aJh,t,q,!1,p,t,new B.b_D(r,e),x.N)],w),C.a6,t,C.p,C.ae,0,C.v)
+return A.cr(A.a([A.aZ(!1,C.bm,t,t,!0,t,t,t,new B.b_E(d),t,t),A.bV(D.ak5,t,new B.b_F(d),t)],w),new A.au(440,t,r,t),t,t,t,D.cxs)},
 $S:111}
 B.b_C.prototype={
 $1(d){return d.a!=="inhaber"},
@@ -5910,8 +5910,8 @@ v=s==null?v:s
 s=w.d?"eingerichtet":"fehlt"
 r=x.p
 q=A.a([],r)
-if(a5.d!=null)q.push(A.fk(D.cwO,a0,new B.b_O(a4,a8),a0))
-q.push(A.Xz(C.AI,D.cMR,a4.d))
+if(a5.d!=null)q.push(A.fk(D.cwP,a0,new B.b_O(a4,a8),a0))
+q.push(A.Xz(C.AI,D.cMS,a4.d))
 a5=A.X(A.a([new B.cY("E-Mail",w.c,a0),new B.cY("Rolle",v,a0),new B.cY("Code-App (2FA)",s,a0),C.Q,A.cd(C.a_,q,C.aN,a0,C.a_,0,8)],r),C.O,a0,C.p,C.t,0,C.v)
 w=A.a([],r)
 if(u)w.push(A.fk(D.ak5,a0,new B.b_P(a4,a8,b0),a0))
@@ -5928,7 +5928,7 @@ g=A.c(J.e(k.h(0,"mfa"),!0)?"ja":"nein",a0,a0,a0,a0,a0,a0,a0,a0,a0)
 f=A.c(B.ia(k.h(0,"letzte_anmeldung")),a0,a0,a0,a0,a0,a0,a0,a0,a0)
 if(u)e=A.aZ(!1,A.c(J.e(k.h(0,"aktiv"),!0)?"Deaktivieren":"Aktivieren",a0,a0,a0,a0,a0,a0,a0,a0,a0),a0,a0,!0,a0,a0,a0,new B.b_R(a4,a8,k,b0),a0,a0)
 else e=C.bd
-s.push(A.a([j,i,h,g,f,e],r))}s=A.a([new B.f5(D.bNM,s,a0,"Keine Mitglieder sichtbar.",a0)],r)
+s.push(A.a([j,i,h,g,f,e],r))}s=A.a([new B.f5(D.bNL,s,a0,"Keine Mitglieder sichtbar.",a0)],r)
 if(B.rL(a7.h(0,a2)).length!==0){q=A.c("Vorgemerkt",a0,a0,a0,a0,a0,A.Y(a0,a0,$.u?C.w:C.x,a0,a0,a0,a0,a0,a0,a0,a0,13,a0,a0,a0,a0,a0,!0,a0,a0,a0,a0,a0,a0,a0,a0),a0,a0,a0)
 v=A.a([],v)
 for(p=B.rL(a7.h(0,a2)),n=p.length,l=0;l<p.length;p.length===n||(0,A.t)(p),++l){d=p[l]
@@ -5937,9 +5937,9 @@ j=D.oT.h(0,d.h(0,a1))
 j=A.c(j==null?A.h(d.h(0,a1)):j,a0,a0,a0,a0,a0,a0,a0,a0,a0)
 i=A.c(B.iY(d.h(0,"gueltig_bis")),a0,a0,a0,a0,a0,a0,a0,a0,a0)
 h=A.c(J.e(d.h(0,a3),!0)?"ja":"noch nicht",a0,a0,a0,a0,a0,a0,a0,a0,a0)
-v.push(A.a([m,j,i,h,u&&J.e(d.h(0,a3),!0)&&!J.e(d.h(0,a1),"inhaber")?A.aZ(!1,D.cxh,a0,a0,!0,a0,a0,a0,new B.b_S(a4,a8,d,b0),a0,a0):C.bd],r))}C.e.B(s,A.a([C.W,q,new B.f5(D.c0y,v,a0,"Noch keine Eintr\xe4ge.",a0)],r))}v=A.X(s,C.a6,a0,C.p,C.t,0,C.v)
+v.push(A.a([m,j,i,h,u&&J.e(d.h(0,a3),!0)&&!J.e(d.h(0,a1),"inhaber")?A.aZ(!1,D.cxi,a0,a0,!0,a0,a0,a0,new B.b_S(a4,a8,d,b0),a0,a0):C.bd],r))}C.e.B(s,A.a([C.W,q,new B.f5(D.c0y,v,a0,"Noch keine Eintr\xe4ge.",a0)],r))}v=A.X(s,C.a6,a0,C.p,C.t,0,C.v)
 s=A.cd(C.a_,A.a([t.$2("inaktiv_tage","Betrieb inaktiv nach (Tagen)"),t.$2("test_ende_tage","Testphase endet bald (Tage vorher)"),t.$2("ticket_antwort_stunden","Ticket ohne Antwort nach (Stunden)"),t.$2("warn_speicher_prozent","Speicher-Warnung ab (%)"),t.$2("warn_ki_betrieb_usd","KI-Kosten je Betrieb, Warnung ab (US-$)"),t.$2("db_grenze_mb","Datenbank-Grenze (MB, Tarif)"),t.$2("speicher_grenze_gb","Datei-Grenze (GB, Tarif)")],r),C.aN,a0,C.a_,8,16)
-o=A.t5(D.aIS,a0,A.h(a6.h(0,"ki_anbieter")),!1,D.bJj,a0,new B.b_T(a4,a8,b0),o)
+o=A.t5(D.aIS,a0,A.h(a6.h(0,"ki_anbieter")),!1,D.bJi,a0,new B.b_T(a4,a8,b0),o)
 a4=J.e(a6.h(0,"automatik_aktiv"),!0)?"an (Schalter unter Automatisierungen)":"aus"
 a4=A.X(A.a([o,C.W,new B.cY("Automatik",a4,a0),new B.cY("Eigene KI-Grenze (Portal)",A.h(a6.h(0,"ki_grenze_usd"))+" US-$",a0)],r),C.a6,a0,C.p,C.t,0,C.v)
 o=A.h(a6.h(0,"support_email"))
@@ -6088,13 +6088,13 @@ g=A.h(t.h(0,"support_email"))
 w=A.h(t.h(0,"support_postfach"))
 v=this.a
 p=x.p
-n=A.a([A.fk(D.cxw,i,new B.ckT(v,d),i),B.Nz("support",!1,y.e,new B.ckU(r,q),v.a.c,v.gaos())],p)
+n=A.a([A.fk(D.cxx,i,new B.ckT(v,d),i),B.Nz("support",!1,y.e,new B.ckU(r,q),v.a.c,v.gaos())],p)
 m=A.a([],p)
 for(l=new A.cp(r,A.D(r).i("cp<1,2>")).gT(0);l.p();){k=l.d
 m.push(new A.au(280,i,new B.cY(k.a,k.b,i),i))}g=A.a([new B.ir("Tickets kommen heute aus dem Feedback in der App (jede Nacht oder mit \u201eFeedback \xfcbernehmen\u201c) und von Hand. Antworten werden nicht verschickt: Du kopierst den freigegebenen Text und sendest ihn selbst aus Gmail. Die Anbindung des Gmail-Postfachs ist beschrieben (docs/betreiber/abhaengigkeiten.md) und braucht ein App-Passwort, das nur du anlegen kannst.","Postfach "+g+": "+w,i,C.dG,i,i),new B.cw("Kennzahlen",i,n,A.cd(C.a_,m,C.aN,i,C.a_,4,32),i)],p)
 if(o.length!==0){w=A.a([],x.s)
 for(n=o.length,j=0;j<o.length;o.length===n||(0,A.t)(o),++j){k=o[j]
-w.push(C.e.h5(D.H_,new B.ckV(k),new B.ckW(k)).b+": "+k.b+" Tickets")}g.push(new B.ir(C.e.ab(w,"\n"),"Wiederkehrende Themen (30 Tage)",i,C.dG,i,i))}w=A.a([A.xH(i,D.ct8,new B.ckX(v),v.f)],p)
+w.push(C.e.h5(D.H1,new B.ckV(k),new B.ckW(k)).b+": "+k.b+" Tickets")}g.push(new B.ir(C.e.ab(w,"\n"),"Wiederkehrende Themen (30 Tage)",i,C.dG,i,i))}w=A.a([A.xH(i,D.ct9,new B.ckX(v),v.f)],p)
 p=v.a.c
 n=v.f?B.d_E():i
 g.push(new B.cw("Tickets","Kategorie, Priorit\xe4t und Beschwerde setzt die Datenbank beim Anlegen nach festen Regeln; du kannst sie \xe4ndern. K\xfcndigung, Datenschutz und Abrechnung werden hoch eingestuft.",w,B.r_(!0,!1,p.a,D.aZ4,n,v.d,i,"Ticket anlegen",new B.ckY(v),"erstellt","id","betreiber_tickets",C.d8,new B.ckZ(v,s)),i))
@@ -6165,7 +6165,7 @@ w.r=w.Vf()},
 $S:0}
 B.ckZ.prototype={
 $3(d,e,f){var w,v,u,t=null,s=A.a([],x.p)
-if(A.h(e.h(0,"antwort_entwurf")).length!==0||A.h(e.h(0,"antwort")).length!==0)s.push(A.dy(C.FD,t,t,D.cxz,new B.ckL(d,e),t))
+if(A.h(e.h(0,"antwort_entwurf")).length!==0||A.h(e.h(0,"antwort")).length!==0)s.push(A.dy(C.FD,t,t,D.cxA,new B.ckL(d,e),t))
 for(w=this.a.bjs(e,this.b),w=A.dv(w,0,A.ec(3,"count",x.S),A.H(w).c),v=w.$ti,w=new A.b6(w,w.gt(0),v.i("b6<ay.E>")),v=v.i("ay.E");w.p();){u=w.d
 if(u==null)u=v.a(u)
 s.push(A.aZ(!1,A.c("Wissen: "+A.h(u.h(0,"titel")),t,t,C.ax,t,t,t,t,t,t),t,t,!0,t,t,t,new B.ckM(d,u),t,t))}return s},
@@ -6258,7 +6258,7 @@ $0(){return new A.F("",A.h(this.a.h(0,"status")))},
 $S:134}
 B.bZK.prototype={
 $1(d){var w=null,v=x.p,u=A.X(A.a([D.cu7,A.aV(w,C.X,!1,w,!0,C.u,w,A.aX(),this.a,w,w,w,w,w,2,D.aJr,C.I,!0,w,w,!0,w,!1,w,C.a2,w,w,w,w,w,w,w,w,w,1,w,w,!1,"\u2022",w,w,w,w,w,!1,w,w,!1,w,!0,w,C.a1,w,w,w,w,w,w,w,w,w,w,w,w,!0,C.T,w,C.Y,w,w,w,w),A.aV(w,C.X,!1,w,!0,C.u,w,A.aX(),this.b,w,w,w,w,w,2,D.aIV,C.I,!0,w,w,!0,w,!1,w,C.a2,w,w,w,w,w,w,w,w,w,1,w,w,!1,"\u2022",w,w,w,w,w,!1,w,w,!1,w,!0,w,C.a1,w,w,w,w,w,w,w,w,w,w,w,w,!0,C.T,w,C.Y,w,w,w,w),A.aV(w,C.X,!1,w,!0,C.u,w,A.aX(),this.c,w,w,w,w,w,2,D.aKu,C.I,!0,w,w,!0,w,!1,w,C.a2,w,w,w,w,w,w,w,w,w,1,w,w,!1,"\u2022",w,w,w,w,w,!1,w,w,!1,w,!0,w,C.a1,w,w,w,w,w,w,w,w,w,w,w,w,!0,C.T,w,C.Y,w,w,w,w)],v),C.A,w,C.p,C.ae,0,C.v)
-return A.cr(A.a([A.aZ(!1,C.bm,w,w,!0,w,w,w,new B.bZI(d),w,w),A.bV(C.AG,w,new B.bZJ(d),w)],v),new A.au(420,w,u,w),w,w,w,D.cvZ)},
+return A.cr(A.a([A.aZ(!1,C.bm,w,w,!0,w,w,w,new B.bZI(d),w,w),A.bV(C.AG,w,new B.bZJ(d),w)],v),new A.au(420,w,u,w),w,w,w,D.cw_)},
 $S:14}
 B.bZI.prototype={
 $0(){A.a4(this.a,!1).am(!1)
@@ -6307,7 +6307,7 @@ h=o.a.a
 h=A.ex(A.S(h,",","."))
 b6.push(new B.au2(k,j,i,h==null?0:h))}j=A.h(b9.h(0,"warn_speicher_prozent"))
 i=x.p
-h=A.a([A.fk(D.cvP,b1,new B.bZO(p,c0,w,c2),b1),B.Nz("it",!1,y.v,new B.bZP(b8),p.a.c,c2)],i)
+h=A.a([A.fk(D.cvQ,b1,new B.bZO(p,c0,w,c2),b1),B.Nz("it",!1,y.v,new B.bZP(b8),p.a.c,c2)],i)
 g=B.j_(b8.h(0,b2))
 f=B.aPi(B.j_(b8.h(0,b2)))
 e=B.aPi(u)
@@ -6355,7 +6355,7 @@ a1=C.j.aO(a0,1)
 a1=A.c(A.S(a1,".",",")+" GB",b1,b1,b1,b1,b1,b1,b1,b1,b1)
 a2=n*b0.c
 a3=A.c(C.j.aO(a2,0)+" GB",b1,b1,b1,b1,b1,b1,b1,b1,b1)
-f.push(A.a([m,a1,a3,A.c(a0<=0.5&&a2<=1?"Free":"Pro",b1,b1,b1,b1,b1,b1,b1,b1,b1),A.c(C.j.aO(b0.gaQq(),0)+" $",b1,b1,b1,b1,b1,b1,b1,b1,b1),A.c(C.j.aO(n*b0.d,0)+" $",b1,b1,b1,b1,b1,b1,b1,b1,b1)],i))}return new B.ee(A.a([new B.cw("Verbrauch gegen Grenzen","Gemessen in der Datenbank. Grenzen: Supabase Free (heute) und deine KI-Grenze. Warnungen ab "+j+" %.",h,g,b1),new B.cw("Lage",b1,C.bi,b7,b1),D.c8s,D.c8u,new B.cw("Geplante Abl\xe4ufe (Cron)",b1,C.bi,new B.f5(D.bJI,e,b1,"Keine Abl\xe4ufe sichtbar.",b1),b1),new B.cw("Gr\xf6\xdfte Tabellen",b1,C.bi,new B.f5(D.aM8,d,b1,b5,b1),b1),new B.cw("Skalierung: Sch\xe4tzung","Eine Rechnung mit deinen Annahmen, keine Messung. Preise: Supabase-Listenpreise (Stand 12/2026), vor einer Entscheidung auf supabase.com/pricing pr\xfcfen. Nicht enthalten: Rechenleistung (gr\xf6\xdfere Instanz), Datenverkehr, E-Mail-Versand.",C.bi,A.X(A.a([p,C.W,new B.f5(D.bRY,f,b1,b5,b1),C.Q,A.c("Ab etwa 1.000 aktiven Betrieben reicht die kleinste Rechen-Instanz voraussichtlich nicht mehr; das h\xe4ngt von der echten Last ab und muss dann gemessen werden.",b1,b1,b1,b1,b1,A.Y(b1,b1,$.u?C.w:C.x,b1,b1,b1,b1,b1,b1,b1,b1,13,b1,b1,b1,b1,b1,!0,b1,b1,b1,b1,b1,b1,b1,b1),b1,b1,b1)],i),C.O,b1,C.p,C.t,0,C.v),b1)],i),b1)},
+f.push(A.a([m,a1,a3,A.c(a0<=0.5&&a2<=1?"Free":"Pro",b1,b1,b1,b1,b1,b1,b1,b1,b1),A.c(C.j.aO(b0.gaQq(),0)+" $",b1,b1,b1,b1,b1,b1,b1,b1,b1),A.c(C.j.aO(n*b0.d,0)+" $",b1,b1,b1,b1,b1,b1,b1,b1,b1)],i))}return new B.ee(A.a([new B.cw("Verbrauch gegen Grenzen","Gemessen in der Datenbank. Grenzen: Supabase Free (heute) und deine KI-Grenze. Warnungen ab "+j+" %.",h,g,b1),new B.cw("Lage",b1,C.bi,b7,b1),D.c8s,D.c8u,new B.cw("Geplante Abl\xe4ufe (Cron)",b1,C.bi,new B.f5(D.bJH,e,b1,"Keine Abl\xe4ufe sichtbar.",b1),b1),new B.cw("Gr\xf6\xdfte Tabellen",b1,C.bi,new B.f5(D.aM8,d,b1,b5,b1),b1),new B.cw("Skalierung: Sch\xe4tzung","Eine Rechnung mit deinen Annahmen, keine Messung. Preise: Supabase-Listenpreise (Stand 12/2026), vor einer Entscheidung auf supabase.com/pricing pr\xfcfen. Nicht enthalten: Rechenleistung (gr\xf6\xdfere Instanz), Datenverkehr, E-Mail-Versand.",C.bi,A.X(A.a([p,C.W,new B.f5(D.bRY,f,b1,b5,b1),C.Q,A.c("Ab etwa 1.000 aktiven Betrieben reicht die kleinste Rechen-Instanz voraussichtlich nicht mehr; das h\xe4ngt von der echten Last ab und muss dann gemessen werden.",b1,b1,b1,b1,b1,A.Y(b1,b1,$.u?C.w:C.x,b1,b1,b1,b1,b1,b1,b1,b1,13,b1,b1,b1,b1,b1,!0,b1,b1,b1,b1,b1,b1,b1,b1),b1,b1,b1)],i),C.O,b1,C.p,C.t,0,C.v),b1)],i),b1)},
 $S:z+2}
 B.bZN.prototype={
 $2(d,e){return d+B.j_(e.h(0,"bytes"))},
@@ -6412,7 +6412,7 @@ p=u.h(0,r)
 if(p==null)p=D.aea
 u.j(0,r,new A.cJ(p.a,p.b,p.c+1))}a2=a5.c
 a3=x.p
-a5=A.a([B.Nz("marketing",!0,"Entwirf eine Marketingkampagne f\xfcr die Gewinnung von Pilotbetrieben (Handwerk, Deutschland) mit Ziel, Kanal, Botschaft, Text-Entwurf, Budgetrahmen und Messgr\xf6\xdfe. Bevorzuge kostenlose Kan\xe4le.",new B.bap(v,u),a2,a8)],a3)
+a5=A.a([B.Nz("marketing",!0,"Entwirf eine Marketingkampagne f\xfcr die Gewinnung von zahlenden Betrieben (Handwerk, Deutschland; Direktverkauf, kein Gratis-Pilot) mit Ziel, Kanal, Botschaft, Text-Entwurf, Budgetrahmen und Messgr\xf6\xdfe. Bevorzuge kostenlose Kan\xe4le.",new B.bap(v,u),a2,a8)],a3)
 a2=a2.a
 o=B.r_(!0,!0,a2,D.bEz,e,e,e,"Kampagne",a8,a0,"id","betreiber_kampagnen",C.d8,e)
 n=A.a([],x.t)
@@ -6458,7 +6458,7 @@ $S:48}
 B.bze.prototype={
 $3(d,a0,a1){var w,v,u,t,s,r,q,p,o,n,m,l,k,j=null,i="naechster_schritt",h="Noch keine Eintr\xe4ge.",g=this.a,f=J.fH(a0,new B.bz3(g)),e=A.G(f,f.$ti.i("x.E"))
 f=A.C(x.N,x.S)
-for(w=A.H(e).i("y<1>"),v=0;v<9;++v){u=D.oK[v]
+for(w=A.H(e).i("y<1>"),v=0;v<10;++v){u=D.ot[v]
 f.j(0,u.a,new A.y(e,new B.bz4(u),w).gt(0))}t=w.i("x.E")
 s=A.G(new A.y(e,new B.bz5(new A.ah(Date.now(),0,!1)),w),t)
 r=A.G(new A.y(e,new B.bz6(),w),t)
@@ -6466,19 +6466,19 @@ w=g.c
 t=x.p
 q=A.a([B.Nz("vertrieb",!1,"Analysiere die Vertriebspipeline: Wo bleiben Kontakte h\xe4ngen, warum k\xf6nnte die Conversion niedrig sein, und welche drei n\xe4chsten Schritte schl\xe4gst du vor?",new B.bz7(f,e),w,a1)],t)
 p=A.a([],t)
-for(v=0;v<9;++v){u=D.oK[v]
+for(v=0;v<10;++v){u=D.ot[v]
 o=new A.aK(A.K(d).ch,1,C.a0,-1)
 n=new A.c2(12,12)
 m=$.u?C.w:C.x
-p.push(A.aS(j,A.X(A.a([A.c(u.b,j,j,j,j,j,new A.R(!0,m,j,j,j,j,13,j,j,j,j,j,j,j,j,j,j,j,j,j,j,j,j,j,j,j),j,j,j),A.c(A.h(f.h(0,u.a)),j,j,j,j,j,D.cse,j,j,j)],t),C.O,j,C.p,C.t,0,C.v),C.C,j,j,new A.aY(j,j,new A.cG(o,o,o,o),new A.e3(n,n,n,n),j,j,C.af),j,j,j,j,C.dj,j,j,132))}f=A.a([new B.cw("Vertriebspipeline",j,q,A.cd(C.a_,p,C.aN,j,C.a_,10,10),j),new B.cw("Trichter und Preisfrage","Z\xe4hlt automatisch aus den Kontakten unten. \u201eErreicht\u201c hei\xdft: der Betrieb war mindestens einmal in dieser Stufe.",C.bi,new B.aLy(w,e.length,j),j)],t)
+p.push(A.aS(j,A.X(A.a([A.c(u.b,j,j,j,j,j,new A.R(!0,m,j,j,j,j,13,j,j,j,j,j,j,j,j,j,j,j,j,j,j,j,j,j,j,j),j,j,j),A.c(A.h(f.h(0,u.a)),j,j,j,j,j,D.csf,j,j,j)],t),C.O,j,C.p,C.t,0,C.v),C.C,j,j,new A.aY(j,j,new A.cG(o,o,o,o),new A.e3(n,n,n,n),j,j,C.af),j,j,j,j,C.dj,j,j,132))}f=A.a([new B.cw("Vertriebspipeline",j,q,A.cd(C.a_,p,C.aN,j,C.a_,10,10),j),new B.cw("Trichter und Preisfrage","Z\xe4hlt automatisch aus den Kontakten unten. \u201eErreicht\u201c hei\xdft: der Betrieb war mindestens einmal in dieser Stufe.",C.bi,new B.aLy(w,e.length,j),j)],t)
 if(r.length!==0){q=A.a([],x.t)
 for(p=r.length,v=0;v<r.length;r.length===p||(0,A.t)(r),++v){l=r[v]
 n=A.c(A.h(l.h(0,"firma")),j,j,j,j,j,j,j,j,j)
-m=A.c(C.e.h5(D.oK,new B.bz8(l),new B.bz9(l)).b,j,j,j,j,j,j,j,j,j)
+m=A.c(C.e.h5(D.ot,new B.bz8(l),new B.bz9(l)).b,j,j,j,j,j,j,j,j,j)
 k=l.h(0,i)
 q.push(A.a([n,m,A.c(A.h(k==null?"":k).length===0?"fehlt":A.h(l.h(0,i))+" (ohne Termin)",j,j,j,j,j,j,j,j,j)],t))}f.push(new B.cw("Ohne n\xe4chsten Schritt oder Termin","Regel: Jeder offene Kontakt hat einen n\xe4chsten Schritt mit Datum.",C.bi,new B.f5(D.bFX,q,j,h,j),j))}if(s.length!==0){q=A.a([],x.t)
 for(p=s.length,v=0;v<s.length;s.length===p||(0,A.t)(s),++v){l=s[v]
-q.push(A.a([A.c(A.h(l.h(0,"firma")),j,j,j,j,j,j,j,j,j),A.c(C.e.h5(D.oK,new B.bza(l),new B.bzb(l)).b,j,j,j,j,j,j,j,j,j),A.c(A.h(l.h(0,i)),j,j,j,j,j,j,j,j,j),A.c(B.iY(l.h(0,"naechster_termin")),j,j,j,j,j,j,j,j,j)],t))}f.push(new B.cw("N\xe4chster Schritt f\xe4llig",j,C.bi,new B.f5(D.bpr,q,j,h,j),j))}f.push(new B.cw("Potenzielle Kunden","Nur gesch\xe4ftliche Kontaktdaten und nur mit Grundlage (z. B. Anfrage, Visitenkarte, Empfehlung mit Einverst\xe4ndnis). Keine gekauften Adresslisten (UWG \xa7 7, DSGVO).",C.bi,B.r_(!0,!0,w.a,D.bHo,new B.bzc(g),j,j,"Kontakt",a1,"geaendert","id","betreiber_kontakte",D.c7K,j),j))
+q.push(A.a([A.c(A.h(l.h(0,"firma")),j,j,j,j,j,j,j,j,j),A.c(C.e.h5(D.ot,new B.bza(l),new B.bzb(l)).b,j,j,j,j,j,j,j,j,j),A.c(A.h(l.h(0,i)),j,j,j,j,j,j,j,j,j),A.c(B.iY(l.h(0,"naechster_termin")),j,j,j,j,j,j,j,j,j)],t))}f.push(new B.cw("N\xe4chster Schritt f\xe4llig",j,C.bi,new B.f5(D.bpr,q,j,h,j),j))}f.push(new B.cw("Potenzielle Kunden","Nur gesch\xe4ftliche Kontaktdaten und nur mit Grundlage (z. B. Anfrage, Visitenkarte, Empfehlung mit Einverst\xe4ndnis). Keine gekauften Adresslisten (UWG \xa7 7, DSGVO).",C.bi,B.r_(!0,!0,w.a,D.bPy,new B.bzc(g),j,j,"Kontakt",a1,"geaendert","id","betreiber_kontakte",D.c7K,j),j))
 f.push(D.c8v)
 return new B.ee(f,j)},
 $S:z+3}
@@ -6579,13 +6579,13 @@ w=""+q
 v="Preispr\xfcfung: "+r
 p=g?v+" von "+w+" sagen Ja ohne Z\xf6gern. Nach der Pr\xfcfregel w\xe4re eine Erh\xf6hung f\xfcr Neukunden zu entscheiden (nur mit deiner Freigabe).":v+" von "+w+" sagen Ja ohne Z\xf6gern. Preis halten."}g=A.a([],x.t)
 for(w=h.length,v=x.p,o=0;o<h.length;h.length===w||(0,A.t)(h),++o){n=h[o]
-u=A.c(C.e.h5(D.oK,new B.cnG(n),new B.cnH(n)).b,l,l,l,l,l,l,l,l,l)
+u=A.c(C.e.h5(D.ot,new B.cnG(n),new B.cnH(n)).b,l,l,l,l,l,l,l,l,l)
 m=A.c(A.h(n.h(0,"anzahl")),l,l,l,l,l,l,l,l,l)
 g.push(A.a([u,m,A.c(n.h(0,k)==null?"\u2013":A.h(n.h(0,k))+" %",l,l,l,l,l,l,l,l,l)],v))}h=q===0?"noch keine Antworten":"ja "+r+" \xb7 mit Bedingung "+A.h(t.h(0,"bedingt"))+" \xb7 nein "+A.h(t.h(0,"nein"))
 w=e.h(0,j)==null?"noch keine Angaben":A.h(e.h(0,j))+" \u20ac im Monat"
 if(e.h(0,i)==null)u="noch keine Daten"
 else{u=A.h(e.h(0,i))
-u=A.S(u,".",",")}return A.X(A.a([new B.f5(D.bRK,g,l,"Noch keine Eintr\xe4ge.",l),C.Q,new B.cY("Gespr\xe4che gef\xfchrt",""+s,l),new B.cY("W\xfcrden 29 \u20ac + 9 \u20ac zahlen",h,l),new B.cY("Schmerzgrenze (Median)",w,l),new B.cY("Tage vom ersten Kontakt bis \u201eZahlt\u201c (Median)",u,l),new A.P(C.iN,A.c(p,D.cPJ,l,l,l,l,l,l,l,l),l)],v),C.a6,l,C.p,C.t,0,C.v)},
+u=A.S(u,".",",")}return A.X(A.a([new B.f5(D.bRK,g,l,"Noch keine Eintr\xe4ge.",l),C.Q,new B.cY("Gespr\xe4che gef\xfchrt",""+s,l),new B.cY("W\xfcrden 29 \u20ac + 9 \u20ac zahlen",h,l),new B.cY("Schmerzgrenze (Median)",w,l),new B.cY("Tage vom ersten Kontakt bis \u201eZahlt\u201c (Median)",u,l),new A.P(C.iN,A.c(p,D.cPK,l,l,l,l,l,l,l,l),l)],v),C.a6,l,C.p,C.t,0,C.v)},
 $S:188}
 B.cnG.prototype={
 $1(d){return d.a===this.a.h(0,"phase")},
@@ -6767,7 +6767,7 @@ $1(d){return this.a.bqh(this.b,d)},
 $S:12}
 B.c0x.prototype={
 $3(d,e,f){var w=null,v=x.p
-return new A.bE(C.dC,w,w,new A.om(A.CW(C.bz,D.atb,"AppSchrift",w),A.dk(!1,C.am,!0,w,new A.au(Math.min(A.aC(d,C.b8,x.m).w.a.a,620),1/0,A.eY(!0,A.X(A.a([new A.P(D.aya,A.aa(A.a([A.at(A.c(this.a.toUpperCase(),w,w,w,w,w,D.bD.afj(13,3),w,w,w),1),A.bT(D.eb,w,w,C.ht,w,D.cJ9,new B.c0w(d),w,w,w,"Schlie\xdfen",w)],v),C.A,w,C.p,C.t,0,w),w),D.avU,A.at(A.db(A.a([new A.ef(this.b,w)],v),w,w,C.b1,w,w,!1),1)],v),C.A,w,C.p,C.t,0,C.v),!1,C.R,!0,!0),w),C.C,D.aty,0,w,w,w,w,w,C.bH),w),w)},
+return new A.bE(C.dC,w,w,new A.om(A.CW(C.bz,D.atb,"AppSchrift",w),A.dk(!1,C.am,!0,w,new A.au(Math.min(A.aC(d,C.b8,x.m).w.a.a,620),1/0,A.eY(!0,A.X(A.a([new A.P(D.aya,A.aa(A.a([A.at(A.c(this.a.toUpperCase(),w,w,w,w,w,D.bD.afj(13,3),w,w,w),1),A.bT(D.eb,w,w,C.ht,w,D.cJa,new B.c0w(d),w,w,w,"Schlie\xdfen",w)],v),C.A,w,C.p,C.t,0,w),w),D.avU,A.at(A.db(A.a([new A.ef(this.b,w)],v),w,w,C.b1,w,w,!1),1)],v),C.A,w,C.p,C.t,0,C.v),!1,C.R,!0,!0),w),C.C,D.aty,0,w,w,w,w,w,C.bH),w),w)},
 $C:"$3",
 $R:3,
 $S:1605}
@@ -6787,7 +6787,7 @@ if(o)r.push(A.c("Ger\xe4testimme",s,s,s,s,s,D.bD.bv(C.c_),s,s,s))
 else if(J.b4(q.db)===1)r.push(A.c(J.j2(q.db).toUpperCase(),s,s,s,s,s,D.bD,s,s,s))
 else{o=A.a([],x.I)
 for(w=J.ap(q.db),v=x.r;w.p();){u=w.gG()
-o.push(new A.bX(u,A.c(u,s,s,C.ax,s,s,s,s,s,s),C.aL,s,v))}r.push(B.cH9(D.N3,s,!0,o,D.cJ7,new B.c_K(q,e),s,"Thorsten (frei, edel)",x.N))}r.push(new A.bE(C.bg,s,s,A.aZ(!1,A.c("PROBE H\xd6REN",s,s,s,s,s,D.bD,s,s,s),s,s,!0,s,s,s,new B.c_L(q),s,s),s))
+o.push(new A.bX(u,A.c(u,s,s,C.ax,s,s,s,s,s,s),C.aL,s,v))}r.push(B.cH9(D.N3,s,!0,o,D.cJ8,new B.c_K(q,e),s,"Thorsten (frei, edel)",x.N))}r.push(new A.bE(C.bg,s,s,A.aZ(!1,A.c("PROBE H\xd6REN",s,s,s,s,s,D.bD,s,s,s),s,s,!0,s,s,s,new B.c_L(q),s,s),s))
 r.push(new A.fn(p.a,new B.c_M(),s,s,x.da))
 r.push(C.as)
 r.push(A.c("BUDGET",s,s,s,s,s,D.bD,s,s,s))
@@ -6820,7 +6820,7 @@ $0(){return this.a.uJ(y.i)},
 $S:0}
 B.c_M.prototype={
 $3(d,e,f){var w=null
-return e==null?C.bd:A.c(e,D.cJ8,w,w,w,w,D.bD.oV(10),w,w,w)},
+return e==null?C.bd:A.c(e,D.cJ9,w,w,w,w,D.bD.oV(10),w,w,w)},
 $S:1608}
 B.c_N.prototype={
 $0(){var w,v
@@ -6840,7 +6840,7 @@ w.mq("MORGENBRIEFING")
 w.uJ(w.aiq())},
 $S:0}
 B.c0p.prototype={
-$3(d,e,f){return A.GQ(D.kl,e>0.12?D.hn:D.eb,D.cJ3,null,e)},
+$3(d,e,f){return A.GQ(D.kl,e>0.12?D.hn:D.eb,D.cJ4,null,e)},
 $S:1609}
 B.c0q.prototype={
 $0(){var w=0,v=A.n(x.H),u,t=this,s
@@ -6924,7 +6924,7 @@ o=A.h(o==null?"\u2013":o)
 n=u.h(0,"zielwert")
 n=A.h(n==null?"\u2013":n)
 m=u.h(0,"einheit")
-q.push("Ist "+o+" / Ziel "+n+" "+A.h(m==null?"":m))}if(B.kR(u.h(0,"frist"))!=null)q.push("Frist "+A.h(B.kR(u.h(0,"frist"))))
+q.push("Ist "+o+" / Ziel "+n+" "+A.h(m==null?"":m))}if(B.ls(u.h(0,"frist"))!=null)q.push("Frist "+A.h(B.ls(u.h(0,"frist"))))
 q=C.e.ab(q," \xb7 ")
 u=J.e(u.h(0,"art"),"zahl")&&!J.e(u.h(0,"ist_quelle"),"kennzahl")?A.bT(l,l,l,D.aHk,l,l,new B.bBq(v,d,u,f),l,l,l,"Istwert eintragen",l):l
 j.push(B.cuA(d,u,"Nr. "+t+" \xb7 "+s,q,r))}return A.X(j,C.a6,l,C.p,C.t,0,C.v)},
@@ -6950,8 +6950,8 @@ B.bBp.prototype={
 $0(){return this.a.c.a.a.cV("jarvis_ziel_ist_setzen",A.O(["p_id",this.b.h(0,"id"),"p_wert",this.c],x.N,x.z),x.X)},
 $S:40}
 B.bHS.prototype={
-$1(d){var w=this,v=null,u=x.p,t=A.X(A.a([A.aV(v,C.X,!1,v,!0,C.u,v,A.aX(),w.a,v,v,v,v,v,2,D.aJd,C.I,!0,v,v,!0,v,!1,v,C.a2,v,v,v,D.cFf,v,v,v,v,v,1,v,v,!1,"\u2022",v,v,v,v,v,!1,v,v,!1,v,!0,v,C.a1,v,v,v,v,v,v,v,v,v,v,v,v,!0,C.T,v,C.Y,v,v,v,v),A.aV(v,C.X,!1,v,!0,C.u,v,A.aX(),w.b,v,v,v,v,v,2,D.aIE,C.I,!0,v,v,!0,v,!1,v,C.a2,v,v,v,D.cFc,v,v,v,v,v,2,v,v,!1,"\u2022",v,v,v,v,v,!1,v,v,!1,v,!0,v,C.a1,v,v,v,v,v,v,v,v,v,v,v,v,!0,C.T,v,C.Y,v,v,v,v),A.aV(v,C.X,!1,v,!0,C.u,v,A.aX(),w.c,v,v,v,v,v,2,D.aJj,C.I,!0,v,v,!0,v,!1,v,C.a2,v,v,v,v,v,v,v,v,v,1,v,v,!1,"\u2022",v,v,v,v,v,!1,v,v,!1,v,!0,v,C.a1,v,v,v,v,v,v,v,v,v,v,v,v,!0,C.T,v,C.Y,v,v,v,v),A.aV(v,C.X,!1,v,!0,C.u,v,A.aX(),w.d,v,v,v,v,v,2,D.aIH,C.I,!0,v,v,!0,v,!1,v,C.a2,v,v,v,v,v,v,v,v,v,1,v,v,!1,"\u2022",v,v,v,v,v,!1,v,v,!1,v,!0,v,C.a1,v,v,v,v,v,v,v,v,v,v,v,v,!0,C.T,v,C.Y,v,v,v,v)],u),C.A,v,C.p,C.ae,0,C.v)
-return A.cr(A.a([A.aZ(!1,C.bm,v,v,!0,v,v,v,new B.bHQ(d),v,v),A.bV(C.dt,D.cFe,new B.bHR(d),v)],u),new A.au(460,v,t,v),v,v,v,D.ajO)},
+$1(d){var w=this,v=null,u=x.p,t=A.X(A.a([A.aV(v,C.X,!1,v,!0,C.u,v,A.aX(),w.a,v,v,v,v,v,2,D.aJd,C.I,!0,v,v,!0,v,!1,v,C.a2,v,v,v,D.cFg,v,v,v,v,v,1,v,v,!1,"\u2022",v,v,v,v,v,!1,v,v,!1,v,!0,v,C.a1,v,v,v,v,v,v,v,v,v,v,v,v,!0,C.T,v,C.Y,v,v,v,v),A.aV(v,C.X,!1,v,!0,C.u,v,A.aX(),w.b,v,v,v,v,v,2,D.aIE,C.I,!0,v,v,!0,v,!1,v,C.a2,v,v,v,D.cFd,v,v,v,v,v,2,v,v,!1,"\u2022",v,v,v,v,v,!1,v,v,!1,v,!0,v,C.a1,v,v,v,v,v,v,v,v,v,v,v,v,!0,C.T,v,C.Y,v,v,v,v),A.aV(v,C.X,!1,v,!0,C.u,v,A.aX(),w.c,v,v,v,v,v,2,D.aJj,C.I,!0,v,v,!0,v,!1,v,C.a2,v,v,v,v,v,v,v,v,v,1,v,v,!1,"\u2022",v,v,v,v,v,!1,v,v,!1,v,!0,v,C.a1,v,v,v,v,v,v,v,v,v,v,v,v,!0,C.T,v,C.Y,v,v,v,v),A.aV(v,C.X,!1,v,!0,C.u,v,A.aX(),w.d,v,v,v,v,v,2,D.aIH,C.I,!0,v,v,!0,v,!1,v,C.a2,v,v,v,v,v,v,v,v,v,1,v,v,!1,"\u2022",v,v,v,v,v,!1,v,v,!1,v,!0,v,C.a1,v,v,v,v,v,v,v,v,v,v,v,v,!0,C.T,v,C.Y,v,v,v,v)],u),C.A,v,C.p,C.ae,0,C.v)
+return A.cr(A.a([A.aZ(!1,C.bm,v,v,!0,v,v,v,new B.bHQ(d),v,v),A.bV(C.dt,D.cFf,new B.bHR(d),v)],u),new A.au(460,v,t,v),v,v,v,D.ajO)},
 $S:14}
 B.bHQ.prototype={
 $0(){A.a4(this.a,!1).am(!1)
@@ -7059,9 +7059,9 @@ p.push(q)}n=w.ht(v,new B.bHY()).gt(0)
 m=w.ht(v,new B.bHZ()).gt(0)
 s=x.p
 r=A.a([A.xH(a0,D.ctI,new B.bI_(a5),a5.d),A.xH(a0,D.ctt,new B.bI0(a5),a5.e)],s)
-if(a5.a.c.b.a==="inhaber")r.push(A.cl(!1,a0,a0,C.wu,a0,a0,D.cFd,D.ajO,a0,a0,a0,new B.bI1(a5,a6,a8),a0,a0))
+if(a5.a.c.b.a==="inhaber")r.push(A.cl(!1,a0,a0,C.wu,a0,a0,D.cFe,D.ajO,a0,a0,a0,new B.bI1(a5,a6,a8),a0,a0))
 r=A.a([A.cd(C.a_,r,C.aN,a0,C.a_,0,8)],s)
-if(n>0||m>0||u>0)r.push(new A.P(C.cP,A.c("L\xfccken: "+n+" ohne Frist, "+m+" ohne Verantwortlichen, "+u+" ohne Abnahmekriterium.",a0,a0,a0,a0,a0,D.cru,a0,a0,a0),a0))
+if(n>0||m>0||u>0)r.push(new A.P(C.cP,A.c("L\xfccken: "+n+" ohne Frist, "+m+" ohne Verantwortlichen, "+u+" ohne Abnahmekriterium.",a0,a0,a0,a0,a0,D.crv,a0,a0,a0),a0))
 if(w.ga7(v))r.push(new A.P(C.fr,A.c("Keine Aufgaben.",a0,a0,a0,a0,a0,D.mM,a0,a0,a0),a0))
 for(w=D.zd.geI(),w=w.gT(w),q=x.s;w.p();){p=w.gG()
 if(t.h(0,p)!=null){o=D.zd.h(0,p)
@@ -7074,7 +7074,7 @@ e=A.a([J.e(h.h(0,"quelle"),"portal")?"Portal":"JARVIS"],q)
 if(h.h(0,a1)!=null)e.push(A.h(h.h(0,a1)).toUpperCase())
 d=h.h(0,a2)
 if(A.h(d==null?"":d).length!==0)e.push("verantwortlich: "+A.h(h.h(0,a2)))
-e.push(B.kR(h.h(0,"frist"))==null?"ohne Frist":"Frist "+A.h(B.kR(h.h(0,"frist"))))
+e.push(B.ls(h.h(0,"frist"))==null?"ohne Frist":"Frist "+A.h(B.ls(h.h(0,"frist"))))
 d=h.h(0,a3)
 if(A.h(d==null?"":d).length!==0)e.push("blockiert: "+A.h(h.h(0,a3)))
 d=h.h(0,"abnahme")
@@ -7139,7 +7139,7 @@ B.bzZ.prototype={
 $3(d,e,f){var w,v,u,t,s,r,q,p,o,n,m,l=null,k="faellig",j="naechste_pruefung",i="pruef_notiz",h=J.fH(e,new B.bzT()),g=A.G(h,h.$ti.i("x.E"))
 C.e.bi(g,new B.bzU())
 h=this.a
-w=A.a([new A.bE(C.bg,l,l,A.cl(!1,l,l,C.wu,l,l,D.cQ4,D.ajZ,l,l,l,new B.bzV(h,d,f),l,l),l)],x.p)
+w=A.a([new A.bE(C.bg,l,l,A.cl(!1,l,l,C.wu,l,l,D.cQ5,D.ajZ,l,l,l,new B.bzV(h,d,f),l,l),l)],x.p)
 if(g.length===0)w.push(new A.P(C.fr,A.c("Keine offenen Wiedervorlagen.",l,l,l,l,l,D.mM,l,l,l),l))
 for(v=g.length,u=x.N,t=x.s,s=0;s<g.length;g.length===v||(0,A.t)(g),++s){r=g[s]
 q=A.h(r.h(0,"nummer"))
@@ -7147,14 +7147,14 @@ p=A.h(r.h(0,"titel"))
 o=J.e(r.h(0,"status"),k)
 n=A.a([],t)
 if(J.e(r.h(0,"status"),k))n.push("F\xc4LLIG")
-switch(r.h(0,"art")){case"datum":m=B.kR(r.h(0,k))
+switch(r.h(0,"art")){case"datum":m=B.ls(r.h(0,k))
 m="am "+(m==null?"\u2013":m)
 break
 case"bedingung":m="wenn: "+A.h(r.h(0,"bedingung"))
 break
 default:m="ohne Datum"
 break}n.push(m)
-if(B.kR(r.h(0,j))!=null)n.push("n\xe4chste Pr\xfcfung "+A.h(B.kR(r.h(0,j))))
+if(B.ls(r.h(0,j))!=null)n.push("n\xe4chste Pr\xfcfung "+A.h(B.ls(r.h(0,j))))
 m=r.h(0,i)
 if(A.h(m==null?"":m).length!==0)n.push(A.h(r.h(0,i)))
 n=C.e.ab(n," \xb7 ")
@@ -7227,7 +7227,7 @@ t=A.a([A.h(v.h(0,"kategorie")),A.h(v.h(0,"art")),A.h(v.h(0,"status"))],w)
 if(!J.e(v.h(0,q),"normal"))t.push(A.h(v.h(0,q)))
 t.push("Quelle "+A.h(v.h(0,"quelle")))
 t.push("Version "+A.h(v.h(0,"version")))
-if(B.kR(v.h(0,p))!=null){s=B.kR(v.h(0,p))
+if(B.ls(v.h(0,p))!=null){s=B.ls(v.h(0,p))
 s.toString
 t.push(s)}t=A.c(C.e.ab(t," \xb7 "),r,r,r,r,r,r,r,r,r)
 v=v.h(0,"inhalt")
@@ -7254,7 +7254,7 @@ w=D.a8h.h(0,e.h(0,v))
 return C.f.aJ(u,w==null?2:w)},
 $S:153}
 B.bnQ.prototype={
-$3(d,e,f){var w,v,u,t,s,r=null,q="verantwortlich",p="geaendert",o=x.p,n=A.a([D.cAi,C.Q],o),m=J.aP(e)
+$3(d,e,f){var w,v,u,t,s,r=null,q="verantwortlich",p="geaendert",o=x.p,n=A.a([D.cAj,C.Q],o),m=J.aP(e)
 if(m.ga7(e))n.push(new A.P(C.fr,A.c("Noch keine Risiken eingelesen (tool/risiken_einlesen.sh).",r,r,r,r,r,D.mM,r,r,r),r))
 for(m=m.gT(e),w=x.s;m.p();){v=m.gG()
 u=A.c(A.h(v.h(0,"titel")),r,r,r,r,r,r,r,r,r)
@@ -7262,7 +7262,7 @@ t=A.a(["Stufe "+A.h(v.h(0,"prioritaet"))],w)
 s=v.h(0,q)
 if(A.h(s==null?"":s).length!==0)t.push("zust\xe4ndig: "+A.h(v.h(0,q)))
 t.push(A.h(v.h(0,"status")))
-if(B.kR(v.h(0,p))!=null){s=B.kR(v.h(0,p))
+if(B.ls(v.h(0,p))!=null){s=B.ls(v.h(0,p))
 s.toString
 t.push("Stand "+s)}t=A.c(C.e.ab(t," \xb7 "),r,r,r,r,r,r,r,r,r)
 v=v.h(0,"inhalt")
@@ -7304,7 +7304,7 @@ r=u.h(0,"inhalt")
 w.push(A.FN(A.a([A.kI(A.h(r==null?"":r),q,q,q)],o),C.dN,q,C.O,!1,q,q,s,C.R,t))}return A.X(w,C.a6,q,C.p,C.t,0,C.v)},
 $S:115}
 B.aUG.prototype={
-$1(d){return D.cmy.m(0,d.h(0,"art"))===this.a.d},
+$1(d){return D.cmz.m(0,d.h(0,"art"))===this.a.d},
 $S:9}
 B.b3i.prototype={
 $0(){return this.a.c.a.lj("jarvis_gespraech",100,"zeit")},
@@ -7350,7 +7350,7 @@ q=C.e.ci(A.a(["sehr","etwas","gar_nicht"],x.s),0,new B.b7P(s))
 p=B.js(c3.h(0,"kohorten"))
 o=B.js(c3.h(0,"pilot_verlauf"))
 n=B.js(c3.h(0,"pilotbetriebe"))
-c1=A.c(r===0?"Noch keine echten Betriebe. Die Zahlen f\xfcllen sich von selbst, sobald Pilotbetriebe arbeiten. Testkonten z\xe4hlen nicht.":"Aus "+r+" echten Betrieben, Testkonten ausgenommen. Bei so wenigen Betrieben sind das Hinweise, keine Statistik.",D.cJg,a7,a7,a7,a7,a7,a7,a7,a7)
+c1=A.c(r===0?"Noch keine echten Betriebe. Die Zahlen f\xfcllen sich von selbst, sobald Kunden arbeiten. Testkonten z\xe4hlen nicht.":"Aus "+r+" echten Betrieben, Testkonten ausgenommen. Bei so wenigen Betrieben sind das Hinweise, keine Statistik.",D.cJh,a7,a7,a7,a7,a7,a7,a7,a7)
 v=u.h(0,b0)
 v=A.h(v==null?0:v)
 m=u.h(0,b1)==null?b2:A.h(u.h(0,b1))+" % ("+A.h(u.h(0,"aktiviert_7"))+" von "+A.h(u.h(0,"aktivierung_messbar"))+")"
@@ -7377,13 +7377,11 @@ f=e+" $ / "+A.S(d,".",",")+" $ ("+A.h(f.a(t.h(0,b5)).h(0,b6))+" Betriebe)"}e=thi
 d=e.c
 a0=x.p
 f=A.a([c1,C.Q,new B.cY("1 \xb7 Aktive Betriebe (Angebot oder Rechnung in 28 Tagen)",v+" von "+r,a7),new B.cY("2 \xb7 Aktivierung (erste Rechnung binnen 7 Tagen)",m,a7),new B.cY("   Stunden bis zur ersten Rechnung (Median)",l,a7),new B.cY("3 \xb7 Abnahme bis Rechnung (Median, Ziel unter 1 Tag)",k,a7),new B.cY("4 \xb7 Rechnung bis Zahlung (Median)",j,a7),new B.cY("5 \xb7 \u201eSehr entt\xe4uscht\u201c ohne betravo (Ziel \xfcber 40 %)",i,a7),new B.cY("Rohertrag im Monat (Ziel \xfcber 80 %)",h,a7),new B.cY("Kosten je aktivem Betrieb im Monat",g,a7),new B.cY("KI-Kosten je Betrieb im Monat (h\xf6chster / Median)",f,a7),new B.asE(d,a7)],a0)
-if(n.length!==0){c1=B.kR(c3.h(0,"pilot_kostenlos_bis"))
-if(c1==null)c1=b7
-c1=A.a([C.as,D.ctd,A.c("\u201eWie entt\xe4uscht w\xe4ren Sie, wenn es betravo morgen nicht mehr g\xe4be?\u201c Kostenloser Zeitraum endet am "+c1+".",a7,a7,a7,a7,a7,A.Y(a7,a7,$.u?C.w:C.x,a7,a7,a7,a7,a7,a7,a7,a7,13,a7,a7,a7,a7,a7,!0,a7,a7,a7,a7,a7,a7,a7,a7),a7,a7,a7)],a0)
+if(n.length!==0){c1=A.a([C.as,D.cuy,A.c("\u201eWie entt\xe4uscht w\xe4ren Sie, wenn es betravo morgen nicht mehr g\xe4be?\u201c Nach 30 Tagen kommt je Kunde die Aufgabe zum Gespr\xe4ch \xfcber Ziele und Erfolgsgarantie.",a7,a7,a7,a7,a7,A.Y(a7,a7,$.u?C.w:C.x,a7,a7,a7,a7,a7,a7,a7,a7,13,a7,a7,a7,a7,a7,!0,a7,a7,a7,a7,a7,a7,a7,a7),a7,a7,a7)],a0)
 for(v=n.length,d=d.b.a==="inhaber",a1=0;a1<n.length;n.length===v||(0,A.t)(n),++a1){a2=n[a1]
 m=a2.h(0,"name")
 m=A.h(m==null?"Betrieb":m)
-l=B.kR(a2.h(0,"registriert"))
+l=B.ls(a2.h(0,"registriert"))
 if(l==null)l=b7
 k=a2.h(0,a8)
 k=D.a86.h(0,A.h(k==null?"":k))
@@ -7391,13 +7389,13 @@ if(k==null)k=""
 j=d?A.yz(a7,a7,a7,a7,new B.b7Q(),a7,new B.b7R(e,c2,a2,c4),C.dv,a7,"Antwort eintragen",w):a7
 c1.push(B.cuA(c2,j,m,"seit "+l+" \xb7 "+k,!1))}C.e.B(f,c1)}if(p.length!==0){c1=A.a([],x.t)
 for(w=p.length,v=x.f,a1=0;a1<p.length;p.length===w||(0,A.t)(p),++a1){a3=p[a1]
-m=B.kR(a3.h(0,"woche"))
+m=B.ls(a3.h(0,"woche"))
 m=A.a([A.c(m==null?b7:m,a7,a7,a7,a7,a7,a7,a7,a7,a7),A.c(A.h(a3.h(0,a9)),a7,a7,a7,a7,a7,a7,a7,a7,a7)],a0)
-for(a4=0;a4<7;++a4){a5=D.bNl[a4]
+for(a4=0;a4<7;++a4){a5=D.bNk[a4]
 l=c0.a(a3.h(0,"w"))
-m.push(A.c((l==null?a7:l.h(0,a5))==null?b7:A.h(v.a(a3.h(0,"w")).h(0,a5))+" %",a7,a7,a7,a7,a7,a7,a7,a7,a7))}c1.push(m)}C.e.B(f,A.a([C.as,D.ctp,new B.f5(D.bIa,c1,a7,b8,a7)],a0))}if(o.length>1){c1=A.a([],x.t)
+m.push(A.c((l==null?a7:l.h(0,a5))==null?b7:A.h(v.a(a3.h(0,"w")).h(0,a5))+" %",a7,a7,a7,a7,a7,a7,a7,a7,a7))}c1.push(m)}C.e.B(f,A.a([C.as,D.ctp,new B.f5(D.bI9,c1,a7,b8,a7)],a0))}if(o.length>1){c1=A.a([],x.t)
 for(w=o.length,v=x.f,a1=0;a1<o.length;o.length===w||(0,A.t)(o),++a1){a6=o[a1]
-m=B.kR(a6.h(0,"tag"))
+m=B.ls(a6.h(0,"tag"))
 m=A.c(m==null?b7:m,a7,a7,a7,a7,a7,a7,a7,a7,a7)
 l=c0.a(a6.h(0,b9))
 l=l==null?a7:l.h(0,a9)
@@ -7406,7 +7404,7 @@ k=c0.a(a6.h(0,b9))
 k=k==null?a7:k.h(0,b0)
 k=A.c(A.h(k==null?b7:k),a7,a7,a7,a7,a7,a7,a7,a7,a7)
 j=c0.a(a6.h(0,b9))
-c1.push(A.a([m,l,k,A.c((j==null?a7:j.h(0,b1))==null?b7:A.h(v.a(a6.h(0,b9)).h(0,b1))+" %",a7,a7,a7,a7,a7,a7,a7,a7,a7)],a0))}C.e.B(f,A.a([C.as,D.cyu,new B.f5(D.bF8,c1,a7,b8,a7)],a0))}f.push(C.W)
+c1.push(A.a([m,l,k,A.c((j==null?a7:j.h(0,b1))==null?b7:A.h(v.a(a6.h(0,b9)).h(0,b1))+" %",a7,a7,a7,a7,a7,a7,a7,a7,a7)],a0))}C.e.B(f,A.a([C.as,D.cyv,new B.f5(D.bF8,c1,a7,b8,a7)],a0))}f.push(C.W)
 f.push(A.c("Der W\xe4chter h\xe4lt die Zahlen t\xe4glich fest und meldet sich, wenn Betriebe 28 Tage nichts mehr anlegen. Zahlungsbereitschaft aus den Gespr\xe4chen steht unter Marketing und Vertrieb.",a7,a7,a7,a7,a7,A.Y(a7,a7,$.u?C.w:C.x,a7,a7,a7,a7,a7,a7,a7,a7,13,a7,a7,a7,a7,a7,!0,a7,a7,a7,a7,a7,a7,a7,a7),a7,a7,a7))
 return A.X(f,C.a6,a7,C.p,C.t,0,C.v)},
 $S:188}
@@ -7447,16 +7445,16 @@ case 1:return A.l(u,v)}})
 return A.m($async$$0,v)},
 $S:48}
 B.b1h.prototype={
-$3(d,e,f){var w,v,u,t,s,r,q,p,o,n=null,m="ausfuehrung",l="laeufe_30",k="nie_gelaufen",j=x.p,i=A.a([D.cBw],j)
+$3(d,e,f){var w,v,u,t,s,r,q,p,o,n=null,m="ausfuehrung",l="laeufe_30",k="nie_gelaufen",j=x.p,i=A.a([D.cBx],j)
 for(w=J.ap(e),v=x.j,u=x.s;w.p();){t=w.gG()
 s=A.c(A.h(t.h(0,"wer")),n,n,n,n,n,C.aI,n,n,n)
 r=D.a89.h(0,A.h(t.h(0,m)))
 if(r==null)r=D.Ii
 q=D.a89.h(0,A.h(t.h(0,m)))
 if(q==null)q=D.Ii
-q=A.a([s,new B.l1(r.a,q.b,n)],j)
+q=A.a([s,new B.l0(r.a,q.b,n)],j)
 s=A.bR(t.h(0,"fehler"))
-if((s==null?0:s)>0)q.push(new B.l1(A.h(t.h(0,"fehler"))+" Fehler",D.nQ,n))
+if((s==null?0:s)>0)q.push(new B.l0(A.h(t.h(0,"fehler"))+" Fehler",D.nQ,n))
 s=t.h(0,"kann")
 s=A.c("Kann: "+A.h(s==null?"\u2013":s),n,n,n,n,n,n,n,n,n)
 r=t.h(0,"kann_nicht")
@@ -7596,7 +7594,7 @@ $0(){return this.a.d=this.b},
 $S:0}
 B.ccC.prototype={
 $3(d,e,f){var w=null
-return new A.P(C.NW,A.xH(D.cPj,A.c(this.b?"Test":"Testdaten einblenden",w,w,w,w,w,w,w,w,w),new B.ccB(this.a),e),w)},
+return new A.P(C.NW,A.xH(D.cPk,A.c(this.b?"Test":"Testdaten einblenden",w,w,w,w,w,w,w,w,w),new B.ccB(this.a),e),w)},
 $S:1614}
 B.ccB.prototype={
 $1(d){var w=this.a
@@ -7830,7 +7828,7 @@ t(A.a2,[B.eM,B.a9j,B.YR,B.Xh,B.FD,B.Z4,B.GK,B.KO,B.Ka,B.a2k,B.a2U,B.Yw,B.Gz,B.LE
 t(A.a0,[B.RQ,B.aG4,B.a7Z,B.aBT,B.a6X,B.aDV,B.a8a,B.aM1,B.a82,B.aJs,B.abn,B.aDk,B.ad4,B.ayR,B.aCE,B.a5t,B.aGE,B.PV,B.acq])
 t(A.VW,[B.c3n,B.cz2,B.cz4,B.cz5,B.cvV,B.cvW,B.b1J,B.cm7,B.cm8,B.cby,B.aVf,B.aV6,B.aV7,B.aV8,B.aV9,B.aVa,B.aVb,B.aVc,B.aVd,B.aVe,B.c0H,B.c0I,B.c0J,B.c0K,B.c0P,B.c0M,B.c0Q,B.c0L,B.bVT,B.bVW,B.bVX,B.bW_,B.bW2,B.bW0,B.bT5,B.bSZ,B.bSY,B.bT3,B.bT4,B.bSU,B.bSK,B.bSO,B.bSN,B.bSM,B.bSL,B.bSS,B.aQt,B.aQu,B.aQw,B.aQC,B.aQx,B.aQA,B.brz,B.brB,B.brC,B.brF,B.brL,B.brJ,B.ciC,B.b7l,B.b7j,B.b7i,B.b7f,B.b7g,B.bjz,B.bjy,B.bjw,B.b8h,B.b8i,B.b8k,B.b8t,B.b8p,B.b8q,B.b8n,B.b8r,B.b8m,B.b8s,B.b8l,B.byc,B.bya,B.byd,B.b7N,B.b7L,B.c2g,B.c29,B.c25,B.c24,B.c2j,B.c2w,B.c2s,B.c2n,B.c2x,B.c2r,B.c2y,B.c2l,B.c2m,B.c2q,B.c2z,B.c2o,B.c2A,B.cox,B.coA,B.cow,B.coB,B.cov,B.coC,B.coD,B.cou,B.b8g,B.c1h,B.c1j,B.c1i,B.c1l,B.b8F,B.b8A,B.b8D,B.aTa,B.aT9,B.aTb,B.aT8,B.aTc,B.aT7,B.aTo,B.aTg,B.aTl,B.aTf,B.aTe,B.aTn,B.aTd,B.cio,B.cin,B.ciq,B.aUw,B.aUx,B.aUE,B.aUA,B.aUz,B.aUB,B.aUC,B.b_B,B.b_E,B.b_F,B.b_I,B.b_X,B.b_V,B.b_O,B.b_P,B.b_M,B.b_R,B.b_L,B.b_S,B.b_K,B.b_J,B.ckG,B.ckT,B.ckP,B.ckU,B.ckW,B.ckO,B.ckY,B.ckN,B.ckL,B.ckM,B.cl_,B.ckK,B.bj9,B.bj3,B.bj5,B.bj7,B.bZI,B.bZJ,B.bZL,B.bZR,B.bZO,B.bZP,B.bZM,B.bas,B.bap,B.bzd,B.bz7,B.bz9,B.bzb,B.cnI,B.cnH,B.c0C,B.c0s,B.c0t,B.c0A,B.c0B,B.c0e,B.c_H,B.c0m,B.c07,B.c08,B.c02,B.c03,B.c04,B.c05,B.c01,B.c_W,B.c_X,B.c_Z,B.c_T,B.c_U,B.c_V,B.c_Q,B.c_R,B.c_S,B.c0j,B.c0k,B.c0l,B.c0_,B.c09,B.c0c,B.c0d,B.c0f,B.c0g,B.c0h,B.c0i,B.c0u,B.c0w,B.c_I,B.c_J,B.c_L,B.c_N,B.c0z,B.c0o,B.c0q,B.c0n,B.c1O,B.c1N,B.bBr,B.bBq,B.bBp,B.bHQ,B.bHR,B.bHT,B.bHM,B.bHL,B.bHN,B.bHK,B.bHO,B.bHJ,B.bHP,B.bHI,B.bI2,B.bHV,B.bHU,B.bI1,B.bzO,B.bzP,B.bzR,B.bzY,B.bzV,B.bzS,B.bW5,B.bW4,B.bW8,B.bnP,B.bqV,B.aUH,B.b3i,B.b7S,B.b7O,B.b1g,B.bJE,B.ccu,B.ccx,B.ccw,B.ccy,B.ccD,B.ccE,B.ccz,B.cp2,B.bvK,B.bvD,B.bvH,B.cqS,B.cqT,B.cqU,B.cqV,B.cqK,B.cqJ,B.cqO,B.cqI,B.cqP,B.cqH,B.cr6,B.cqX,B.cr7])
 t(A.VX,[B.c3o,B.cz6,B.c7n,B.ca8,B.bWa,B.cm3,B.cm5,B.cm6,B.cbA,B.bVY,B.brD,B.ciB,B.bye,B.c2v,B.czA,B.b8E,B.cir,B.b_G,B.b_Z,B.cDt,B.cDu,B.cl0,B.ckS,B.bj2,B.bZN,B.c06,B.c_O,B.bzU,B.bnO,B.b7P,B.bvJ])
-t(A.Q,[B.AR,B.ir,B.cw,B.l1,B.f5,B.cY,B.Ew,B.ye,B.ak4,B.aEW,B.aDN,B.aFA,B.aCF,B.aKz,B.C9,B.x7,B.ag2,B.zs,B.RV,B.aF6,B.aCD,B.aBS,B.aeI,B.asK,B.SM,B.alV,B.aqW,B.ame,B.a3Z,B.am8,B.Z_,B.amh,B.afq,B.afN,B.ajD,B.aqG,B.amM,B.av8,B.aLy,B.a4Q,B.a4v,B.arX,B.asE,B.V9,B.akC,B.am9,B.ajZ,B.atr,B.ee,B.ajv])
+t(A.Q,[B.AR,B.ir,B.cw,B.l0,B.f5,B.cY,B.Ew,B.ye,B.ak4,B.aEW,B.aDN,B.aFA,B.aCF,B.aKz,B.C9,B.x7,B.ag2,B.zs,B.RV,B.aF6,B.aCD,B.aBS,B.aeI,B.asK,B.SM,B.alV,B.aqW,B.ame,B.a3Z,B.am8,B.Z_,B.amh,B.afq,B.afN,B.ajD,B.aqG,B.amM,B.av8,B.aLy,B.a4Q,B.a4v,B.arX,B.asE,B.V9,B.akC,B.am9,B.ajZ,B.atr,B.ee,B.ajv])
 t(A.aBU,[B.FI,B.y7,B.Tb,B.j6,B.tc])
 t(A.ae,[B.au2,B.b7n,B.fX,B.am7,B.YX,B.b8J,B.cp1,B.aqt,B.os,B.aM7,B.bG])
 u(B.aNt,B.ad4)
@@ -7838,12 +7836,12 @@ u(B.a7Y,B.aNt)
 t(A.Wv,[B.aH5,B.aDU,B.aMa])
 w(B.ad4,A.hC)
 v(B.aNt,A.ff)})()
-A.cY0(b.typeUniverse,JSON.parse('{"eM":{"a2":[],"f":[]},"cw":{"Q":[],"f":[]},"RQ":{"a0":["eM<1>"]},"AR":{"Q":[],"f":[]},"ir":{"Q":[],"f":[]},"l1":{"Q":[],"f":[]},"f5":{"Q":[],"f":[]},"cY":{"Q":[],"f":[]},"Ew":{"Q":[],"f":[]},"ye":{"Q":[],"f":[]},"a9j":{"a2":[],"f":[]},"ak4":{"Q":[],"f":[]},"aEW":{"Q":[],"f":[]},"aDN":{"Q":[],"f":[]},"aFA":{"Q":[],"f":[]},"aCF":{"Q":[],"f":[]},"aKz":{"Q":[],"f":[]},"aG4":{"a0":["a9j"]},"YR":{"a2":[],"f":[]},"Xh":{"a2":[],"f":[]},"FD":{"a2":[],"f":[]},"SM":{"Q":[],"f":[]},"C9":{"Q":[],"f":[]},"x7":{"Q":[],"f":[]},"ag2":{"Q":[],"f":[]},"zs":{"Q":[],"f":[]},"RV":{"Q":[],"f":[]},"a7Z":{"a0":["YR"]},"aF6":{"Q":[],"f":[]},"aCD":{"Q":[],"f":[]},"aBT":{"a0":["Xh"]},"aBS":{"Q":[],"f":[]},"a6X":{"a0":["FD"]},"aeI":{"Q":[],"f":[]},"asK":{"Q":[],"f":[]},"alV":{"Q":[],"f":[]},"aqW":{"Q":[],"f":[]},"ame":{"Q":[],"f":[]},"Z4":{"a2":[],"f":[]},"GK":{"a2":[],"f":[]},"KO":{"a2":[],"f":[]},"a3Z":{"Q":[],"f":[]},"am8":{"Q":[],"f":[]},"aDV":{"a0":["Z4"]},"a8a":{"a0":["GK"]},"aM1":{"a0":["KO"]},"Ka":{"a2":[],"f":[]},"Z_":{"Q":[],"f":[]},"a82":{"a0":["Ka"]},"amh":{"Q":[],"f":[]},"afq":{"Q":[],"f":[]},"a2k":{"a2":[],"f":[]},"aJs":{"a0":["a2k"]},"afN":{"Q":[],"f":[]},"ajD":{"Q":[],"f":[]},"a2U":{"a2":[],"f":[]},"abn":{"a0":["a2U"]},"Yw":{"a2":[],"f":[]},"aqG":{"Q":[],"f":[]},"aDk":{"a0":["Yw"]},"amM":{"Q":[],"f":[]},"av8":{"Q":[],"f":[]},"aLy":{"Q":[],"f":[]},"Gz":{"a2":[],"f":[]},"a7Y":{"a0":["Gz"],"ff":[]},"aH5":{"aQ":[]},"aDU":{"aQ":[]},"aMa":{"aQ":[]},"LE":{"a2":[],"f":[]},"N_":{"a2":[],"f":[]},"a4Q":{"Q":[],"f":[]},"ayR":{"a0":["LE"]},"a4v":{"Q":[],"f":[]},"aCE":{"a0":["N_"]},"arX":{"Q":[],"f":[]},"asE":{"Q":[],"f":[]},"V9":{"Q":[],"f":[]},"akC":{"Q":[],"f":[]},"am9":{"Q":[],"f":[]},"ajZ":{"Q":[],"f":[]},"atr":{"Q":[],"f":[]},"Va":{"a2":[],"f":[]},"a0p":{"a2":[],"f":[]},"ee":{"Q":[],"f":[]},"a5t":{"a0":["Va"]},"aGE":{"a0":["a0p"]},"a36":{"a2":[],"f":[]},"PV":{"a0":["a36"]},"KT":{"a2":[],"f":[]},"acq":{"a0":["KT"]},"ajv":{"Q":[],"f":[]}}'))
+A.cY0(b.typeUniverse,JSON.parse('{"eM":{"a2":[],"f":[]},"cw":{"Q":[],"f":[]},"RQ":{"a0":["eM<1>"]},"AR":{"Q":[],"f":[]},"ir":{"Q":[],"f":[]},"l0":{"Q":[],"f":[]},"f5":{"Q":[],"f":[]},"cY":{"Q":[],"f":[]},"Ew":{"Q":[],"f":[]},"ye":{"Q":[],"f":[]},"a9j":{"a2":[],"f":[]},"ak4":{"Q":[],"f":[]},"aEW":{"Q":[],"f":[]},"aDN":{"Q":[],"f":[]},"aFA":{"Q":[],"f":[]},"aCF":{"Q":[],"f":[]},"aKz":{"Q":[],"f":[]},"aG4":{"a0":["a9j"]},"YR":{"a2":[],"f":[]},"Xh":{"a2":[],"f":[]},"FD":{"a2":[],"f":[]},"SM":{"Q":[],"f":[]},"C9":{"Q":[],"f":[]},"x7":{"Q":[],"f":[]},"ag2":{"Q":[],"f":[]},"zs":{"Q":[],"f":[]},"RV":{"Q":[],"f":[]},"a7Z":{"a0":["YR"]},"aF6":{"Q":[],"f":[]},"aCD":{"Q":[],"f":[]},"aBT":{"a0":["Xh"]},"aBS":{"Q":[],"f":[]},"a6X":{"a0":["FD"]},"aeI":{"Q":[],"f":[]},"asK":{"Q":[],"f":[]},"alV":{"Q":[],"f":[]},"aqW":{"Q":[],"f":[]},"ame":{"Q":[],"f":[]},"Z4":{"a2":[],"f":[]},"GK":{"a2":[],"f":[]},"KO":{"a2":[],"f":[]},"a3Z":{"Q":[],"f":[]},"am8":{"Q":[],"f":[]},"aDV":{"a0":["Z4"]},"a8a":{"a0":["GK"]},"aM1":{"a0":["KO"]},"Ka":{"a2":[],"f":[]},"Z_":{"Q":[],"f":[]},"a82":{"a0":["Ka"]},"amh":{"Q":[],"f":[]},"afq":{"Q":[],"f":[]},"a2k":{"a2":[],"f":[]},"aJs":{"a0":["a2k"]},"afN":{"Q":[],"f":[]},"ajD":{"Q":[],"f":[]},"a2U":{"a2":[],"f":[]},"abn":{"a0":["a2U"]},"Yw":{"a2":[],"f":[]},"aqG":{"Q":[],"f":[]},"aDk":{"a0":["Yw"]},"amM":{"Q":[],"f":[]},"av8":{"Q":[],"f":[]},"aLy":{"Q":[],"f":[]},"Gz":{"a2":[],"f":[]},"a7Y":{"a0":["Gz"],"ff":[]},"aH5":{"aQ":[]},"aDU":{"aQ":[]},"aMa":{"aQ":[]},"LE":{"a2":[],"f":[]},"N_":{"a2":[],"f":[]},"a4Q":{"Q":[],"f":[]},"ayR":{"a0":["LE"]},"a4v":{"Q":[],"f":[]},"aCE":{"a0":["N_"]},"arX":{"Q":[],"f":[]},"asE":{"Q":[],"f":[]},"V9":{"Q":[],"f":[]},"akC":{"Q":[],"f":[]},"am9":{"Q":[],"f":[]},"ajZ":{"Q":[],"f":[]},"atr":{"Q":[],"f":[]},"Va":{"a2":[],"f":[]},"a0p":{"a2":[],"f":[]},"ee":{"Q":[],"f":[]},"a5t":{"a0":["Va"]},"aGE":{"a0":["a0p"]},"a36":{"a2":[],"f":[]},"PV":{"a0":["a36"]},"KT":{"a2":[],"f":[]},"acq":{"a0":["KT"]},"ajv":{"Q":[],"f":[]}}'))
 var y={e:"Erkenne wiederkehrende Probleme und schlage Eintr\xe4ge f\xfcr die Wissensdatenbank vor (Frage + Antwort).",i:"Guten Abend, Mr. B. Ich bin JARVIS. Womit darf ich behilflich sein?",g:"JARVIS wurde aufgrund des erreichten monatlichen API Budgets pausiert. Deine Unternehmensdaten und bisherigen Berichte bleiben verf\xfcgbar. Neue KI Aktivit\xe4ten werden nach Beginn des n\xe4chsten Abrechnungsmonats und erfolgreicher Budgetpr\xfcfung wieder aktiviert.",C:"Priorisiere den Backlog nach Wirkung und Aufwand, nenne fehlende Funktionen aus Nutzung und Feedback und schlage eine Roadmap f\xfcr 3 Monate vor.",k:"Pr\xfcfe die Fristen auf L\xfccken, erstelle eine Pr\xfcfliste f\xfcr die n\xe4chsten 30 Tage und kennzeichne, was ein Anwalt oder Steuerberater pr\xfcfen muss.",v:"Pr\xfcfe die technische Lage auf Fehler, Sicherheits- und Leistungsrisiken und nenne konkrete Verbesserungen.",h:"application/vnd.openxmlformats-officedocument.spreadsheetml.sheet",D:"z. B. Empfehlung, Messe, Webseite, Innung"}
 var x=(function rtii(){var w=A.av
 return{bz:w("a3"),d0:w("xk<os>"),w:w("aH<i,i>"),R:w("aH<i,@>"),r:w("bX<i>"),d:w("bX<i?>"),g8:w("bu"),fh:w("z<a3>"),aa:w("z<v0>"),b8:w("z<v1>"),bg:w("z<t1>"),I:w("z<bX<i>>"),ac:w("z<bX<i?>>"),A:w("z<bG>"),M:w("z<am<I<ad<i,@>>>>"),U:w("z<am<ae>>"),cY:w("z<am<os>>"),i:w("z<am<ae?>>"),aF:w("z<jz>"),E:w("z<I<i>>"),t:w("z<I<f>>"),Y:w("z<ad<i,@>>"),gr:w("z<hy>"),Z:w("z<jj<i>>"),L:w("z<+(i,i)>"),C:w("z<+(Z,Z,Z)>"),s:w("z<i>"),fr:w("z<au2>"),ej:w("z<A>"),p:w("z<f>"),eQ:w("z<Z>"),a:w("z<r>"),eH:w("bZ"),d3:w("c_<PV>"),J:w("eM<I<I<ad<i,@>>>>"),v:w("eM<I<ad<i,@>>>"),x:w("eM<I<ae>>"),G:w("eM<ad<i,@>>"),eu:w("eM<+(I<ad<i,@>>,I<ad<i,@>>)>"),dE:w("eM<+(ad<i,@>,I<ad<i,@>>,I<ad<i,@>>,I<ad<i,@>>)>"),aC:w("eM<+(ad<i,@>,I<ad<i,@>>,I<ad<i,@>>,ad<i,@>)>"),k:w("I<bZ>"),dR:w("I<I<ad<i,@>>>"),D:w("I<ad<i,@>>"),Q:w("I<ae>"),dy:w("I<i>"),j:w("I<@>"),V:w("ad<i,ae>"),a3:w("ad<i,w>"),P:w("ad<i,@>"),g6:w("ad<i,r>"),f:w("ad<@,@>"),b:w("ad<i,I<ad<i,@>>>"),hd:w("ad<i,ad<i,ae>>"),bZ:w("ad<i,ad<i,@>>"),B:w("el<+(i,i),i>"),dv:w("af<i,i>"),h:w("af<i,bX<i>>"),g4:w("bj"),m:w("o3"),fL:w("cg"),K:w("ae"),_:w("iu<i>"),d7:w("+(I<ad<i,@>>,I<ad<i,@>>)"),dL:w("+(r,r)"),h6:w("+(r,r,r)"),aS:w("+(ad<i,@>,I<ad<i,@>>,I<ad<i,@>>,I<ad<i,@>>)"),h2:w("+(ad<i,@>,I<ad<i,@>>,I<ad<i,@>>,ad<i,@>)"),N:w("i"),c:w("ax"),dJ:w("br<E>"),O:w("o<i>"),hf:w("o<w>"),b4:w("o<r>"),h0:w("fn<w>"),cl:w("fn<Z>"),da:w("fn<i?>"),e:w("d5<w>"),cd:w("d5<Z>"),eL:w("d5<i?>"),F:w("y<+(i,i)>"),fp:w("y<wg>"),l:w("f"),dG:w("bI<os>"),co:w("bI<w>"),ez:w("bI<~>"),cp:w("a6z"),n:w("aT<os>"),ek:w("aT<w>"),dS:w("aT<~>"),W:w("os"),q:w("SH"),y:w("w"),z:w("@"),S:w("r"),g:w("I<@>?"),T:w("ad<@,@>?"),X:w("ae?"),o:w("BZ?"),u:w("i?"),di:w("bf"),H:w("~")}})();(function constants(){var w=a.makeConstList
-D.cBf=new A.A("KI-Budget im Portal \xf6ffnen",null,null,null,null,null,null,null,null,null,null)
-D.an8=new A.bE(C.bg,null,null,D.cBf,null)
+D.cBg=new A.A("KI-Budget im Portal \xf6ffnen",null,null,null,null,null,null,null,null,null,null)
+D.an8=new A.bE(C.bg,null,null,D.cBg,null)
 D.LC=new B.j6("Unternehmensberichte",C.fv,11,"berichte")
 D.pU=new B.j6("Entscheidungen und Freigaben",C.o7,2,"entscheidungen")
 D.aE3=new A.aj(58565,"MaterialIcons",!1)
@@ -7894,9 +7892,9 @@ D.nP=new B.FI(0,"neutral")
 D.Ev=new B.FI(1,"gut")
 D.lP=new B.FI(2,"warnung")
 D.nQ=new B.FI(3,"kritisch")
-D.azr=new B.l1("Gesperrt",D.nQ,null)
-D.azs=new B.l1("Test",D.nP,null)
-D.azt=new B.l1("Kein Risikozeichen",D.Ev,null)
+D.azr=new B.l0("Gesperrt",D.nQ,null)
+D.azs=new B.l0("Test",D.nP,null)
+D.azt=new B.l0("Kein Risikozeichen",D.Ev,null)
 D.bT=new B.tc(0,"text")
 D.eu=new B.tc(1,"mehrzeilig")
 D.ev=new B.tc(3,"datum")
@@ -7904,41 +7902,41 @@ D.lT=new B.tc(4,"euro")
 D.qE=new B.tc(5,"ganzzahl")
 D.EB=new B.tc(6,"kommazahl")
 D.cJ=new B.tc(2,"auswahl")
-D.cj9=new A.F("einmalig","Einmalig")
-D.cjV=new A.F("monatlich","Monatlich")
-D.ckO=new A.F("jaehrlich","J\xe4hrlich")
-D.bXT=w([D.cj9,D.cjV,D.ckO],x.L)
-D.aAb=new B.bG("wiederkehrend","Wiederkehrend",D.cJ,D.bXT,!1,null,!0,"einmalig",!1)
+D.cjb=new A.F("einmalig","Einmalig")
+D.cjX=new A.F("monatlich","Monatlich")
+D.ckP=new A.F("jaehrlich","J\xe4hrlich")
+D.bXT=w([D.cjb,D.cjX,D.ckP],x.L)
+D.aAc=new B.bG("wiederkehrend","Wiederkehrend",D.cJ,D.bXT,!1,null,!0,"einmalig",!1)
 D.nX=new B.tc(7,"schalter")
-D.aAx=new B.bG("ist_test","Testbuchung (z\xe4hlt nicht)",D.nX,C.aA,!1,null,!1,!1,!1)
-D.cja=new A.F("einnahme","Einnahme")
-D.ciX=new A.F("ausgabe","Ausgabe")
-D.bx7=w([D.cja,D.ciX],x.L)
-D.aAJ=new B.bG("art","Art",D.cJ,D.bx7,!0,null,!0,"ausgabe",!1)
-D.aAK=new B.bG("beschreibung","Beschreibung",D.bT,C.aA,!1,null,!0,null,!1)
-D.aB7=new B.bG("datum","Datum",D.ev,C.aA,!0,null,!0,null,!1)
-D.aBa=new B.bG("betrag_cent","Betrag netto (\u20ac)",D.lT,C.aA,!0,null,!0,null,!1)
-D.ciK=new A.F("abo_umsatz","Abo-Umsatz")
-D.cjS=new A.F("sonstige_einnahme","Sonstige Einnahme")
+D.aAz=new B.bG("ist_test","Testbuchung (z\xe4hlt nicht)",D.nX,C.aA,!1,null,!1,!1,!1)
+D.cjc=new A.F("einnahme","Einnahme")
+D.ciZ=new A.F("ausgabe","Ausgabe")
+D.bx7=w([D.cjc,D.ciZ],x.L)
+D.aAM=new B.bG("art","Art",D.cJ,D.bx7,!0,null,!0,"ausgabe",!1)
+D.aAN=new B.bG("beschreibung","Beschreibung",D.bT,C.aA,!1,null,!0,null,!1)
+D.aBa=new B.bG("datum","Datum",D.ev,C.aA,!0,null,!0,null,!1)
+D.aBd=new B.bG("betrag_cent","Betrag netto (\u20ac)",D.lT,C.aA,!0,null,!0,null,!1)
+D.ciM=new A.F("abo_umsatz","Abo-Umsatz")
+D.cjU=new A.F("sonstige_einnahme","Sonstige Einnahme")
 D.cgS=new A.F("rueckerstattung","R\xfcckerstattung")
-D.ckS=new A.F("infrastruktur","Infrastruktur (Hosting, Domain)")
+D.ckT=new A.F("infrastruktur","Infrastruktur (Hosting, Domain)")
 D.chn=new A.F("ki","KI (Anthropic)")
-D.cj7=new A.F("datenbank","Datenbank (Supabase)")
-D.ckn=new A.F("speicher","Speicher")
-D.cjL=new A.F("zahlungsgebuehren","Zahlungsgeb\xfchren")
-D.cjR=new A.F("marketing","Marketing")
-D.ck6=new A.F("software","Software und Werkzeuge")
-D.ckz=new A.F("recht_steuer","Recht und Steuer")
-D.cke=new A.F("personal","Personal")
+D.cj9=new A.F("datenbank","Datenbank (Supabase)")
+D.cko=new A.F("speicher","Speicher")
+D.cjN=new A.F("zahlungsgebuehren","Zahlungsgeb\xfchren")
+D.cjT=new A.F("marketing","Marketing")
+D.ck7=new A.F("software","Software und Werkzeuge")
+D.ckA=new A.F("recht_steuer","Recht und Steuer")
+D.ckg=new A.F("personal","Personal")
 D.zJ=new A.F("sonstiges","Sonstiges")
-D.a0E=w([D.ciK,D.cjS,D.cgS,D.ckS,D.chn,D.cj7,D.ckn,D.cjL,D.cjR,D.ck6,D.ckz,D.cke,D.zJ],x.L)
+D.a0E=w([D.ciM,D.cjU,D.cgS,D.ckT,D.chn,D.cj9,D.cko,D.cjN,D.cjT,D.ck7,D.ckA,D.ckg,D.zJ],x.L)
 D.P2=new B.bG("kategorie","Kategorie",D.cJ,D.a0E,!0,null,!0,null,!1)
-D.ciZ=new A.F("bezahlt","Bezahlt")
-D.ciC=new A.F("offen","Offen (Forderung/Verbindlichkeit)")
-D.cjk=new A.F("fehlgeschlagen","Fehlgeschlagen")
-D.cjc=new A.F("erstattet","Erstattet")
-D.bJ8=w([D.ciZ,D.ciC,D.cjk,D.cjc],x.L)
-D.aBp=new B.bG("status","Status",D.cJ,D.bJ8,!1,null,!0,"bezahlt",!1)
+D.cj0=new A.F("bezahlt","Bezahlt")
+D.ciE=new A.F("offen","Offen (Forderung/Verbindlichkeit)")
+D.cjm=new A.F("fehlgeschlagen","Fehlgeschlagen")
+D.cje=new A.F("erstattet","Erstattet")
+D.bJ7=w([D.cj0,D.ciE,D.cjm,D.cje],x.L)
+D.aBp=new B.bG("status","Status",D.cJ,D.bJ7,!1,null,!0,"bezahlt",!1)
 D.aBu=new B.bG("anbieter","Anbieter",D.bT,C.aA,!1,null,!1,null,!1)
 D.aD9=new B.ir("Noch kein echter Kunde. Alle Zahlen unten sind echte Messwerte, darum stehen viele bei null oder \u201ekeine Daten\u201c. Das Vorf\xfchrkonto z\xe4hlt als Testkonto.",null,null,C.dG,null,null)
 D.aDa=new B.ir("\xb7 Portal nur f\xfcr best\xe4tigte Teammitglieder mit Code-App (2FA), gepr\xfcft in der Datenbank bei jeder Abfrage, nicht \xfcber die E-Mail.\n\xb7 Kundenkonten k\xf6nnen nie Teammitglied werden; keine offene Registrierung.\n\xb7 Rollen mit getrennten Rechten; Rechte \xe4ndern nur der Inhaber.\n\xb7 Jede \xc4nderung im Portal steht im Protokoll; das Protokoll l\xe4sst sich nicht \xe4ndern oder l\xf6schen.\n\xb7 Inhalte der Betriebe (Rechnungen, Kunden, Dokumente) sieht das Portal nicht; Kontaktdaten nur mit Grund, der protokolliert wird.\n\xb7 Mandantentrennung: jeder Betrieb sieht nur seine Daten (Zeilenschutz in jeder Tabelle).","Was technisch umgesetzt ist",null,C.dG,null,null)
@@ -7981,11 +7979,11 @@ D.aJ2=new A.ba(null,null,null,"Welcher Teil ist freigegeben?",null,null,null,nul
 D.aJ4=new A.ba(null,null,null,"H\xf6chstbudget in US-Dollar (KI-Kosten dieser Ma\xdfnahme)",null,null,null,null,null,null,null,null,null,null,null,null,null,!0,!0,!1,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,!0,null,null,null,null,null)
 D.aJc=new A.ba(null,null,null,"Bedingungen",null,null,null,null,null,null,null,null,null,null,null,null,null,!0,!0,!1,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,!0,null,null,null,null,null)
 D.aJd=new A.ba(null,null,null,"Was ist zu tun?",null,null,null,null,null,null,null,null,null,null,null,null,null,!0,!0,!1,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,!0,null,null,null,null,null)
-D.csl=new A.R(!0,C.D2,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null)
+D.csm=new A.R(!0,C.D2,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null)
 D.aoF=new A.aK(D.eb,1,C.a0,-1)
 D.cap=new A.jF(4,C.kd,D.aoF)
 D.cao=new A.jF(4,C.kd,D.uf)
-D.aJg=new A.ba(null,null,null,null,null,null,null,null,null,null,null,"Oder hier schreiben \u2026",null,D.csl,null,null,null,!0,!0,!1,null,null,null,null,null,null,!0,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,D.cap,null,null,D.cao,null,!0,null,null,null,null,null)
+D.aJg=new A.ba(null,null,null,null,null,null,null,null,null,null,null,"Oder hier schreiben \u2026",null,D.csm,null,null,null,!0,!0,!1,null,null,null,null,null,null,!0,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,D.cap,null,null,D.cao,null,!0,null,null,null,null,null)
 D.aJh=new A.ba(null,null,null,"Rolle",null,null,null,null,null,null,null,null,null,null,null,null,null,!0,!0,!1,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,!0,null,null,null,null,null)
 D.aJj=new A.ba(null,null,null,"Verantwortlich",null,null,null,null,null,null,null,null,null,null,null,null,null,!0,!0,!1,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,!0,null,null,null,null,null)
 D.aJl=new A.ba(null,null,null,"Was genau soll gepr\xfcft werden?",null,null,null,null,null,null,null,null,null,null,null,null,null,!0,!0,!1,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,!0,null,null,null,null,null)
@@ -8015,58 +8013,69 @@ D.aLb=new B.fX("\u2013","","Noch kein Vertriebskontakt abgeschlossen. Kontakte u
 D.Ry=new B.y7("Alle",0,"alle")
 D.aM8=w(["Tabelle","Gr\xf6\xdfe","Zeilen (gesch\xe4tzt)"],x.s)
 D.aBy=new B.bG("nummer","Nr.",D.bT,C.aA,!1,null,!0,null,!0)
-D.aB3=new B.bG("betreff","Betreff",D.bT,C.aA,!0,null,!0,null,!1)
+D.aB6=new B.bG("betreff","Betreff",D.bT,C.aA,!0,null,!0,null,!1)
 D.aBA=new B.bG("text","Anliegen",D.eu,C.aA,!1,null,!1,null,!1)
-D.cie=new A.F("manuell","von Hand")
+D.cig=new A.F("manuell","von Hand")
 D.ae5=new A.F("email","E-Mail")
 D.ae9=new A.F("telefon","Telefon")
-D.ch0=new A.F("feedback","Feedback in der App")
-D.bpj=w([D.cie,D.ae5,D.ae9,D.ch0],x.L)
-D.aAf=new B.bG("quelle","Quelle",D.cJ,D.bpj,!1,null,!0,"manuell",!1)
-D.chY=new A.F("","noch offen")
+D.ch1=new A.F("feedback","Feedback in der App")
+D.bpj=w([D.cig,D.ae5,D.ae9,D.ch1],x.L)
+D.aAg=new B.bG("quelle","Quelle",D.cJ,D.bpj,!1,null,!0,"manuell",!1)
+D.ci0=new A.F("","noch offen")
 D.ae1=new A.F("fehler","Fehler")
-D.cjm=new A.F("frage","Frage")
-D.ckJ=new A.F("wunsch","Wunsch")
-D.ciQ=new A.F("abrechnung","Abrechnung")
-D.cjH=new A.F("konto","Konto")
+D.cjo=new A.F("frage","Frage")
+D.ckK=new A.F("wunsch","Wunsch")
+D.ciS=new A.F("abrechnung","Abrechnung")
+D.cjJ=new A.F("konto","Konto")
 D.adZ=new A.F("datenschutz","Datenschutz")
-D.chH=new A.F("kuendigung","K\xfcndigung")
-D.cjO=new A.F("lob","Lob")
-D.H_=w([D.chY,D.ae1,D.cjm,D.ckJ,D.ciQ,D.cjH,D.adZ,D.chH,D.cjO,D.zJ],x.L)
-D.aAC=new B.bG("kategorie","Kategorie",D.cJ,D.H_,!1,null,!0,null,!1)
-D.ck1=new A.F("niedrig","niedrig")
-D.ck4=new A.F("normal","normal")
-D.cjt=new A.F("hoch","hoch")
-D.cj4=new A.F("dringend","dringend")
-D.c2t=w([D.ck1,D.ck4,D.cjt,D.cj4],x.L)
+D.chK=new A.F("kuendigung","K\xfcndigung")
+D.cjQ=new A.F("lob","Lob")
+D.H1=w([D.ci0,D.ae1,D.cjo,D.ckK,D.ciS,D.cjJ,D.adZ,D.chK,D.cjQ,D.zJ],x.L)
+D.aAF=new B.bG("kategorie","Kategorie",D.cJ,D.H1,!1,null,!0,null,!1)
+D.ck2=new A.F("niedrig","niedrig")
+D.ck5=new A.F("normal","normal")
+D.cjv=new A.F("hoch","hoch")
+D.cj6=new A.F("dringend","dringend")
+D.c2t=w([D.ck2,D.ck5,D.cjv,D.cj6],x.L)
 D.aBC=new B.bG("prioritaet","Priorit\xe4t",D.cJ,D.c2t,!1,null,!0,"normal",!1)
 D.Ik=new A.F("offen","offen")
 D.Ij=new A.F("in_arbeit","in Arbeit")
-D.chE=new A.F("wartet","wartet auf Kunde")
-D.ch7=new A.F("geloest","gel\xf6st")
-D.cjq=new A.F("geschlossen","geschlossen")
-D.baz=w([D.Ik,D.Ij,D.chE,D.ch7,D.cjq],x.L)
-D.aAh=new B.bG("status","Status",D.cJ,D.baz,!1,null,!0,"offen",!1)
-D.aAd=new B.bG("beschwerde","Beschwerde",D.nX,C.aA,!1,null,!0,!1,!1)
-D.aB1=new B.bG("eskaliert","Eskaliert",D.nX,C.aA,!1,null,!0,!1,!1)
+D.chG=new A.F("wartet","wartet auf Kunde")
+D.ch8=new A.F("geloest","gel\xf6st")
+D.cjs=new A.F("geschlossen","geschlossen")
+D.baz=w([D.Ik,D.Ij,D.chG,D.ch8,D.cjs],x.L)
+D.aAi=new B.bG("status","Status",D.cJ,D.baz,!1,null,!0,"offen",!1)
+D.aAe=new B.bG("beschwerde","Beschwerde",D.nX,C.aA,!1,null,!0,!1,!1)
+D.aB4=new B.bG("eskaliert","Eskaliert",D.nX,C.aA,!1,null,!0,!1,!1)
 D.aBw=new B.bG("antwort_entwurf","Antwortentwurf",D.eu,C.aA,!1,"Vorschlag (Regel, KI oder du). Wird nicht verschickt.",!1,null,!1)
-D.aAs=new B.bG("antwort","Freigegebene Antwort",D.eu,C.aA,!1,"Diesen Text kopierst du und sendest ihn selbst.",!1,null,!1)
-D.cia=new A.F("1","1 \xb7 sehr unzufrieden")
+D.aAt=new B.bG("antwort","Freigegebene Antwort",D.eu,C.aA,!1,"Diesen Text kopierst du und sendest ihn selbst.",!1,null,!1)
+D.cid=new A.F("1","1 \xb7 sehr unzufrieden")
 D.adX=new A.F("2","2")
 D.adO=new A.F("3","3")
 D.ae8=new A.F("4","4")
-D.cjx=new A.F("5","5 \xb7 sehr zufrieden")
-D.bGQ=w([D.cia,D.adX,D.adO,D.ae8,D.cjx],x.L)
-D.aA7=new B.bG("zufriedenheit","Zufriedenheit 1\u20135",D.cJ,D.bGQ,!1,null,!1,null,!1)
+D.cjz=new A.F("5","5 \xb7 sehr zufrieden")
+D.bGQ=w([D.cid,D.adX,D.adO,D.ae8,D.cjz],x.L)
+D.aA8=new B.bG("zufriedenheit","Zufriedenheit 1\u20135",D.cJ,D.bGQ,!1,null,!1,null,!1)
 D.azZ=new B.bG("erstellt","Eingang",D.ev,C.aA,!1,null,!0,null,!0)
-D.aZ4=w([D.aBy,D.aB3,D.aBA,D.aAf,D.aAC,D.aBC,D.aAh,D.aAd,D.aB1,D.aBw,D.aAs,D.aA7,D.azZ],x.A)
+D.aZ4=w([D.aBy,D.aB6,D.aBA,D.aAg,D.aAF,D.aBC,D.aAi,D.aAe,D.aB4,D.aBw,D.aAt,D.aA8,D.azZ],x.A)
 D.b4B=w(["Monat","Neu registriert"],x.s)
+D.ciw=new A.F("neu","1 Liste")
+D.cjF=new A.F("kontaktiert","2 Angesprochen")
+D.cim=new A.F("gespraech","3 Gespr\xe4ch")
+D.cil=new A.F("demo","4 Vorgef\xfchrt")
+D.ch9=new A.F("preis","5 Preis genannt")
+D.chw=new A.F("warteliste","6 Warteliste")
+D.chI=new A.F("pilot","7 Vertrag unterschrieben")
+D.chv=new A.F("eingerichtet","8 Eingerichtet")
+D.ck8=new A.F("gewonnen","9 Zahlt")
+D.ckC=new A.F("verloren","Nein")
+D.ot=w([D.ciw,D.cjF,D.cim,D.cil,D.ch9,D.chw,D.chI,D.chv,D.ck8,D.ckC],x.L)
 D.P0=new B.bG("name","Name",D.bT,C.aA,!0,null,!0,null,!1)
-D.aAO=new B.bG("preis","Preis (\xf6ffentlich)",D.bT,C.aA,!1,null,!0,null,!1)
-D.aAN=new B.bG("link","Quelle (Link)",D.bT,C.aA,!1,null,!0,null,!1)
-D.aAp=new B.bG("notiz","St\xe4rken, Schw\xe4chen, Unterschied zu betravo",D.eu,C.aA,!1,null,!0,null,!1)
-D.aAM=new B.bG("geprueft_am","Gepr\xfcft am",D.ev,C.aA,!1,null,!0,null,!1)
-D.bj6=w([D.P0,D.aAO,D.aAN,D.aAp,D.aAM],x.A)
+D.aAR=new B.bG("preis","Preis (\xf6ffentlich)",D.bT,C.aA,!1,null,!0,null,!1)
+D.aAQ=new B.bG("link","Quelle (Link)",D.bT,C.aA,!1,null,!0,null,!1)
+D.aAq=new B.bG("notiz","St\xe4rken, Schw\xe4chen, Unterschied zu betravo",D.eu,C.aA,!1,null,!0,null,!1)
+D.aAP=new B.bG("geprueft_am","Gepr\xfcft am",D.ev,C.aA,!1,null,!0,null,!1)
+D.bj6=w([D.P0,D.aAR,D.aAQ,D.aAq,D.aAP],x.A)
 D.bpr=w(["Firma","Phase","N\xe4chster Schritt","Termin"],x.s)
 D.cgd=new A.iu("erledigt",null,!0,48,null,null,null,C.AH,null,x._)
 D.ctm=new A.A("Nicht mehr n\xf6tig",null,null,null,null,null,null,null,null,null,null)
@@ -8078,50 +8087,66 @@ D.by2=w(["Vorrang","Titel","Art","Status","Zeitraum"],x.s)
 D.bye=w(["Erstellt","Aufgabe","Ergebnis","Von","Am"],x.s)
 D.byu=w([D.bT,D.eu,D.lT,D.qE,D.EB],A.av("z<tc>"))
 D.byI=w(["Erstellt","Titel","Art"],x.s)
-D.ch_=new A.F("Morgenbriefing",C.Qi)
+D.ch0=new A.F("Morgenbriefing",C.Qi)
 D.che=new A.F("Aufgaben",C.PC)
 D.aDX=new A.aj(58331,"MaterialIcons",!1)
-D.cky=new A.F("Unternehmensged\xe4chtnis",D.aDX)
-D.cjB=new A.F("Managementsitzungen",C.od)
-D.ckH=new A.F("Unternehmensberichte",C.fv)
+D.ckz=new A.F("Unternehmensged\xe4chtnis",D.aDX)
+D.cjD=new A.F("Managementsitzungen",C.od)
+D.ckI=new A.F("Unternehmensberichte",C.fv)
 D.aFr=new A.aj(984315,"MaterialIcons",!1)
-D.ckP=new A.F("Wiedervorlagen",D.aFr)
-D.chV=new A.F("Gespr\xe4chsverlauf",C.Q4)
+D.ckQ=new A.F("Wiedervorlagen",D.aFr)
+D.chY=new A.F("Gespr\xe4chsverlauf",C.Q4)
 D.Q3=new A.aj(61563,"MaterialIcons",!1)
-D.ch1=new A.F("Unternehmensziele",D.Q3)
-D.YW=w([D.ch_,D.che,D.cky,D.cjB,D.ckH,D.ckP,D.chV,D.ch1],A.av("z<+(i,aj)>"))
-D.aAU=new B.bG("monat","Monat (Monatserster)",D.ev,C.aA,!0,null,!0,null,!1)
-D.aA3=new B.bG("betrag_cent","Budget (\u20ac)",D.lT,C.aA,!0,null,!0,null,!1)
-D.bB2=w([D.aAU,D.P2,D.aA3],x.A)
+D.ch2=new A.F("Unternehmensziele",D.Q3)
+D.YW=w([D.ch0,D.che,D.ckz,D.cjD,D.ckI,D.ckQ,D.chY,D.ch2],A.av("z<+(i,aj)>"))
+D.aAX=new B.bG("monat","Monat (Monatserster)",D.ev,C.aA,!0,null,!0,null,!1)
+D.aA4=new B.bG("betrag_cent","Budget (\u20ac)",D.lT,C.aA,!0,null,!0,null,!1)
+D.bB2=w([D.aAX,D.P2,D.aA4],x.A)
 D.bBg=w(["Kategorie","Ausgegeben","Budget","Rest"],x.s)
 D.bBv=w(["Kanal","Kontakte","Gewonnen","Conversion","Betriebe"],x.s)
 D.bBR=w(["Betrieb","Gewerk","Registriert","Status","Tarif","Mitarb.","Speicher","KI Monat","Letzte Anmeldung","Risiko"],x.s)
 D.bC8=w(["Thorsten (frei, edel)"],x.s)
 D.bCj=w(["Monat","Aktionen"],x.s)
 D.bCk=w(["Monat","Einnahmen","Ausgaben","Ergebnis"],x.s)
+D.ck0=new A.F("neu","Neu")
+D.cks=new A.F("testphase","Testphase")
+D.cgX=new A.F("pilot","Pilot (alt)")
+D.ciT=new A.F("aktiv","Aktiv")
+D.cip=new A.F("gekuendigt","Gek\xfcndigt")
+D.adY=new A.F("beendet","Beendet")
+D.H0=w([D.ck0,D.cks,D.cgX,D.ciT,D.cip,D.adY],x.L)
+D.aA0=new B.bG("kundenstatus","Status",D.cJ,D.H0,!1,null,!0,null,!1)
+D.aAk=new B.bG("kanal","Gewonnen \xfcber (Kanal)",D.bT,C.aA,!1,y.D,!0,null,!1)
+D.aAu=new B.bG("vertrag_art","Vertrag",D.bT,C.aA,!1,"z. B. Kundenvertrag, betravo monatlich",!0,null,!1)
+D.aBo=new B.bG("vertrag_beginn","Vertragsbeginn",D.ev,C.aA,!1,null,!0,null,!1)
+D.aAZ=new B.bG("gekuendigt_am","Gek\xfcndigt am",D.ev,C.aA,!1,null,!0,null,!1)
+D.aB7=new B.bG("kuendigung_zum","K\xfcndigung zum",D.ev,C.aA,!1,null,!0,null,!1)
+D.aBt=new B.bG("kuendigung_grund","K\xfcndigungsgrund",D.bT,C.aA,!1,null,!0,null,!1)
+D.aAm=new B.bG("notiz","Interne Notiz",D.eu,C.aA,!1,"Keine sensiblen Daten hineinschreiben.",!0,null,!1)
+D.aBk=new B.bG("ist_test","Testkonto (z\xe4hlt nicht in Kennzahlen)",D.nX,C.aA,!1,null,!0,null,!1)
+D.GS=w([D.aA0,D.aAk,D.aAu,D.aBo,D.aAZ,D.aB7,D.aBt,D.aAm,D.aBk],x.A)
 D.bCS=w(["Funktion","Ge\xf6ffnet","Abgeschlossen","Betriebe"],x.s)
 D.bDT=w(["Auftrag","Art","Abteilung","Status","Erstellt",""],x.s)
 D.bEa=w(["Auftrag","Status","Branch","Entwickelt von","QA","Erstellt"],x.s)
-D.aAm=new B.bG("kanal","Kanal",D.bT,C.aA,!1,"z. B. Innung, LinkedIn, Messe, Empfehlung, Google Ads",!0,null,!1)
-D.aB8=new B.bG("ziel","Ziel",D.bT,C.aA,!1,null,!1,null,!1)
+D.aAn=new B.bG("kanal","Kanal",D.bT,C.aA,!1,"z. B. Innung, LinkedIn, Messe, Empfehlung, Google Ads",!0,null,!1)
+D.aBb=new B.bG("ziel","Ziel",D.bT,C.aA,!1,null,!1,null,!1)
 D.ae3=new A.F("idee","Idee")
 D.ae_=new A.F("entwurf","Entwurf")
-D.cjj=new A.F("freigabe_noetig","Freigabe n\xf6tig")
+D.cjl=new A.F("freigabe_noetig","Freigabe n\xf6tig")
 D.cgW=new A.F("freigegeben","Freigegeben (nur Inhaber/Admin)")
-D.ciN=new A.F("laeuft","L\xe4uft")
-D.adY=new A.F("beendet","Beendet")
-D.ciO=new A.F("abgelehnt","Abgelehnt")
-D.byF=w([D.ae3,D.ae_,D.cjj,D.cgW,D.ciN,D.adY,D.ciO],x.L)
-D.aAE=new B.bG("status","Status",D.cJ,D.byF,!1,null,!0,"idee",!1)
+D.ciP=new A.F("laeuft","L\xe4uft")
+D.ciQ=new A.F("abgelehnt","Abgelehnt")
+D.byF=w([D.ae3,D.ae_,D.cjl,D.cgW,D.ciP,D.adY,D.ciQ],x.L)
+D.aAH=new B.bG("status","Status",D.cJ,D.byF,!1,null,!0,"idee",!1)
 D.aBs=new B.bG("budget_cent","Budget (\u20ac)",D.lT,C.aA,!1,null,!0,0,!1)
 D.aBl=new B.bG("kosten_cent","Kosten bisher (\u20ac)",D.lT,C.aA,!1,null,!0,0,!1)
-D.aAP=new B.bG("start","Start",D.ev,C.aA,!1,null,!0,null,!1)
-D.aAe=new B.bG("ende","Ende",D.ev,C.aA,!1,null,!1,null,!1)
-D.aAQ=new B.bG("kontakte","Kontakte daraus",D.qE,C.aA,!1,null,!0,0,!1)
-D.aAi=new B.bG("registrierungen","Registrierungen daraus",D.qE,C.aA,!1,null,!0,0,!1)
-D.aAD=new B.bG("entwurf","Entwurf (Texte)",D.eu,C.aA,!1,null,!1,null,!1)
-D.aA4=new B.bG("ergebnis","Ergebnis und Lehren",D.eu,C.aA,!1,null,!1,null,!1)
-D.bEz=w([D.P0,D.aAm,D.aB8,D.aAE,D.aBs,D.aBl,D.aAP,D.aAe,D.aAQ,D.aAi,D.aAD,D.aA4],x.A)
+D.aAS=new B.bG("start","Start",D.ev,C.aA,!1,null,!0,null,!1)
+D.aAf=new B.bG("ende","Ende",D.ev,C.aA,!1,null,!1,null,!1)
+D.aAT=new B.bG("kontakte","Kontakte daraus",D.qE,C.aA,!1,null,!0,0,!1)
+D.aAj=new B.bG("registrierungen","Registrierungen daraus",D.qE,C.aA,!1,null,!0,0,!1)
+D.aAG=new B.bG("entwurf","Entwurf (Texte)",D.eu,C.aA,!1,null,!1,null,!1)
+D.aA5=new B.bG("ergebnis","Ergebnis und Lehren",D.eu,C.aA,!1,null,!1,null,!1)
+D.bEz=w([D.P0,D.aAn,D.aBb,D.aAH,D.aBs,D.aBl,D.aAS,D.aAf,D.aAT,D.aAj,D.aAG,D.aA5],x.A)
 D.bEH=w(["Tarif","Betriebe","\xd8 Mitarbeiter","Preis/Monat (\xd8)","\xd8 KI/Monat","\xd8 Speicher"],x.s)
 D.bF0=w(["Zeit","Zweck","Modell","Tokens ein/aus","Kosten","Status"],x.s)
 D.bF8=w(["Tag","Betriebe","Aktiv","Aktivierung"],x.s)
@@ -8129,85 +8154,52 @@ D.bFc=w(["Thema","Teilnehmer","Status","Angelegt"],x.s)
 D.bFI=w(["Szenario","Umsatz/Monat","Kosten/Monat","Ergebnis/Monat"],x.s)
 D.bFX=w(["Firma","Stufe","N\xe4chster Schritt"],x.s)
 D.bGc=w(["strategie","organisation","vorgabe","entscheidung","risiko","fehler","abhaengigkeit","finanzen","produkt","technik"],x.s)
-D.ciY=new A.F("betriebe","Betriebe")
+D.cj_=new A.F("betriebe","Betriebe")
 D.chc=new A.F("aktiv_30","Aktiv 30 T.")
-D.ckU=new A.F("zahlend","Zahlend")
-D.cjP=new A.F("tickets_offen","Tickets offen")
-D.cih=new A.F("ki_kosten_monat_usd","KI $ Monat")
-D.ch3=new A.F("db_bytes","DB Bytes")
-D.yF=w([D.ciY,D.chc,D.ckU,C.ae6,D.cjP,D.cih,D.ch3],x.L)
+D.ckV=new A.F("zahlend","Zahlend")
+D.cjR=new A.F("tickets_offen","Tickets offen")
+D.cij=new A.F("ki_kosten_monat_usd","KI $ Monat")
+D.ch4=new A.F("db_bytes","DB Bytes")
+D.yF=w([D.cj_,D.chc,D.ckV,C.ae6,D.cjR,D.cij,D.ch4],x.L)
 D.bH9=w([10,100,1000,1e4,1e5],x.a)
-D.aA1=new B.bG("firma","Firma",D.bT,C.aA,!0,null,!0,null,!1)
-D.aAX=new B.bG("gewerk","Gewerk",D.bT,C.aA,!1,null,!0,null,!1)
-D.aAS=new B.bG("ort","Ort",D.bT,C.aA,!1,null,!0,null,!1)
-D.aAA=new B.bG("ansprechpartner","Ansprechpartner",D.bT,C.aA,!1,null,!1,null,!1)
-D.aB2=new B.bG("kontaktweg","Kontaktweg (gesch\xe4ftlich)",D.bT,C.aA,!1,null,!1,null,!1)
-D.aA5=new B.bG("quelle","Quelle",D.bT,C.aA,!1,y.D,!0,null,!1)
-D.ciu=new A.F("neu","1 Liste")
-D.cjD=new A.F("kontaktiert","2 Angesprochen")
-D.cik=new A.F("gespraech","3 Gespr\xe4ch")
-D.cij=new A.F("demo","4 Vorgef\xfchrt")
-D.ch8=new A.F("preis","5 Preis genannt")
-D.ch9=new A.F("pilot","6 Pilot zugesagt")
-D.cjX=new A.F("eingerichtet","7 Eingerichtet")
-D.cic=new A.F("gewonnen","8 Zahlt")
-D.ckB=new A.F("verloren","Nein")
-D.oK=w([D.ciu,D.cjD,D.cik,D.cij,D.ch8,D.ch9,D.cjX,D.cic,D.ckB],x.L)
-D.aBh=new B.bG("phase","Phase",D.cJ,D.oK,!1,null,!0,"neu",!1)
-D.aAB=new B.bG("naechster_schritt","N\xe4chster Schritt",D.bT,C.aA,!1,null,!0,null,!1)
-D.aBq=new B.bG("naechster_termin","Termin",D.ev,C.aA,!1,null,!0,null,!1)
-D.aBr=new B.bG("mitarbeiter","Mitarbeiter",D.qE,C.aA,!1,null,!1,null,!1)
-D.aA2=new B.bG("aerger","Gr\xf6\xdfter \xc4rger (seine Worte)",D.eu,C.aA,!1,null,!1,null,!1)
-D.aBn=new B.bG("werkzeug_heute","Heutiges Werkzeug und Kosten im Monat",D.bT,C.aA,!1,null,!1,null,!1)
-D.chu=new A.F("","noch nicht gefragt")
-D.cid=new A.F("ja","Ja, ohne Z\xf6gern")
-D.cju=new A.F("bedingt","Ja, mit Bedingung oder Z\xf6gern")
-D.cjZ=new A.F("nein","Nein")
-D.bt4=w([D.chu,D.cid,D.cju,D.cjZ],x.L)
-D.aAR=new B.bG("zahlungsbereitschaft","W\xfcrde 29 \u20ac + 9 \u20ac zahlen?",D.cJ,D.bt4,!1,null,!1,"",!1)
-D.aAo=new B.bG("schmerzgrenze_eur","Schmerzgrenze \u20ac im Monat",D.EB,C.aA,!1,"Ab welchem Preis w\xe4re es zu teuer?",!1,null,!1)
-D.aA_=new B.bG("verlust_grund","Verlustgrund",D.bT,C.aA,!1,null,!1,null,!1)
-D.aAr=new B.bG("grundlage","Grundlage der Speicherung",D.bT,C.aA,!0,null,!1,null,!1)
-D.vX=new B.bG("notiz","Notiz",D.eu,C.aA,!1,null,!1,null,!1)
-D.aAL=new B.bG("ist_test","Testkontakt",D.nX,C.aA,!1,null,!1,null,!1)
-D.bHo=w([D.aA1,D.aAX,D.aAS,D.aAA,D.aB2,D.aA5,D.aBh,D.aAB,D.aBq,D.aBr,D.aA2,D.aBn,D.aAR,D.aAo,D.aA_,D.aAr,D.vX,D.aAL],x.A)
-D.bHQ=w(["Zeit","Aktion","Von","Grund"],x.s)
-D.bIa=w(["Woche","Betriebe","W0","W1","W2","W3","W4","W8","W12"],x.s)
-D.cvN=new A.A("Zwischenablage (Claude, ohne Kosten)",null,null,null,null,null,null,null,null,null,null)
-D.awb=new A.bX("zwischenablage",D.cvN,C.aL,null,x.r)
-D.cvO=new A.A("Keine KI, nur Regeln",null,null,null,null,null,null,null,null,null,null)
-D.aw_=new A.bX("keiner",D.cvO,C.aL,null,x.r)
-D.cvh=new A.A("Server (vorbereitet, nicht aktiv)",null,null,null,null,null,null,null,null,null,null)
-D.awc=new A.bX("server",D.cvh,C.aL,null,x.r)
-D.bJj=w([D.awb,D.aw_,D.awc],x.I)
-D.bJI=w(["Ablauf","Zeitplan","Letzter Lauf","Status","Fehler 7 Tage"],x.s)
-D.bKe=w([C.j7,C.cR],A.av("z<wg>"))
-D.aAu=new B.bG("titel","Pflicht",D.bT,C.aA,!0,null,!0,null,!1)
-D.cko=new A.F("steuer","Steuer")
-D.ckC=new A.F("vertrag","Vertrag")
-D.ckN=new A.F("sicherheit","IT-Sicherheit")
-D.cjF=new A.F("ki","KI")
-D.bLi=w([D.adZ,D.cko,D.ckC,D.ckN,D.cjF,D.zJ],x.L)
-D.aAI=new B.bG("bereich","Bereich",D.cJ,D.bLi,!1,null,!0,"datenschutz",!1)
-D.aA9=new B.bG("faellig","F\xe4llig",D.ev,C.aA,!1,null,!0,null,!1)
+D.bHP=w(["Zeit","Aktion","Von","Grund"],x.s)
+D.bI9=w(["Woche","Betriebe","W0","W1","W2","W3","W4","W8","W12"],x.s)
+D.cvO=new A.A("Zwischenablage (Claude, ohne Kosten)",null,null,null,null,null,null,null,null,null,null)
+D.awb=new A.bX("zwischenablage",D.cvO,C.aL,null,x.r)
+D.cvP=new A.A("Keine KI, nur Regeln",null,null,null,null,null,null,null,null,null,null)
+D.aw_=new A.bX("keiner",D.cvP,C.aL,null,x.r)
+D.cvi=new A.A("Server (vorbereitet, nicht aktiv)",null,null,null,null,null,null,null,null,null,null)
+D.awc=new A.bX("server",D.cvi,C.aL,null,x.r)
+D.bJi=w([D.awb,D.aw_,D.awc],x.I)
+D.bJH=w(["Ablauf","Zeitplan","Letzter Lauf","Status","Fehler 7 Tage"],x.s)
+D.bKd=w([C.j7,C.cR],A.av("z<wg>"))
+D.aAw=new B.bG("titel","Pflicht",D.bT,C.aA,!0,null,!0,null,!1)
+D.ckp=new A.F("steuer","Steuer")
+D.ckD=new A.F("vertrag","Vertrag")
+D.ckO=new A.F("sicherheit","IT-Sicherheit")
+D.cjH=new A.F("ki","KI")
+D.bLh=w([D.adZ,D.ckp,D.ckD,D.ckO,D.cjH,D.zJ],x.L)
+D.aAL=new B.bG("bereich","Bereich",D.cJ,D.bLh,!1,null,!0,"datenschutz",!1)
+D.aAa=new B.bG("faellig","F\xe4llig",D.ev,C.aA,!1,null,!0,null,!1)
 D.ae0=new A.F("erledigt","erledigt")
-D.ckf=new A.F("entfaellt","entf\xe4llt")
-D.bX8=w([D.Ik,D.ae0,D.ckf],x.L)
-D.aAF=new B.bG("status","Status",D.cJ,D.bX8,!1,null,!0,"offen",!1)
-D.aB6=new B.bG("pruefung_noetig","Pr\xfcfung n\xf6tig",D.nX,C.aA,!1,null,!0,!1,!1)
-D.cjC=new A.F("keine","keine")
-D.cjW=new A.F("monatlich","monatlich")
-D.cjK=new A.F("quartal","viertelj\xe4hrlich")
-D.cir=new A.F("jaehrlich","j\xe4hrlich")
-D.bXs=w([D.cjC,D.cjW,D.cjK,D.cir],x.L)
-D.aA6=new B.bG("wiederholung","Wiederholung",D.cJ,D.bXs,!1,null,!1,"keine",!1)
-D.aA8=new B.bG("rechtsgrundlage","Rechtsgrundlage",D.bT,C.aA,!1,null,!1,null,!1)
-D.aAV=new B.bG("quelle","Quelle",D.bT,C.aA,!1,null,!1,null,!1)
+D.ckh=new A.F("entfaellt","entf\xe4llt")
+D.bX8=w([D.Ik,D.ae0,D.ckh],x.L)
+D.aAI=new B.bG("status","Status",D.cJ,D.bX8,!1,null,!0,"offen",!1)
+D.aB9=new B.bG("pruefung_noetig","Pr\xfcfung n\xf6tig",D.nX,C.aA,!1,null,!0,!1,!1)
+D.cjE=new A.F("keine","keine")
+D.cjY=new A.F("monatlich","monatlich")
+D.cjM=new A.F("quartal","viertelj\xe4hrlich")
+D.cit=new A.F("jaehrlich","j\xe4hrlich")
+D.bXs=w([D.cjE,D.cjY,D.cjM,D.cit],x.L)
+D.aA7=new B.bG("wiederholung","Wiederholung",D.cJ,D.bXs,!1,null,!1,"keine",!1)
+D.aA9=new B.bG("rechtsgrundlage","Rechtsgrundlage",D.bT,C.aA,!1,null,!1,null,!1)
+D.aAY=new B.bG("quelle","Quelle",D.bT,C.aA,!1,null,!1,null,!1)
+D.vX=new B.bG("notiz","Notiz",D.eu,C.aA,!1,null,!1,null,!1)
 D.P1=new B.bG("erledigt_am","Erledigt am",D.ev,C.aA,!1,null,!1,null,!1)
-D.bKZ=w([D.aAu,D.aAI,D.aA9,D.aAF,D.aB6,D.aA6,D.aA8,D.aAV,D.vX,D.P1],x.A)
-D.bLI=w(["Art","Titel","Quelle","Ge\xe4ndert"],x.s)
-D.bMo=w([],A.av("z<bZ>"))
-D.bNl=w(["0","1","2","3","4","8","12"],x.s)
+D.bKY=w([D.aAw,D.aAL,D.aAa,D.aAI,D.aB9,D.aA7,D.aA9,D.aAY,D.vX,D.P1],x.A)
+D.bLH=w(["Art","Titel","Quelle","Ge\xe4ndert"],x.s)
+D.bMn=w([],A.av("z<bZ>"))
+D.bNk=w(["0","1","2","3","4","8","12"],x.s)
 D.anX=new B.j6("Ziele, Aufgaben und Wiedervorlagen",D.Q3,3,"steuerung")
 D.anU=new B.j6("Finanzen und Controlling",C.qT,4,"finanzen")
 D.anS=new B.j6("Kundenverwaltung",C.Fk,5,"kunden")
@@ -8223,121 +8215,128 @@ D.anV=new B.j6("Qualit\xe4tssicherung",D.aEr,13,"qualitaet")
 D.aEE=new A.aj(61396,"MaterialIcons",!1)
 D.anY=new B.j6("Infrastruktur",D.aEE,14,"infrastruktur")
 D.ao_=new B.j6("Einstellungen",C.Fj,16,"einstellungen")
-D.bNp=w([D.Cg,D.Cf,D.pU,D.anX,D.anU,D.anS,D.anT,D.ao1,D.u8,D.anW,D.anZ,D.LC,D.ao0,D.anV,D.anY,D.Ce,D.ao_],A.av("z<j6>"))
-D.bNM=w(["E-Mail","Rolle","Aktiv","Code-App","Letzte Anmeldung",""],x.s)
-D.ck0=new A.F("neu","neu")
+D.bNo=w([D.Cg,D.Cf,D.pU,D.anX,D.anU,D.anS,D.anT,D.ao1,D.u8,D.anW,D.anZ,D.LC,D.ao0,D.anV,D.anY,D.Ce,D.ao_],A.av("z<j6>"))
+D.bNL=w(["E-Mail","Rolle","Aktiv","Code-App","Letzte Anmeldung",""],x.s)
+D.ck1=new A.F("neu","neu")
 D.ae2=new A.F("geplant","geplant")
 D.ae4=new A.F("test","im Test")
-D.cjl=new A.F("fertig","fertig")
-D.ckD=new A.F("verworfen","verworfen")
-D.a0U=w([D.ck0,D.ae2,D.Ij,D.ae4,D.cjl,D.ckD],x.L)
+D.cjn=new A.F("fertig","fertig")
+D.ckE=new A.F("verworfen","verworfen")
+D.a0U=w([D.ck1,D.ae2,D.Ij,D.ae4,D.cjn,D.ckE],x.L)
+D.aA2=new B.bG("firma","Firma",D.bT,C.aA,!0,null,!0,null,!1)
+D.aB_=new B.bG("gewerk","Gewerk",D.bT,C.aA,!1,null,!0,null,!1)
+D.aAV=new B.bG("ort","Ort",D.bT,C.aA,!1,null,!0,null,!1)
+D.aAD=new B.bG("ansprechpartner","Ansprechpartner",D.bT,C.aA,!1,null,!1,null,!1)
+D.aB5=new B.bG("kontaktweg","Kontaktweg (gesch\xe4ftlich)",D.bT,C.aA,!1,null,!1,null,!1)
+D.aA6=new B.bG("quelle","Quelle",D.bT,C.aA,!1,y.D,!0,null,!1)
+D.aAB=new B.bG("phase","Phase",D.cJ,D.ot,!1,null,!0,"neu",!1)
+D.aAE=new B.bG("naechster_schritt","N\xe4chster Schritt",D.bT,C.aA,!1,null,!0,null,!1)
+D.aBq=new B.bG("naechster_termin","Termin",D.ev,C.aA,!1,null,!0,null,!1)
+D.aBr=new B.bG("mitarbeiter","Mitarbeiter",D.qE,C.aA,!1,null,!1,null,!1)
+D.aA3=new B.bG("aerger","Gr\xf6\xdfter \xc4rger (seine Worte)",D.eu,C.aA,!1,null,!1,null,!1)
+D.aBn=new B.bG("werkzeug_heute","Heutiges Werkzeug und Kosten im Monat",D.bT,C.aA,!1,null,!1,null,!1)
+D.chu=new A.F("","noch nicht gefragt")
+D.cif=new A.F("ja","Ja, ohne Z\xf6gern")
+D.cjw=new A.F("bedingt","Ja, mit Bedingung oder Z\xf6gern")
+D.ck_=new A.F("nein","Nein")
+D.bt4=w([D.chu,D.cif,D.cjw,D.ck_],x.L)
+D.aAU=new B.bG("zahlungsbereitschaft","W\xfcrde 29 \u20ac + 9 \u20ac zahlen?",D.cJ,D.bt4,!1,null,!1,"",!1)
+D.aAp=new B.bG("schmerzgrenze_eur","Schmerzgrenze \u20ac im Monat",D.EB,C.aA,!1,"Ab welchem Preis w\xe4re es zu teuer?",!1,null,!1)
+D.aA_=new B.bG("verlust_grund","Verlustgrund",D.bT,C.aA,!1,null,!1,null,!1)
+D.aAs=new B.bG("grundlage","Grundlage der Speicherung",D.bT,C.aA,!0,null,!1,null,!1)
+D.aAO=new B.bG("ist_test","Testkontakt",D.nX,C.aA,!1,null,!1,null,!1)
+D.bPy=w([D.aA2,D.aB_,D.aAV,D.aAD,D.aB5,D.aA6,D.aAB,D.aAE,D.aBq,D.aBr,D.aA3,D.aBn,D.aAU,D.aAp,D.aA_,D.aAs,D.vX,D.aAO],x.A)
 D.bQ9=w(["Zeit","Wer","Aktion","Bereich","Grund"],x.s)
-D.aAq=new B.bG("titel","Titel",D.bT,C.aA,!0,null,!0,null,!1)
-D.ckI=new A.F("wunsch","Kundenwunsch")
-D.ciV=new A.F("aufgabe","Entwicklungsaufgabe")
-D.cjs=new A.F("qualitaet","Qualit\xe4tssicherung")
-D.a34=w([D.ae3,D.ckI,D.ae1,D.ciV,D.cjs],x.L)
-D.aAZ=new B.bG("art","Art",D.cJ,D.a34,!1,null,!0,"wunsch",!1)
-D.aBb=new B.bG("status","Status",D.cJ,D.a0U,!1,null,!0,"neu",!1)
-D.ck8=new A.F("p1","P1")
-D.ck9=new A.F("p2","P2")
-D.cka=new A.F("p3","P3")
-D.bRe=w([D.ck8,D.ck9,D.cka],x.L)
-D.aB9=new B.bG("prioritaet","Priorit\xe4t",D.cJ,D.bRe,!1,null,!0,"p2",!1)
-D.ckm=new A.F("1","1")
+D.aAr=new B.bG("titel","Titel",D.bT,C.aA,!0,null,!0,null,!1)
+D.ckJ=new A.F("wunsch","Kundenwunsch")
+D.ciX=new A.F("aufgabe","Entwicklungsaufgabe")
+D.cju=new A.F("qualitaet","Qualit\xe4tssicherung")
+D.a34=w([D.ae3,D.ckJ,D.ae1,D.ciX,D.cju],x.L)
+D.aB1=new B.bG("art","Art",D.cJ,D.a34,!1,null,!0,"wunsch",!1)
+D.aBe=new B.bG("status","Status",D.cJ,D.a0U,!1,null,!0,"neu",!1)
+D.cka=new A.F("p1","P1")
+D.ckb=new A.F("p2","P2")
+D.ckc=new A.F("p3","P3")
+D.bRe=w([D.cka,D.ckb,D.ckc],x.L)
+D.aBc=new B.bG("prioritaet","Priorit\xe4t",D.cJ,D.bRe,!1,null,!0,"p2",!1)
+D.ckn=new A.F("1","1")
 D.cho=new A.F("5","5")
-D.a2H=w([D.ckm,D.adX,D.adO,D.ae8,D.cho],x.L)
-D.aAv=new B.bG("wirkung","Wirkung",D.cJ,D.a2H,!1,null,!0,3,!1)
-D.aAG=new B.bG("aufwand","Aufwand",D.cJ,D.a2H,!1,null,!0,3,!1)
-D.aAa=new B.bG("zeitraum","Zeitraum",D.bT,C.aA,!1,"z. B. Q1 2027",!0,null,!1)
-D.aAc=new B.bG("version","Version",D.bT,C.aA,!1,null,!1,null,!1)
-D.aAH=new B.bG("quelle","Quelle",D.bT,C.aA,!1,null,!1,"intern",!1)
+D.a2H=w([D.ckn,D.adX,D.adO,D.ae8,D.cho],x.L)
+D.aAx=new B.bG("wirkung","Wirkung",D.cJ,D.a2H,!1,null,!0,3,!1)
+D.aAJ=new B.bG("aufwand","Aufwand",D.cJ,D.a2H,!1,null,!0,3,!1)
+D.aAb=new B.bG("zeitraum","Zeitraum",D.bT,C.aA,!1,"z. B. Q1 2027",!0,null,!1)
+D.aAd=new B.bG("version","Version",D.bT,C.aA,!1,null,!1,null,!1)
+D.aAK=new B.bG("quelle","Quelle",D.bT,C.aA,!1,null,!1,"intern",!1)
 D.P_=new B.bG("beschreibung","Beschreibung",D.eu,C.aA,!1,null,!1,null,!1)
-D.bQi=w([D.aAq,D.aAZ,D.aBb,D.aB9,D.aAv,D.aAG,D.aAa,D.aAc,D.aAH,D.P_],x.A)
+D.bQi=w([D.aAr,D.aB1,D.aBe,D.aBc,D.aAx,D.aAJ,D.aAb,D.aAd,D.aAK,D.P_],x.A)
 D.aLK=new B.y7("Aktiv (30 Tage)",1,"aktiv")
 D.aLH=new B.y7("Inaktiv",2,"inaktiv")
 D.aLI=new B.y7("Gef\xe4hrdet",3,"gefaehrdet")
 D.aLJ=new B.y7("In Testphase",4,"testphase")
 D.aLG=new B.y7("Gesperrt",5,"gesperrt")
 D.bRa=w([D.Ry,D.aLK,D.aLH,D.aLI,D.aLJ,D.aLG],A.av("z<y7>"))
-D.aBf=new B.bG("eingang","Eingang",D.ev,C.aA,!0,null,!0,null,!1)
-D.cjN=new A.F("auskunft","Auskunft (Art. 15)")
-D.ckE=new A.F("loeschung","L\xf6schung (Art. 17)")
-D.ch4=new A.F("berichtigung","Berichtigung (Art. 16)")
-D.chX=new A.F("einschraenkung","Einschr\xe4nkung (Art. 18)")
-D.ciD=new A.F("uebertragbarkeit","\xdcbertragbarkeit (Art. 20)")
-D.cku=new A.F("widerspruch","Widerspruch (Art. 21)")
-D.blW=w([D.cjN,D.ckE,D.ch4,D.chX,D.ciD,D.cku,D.zJ],x.L)
+D.aBh=new B.bG("eingang","Eingang",D.ev,C.aA,!0,null,!0,null,!1)
+D.cjP=new A.F("auskunft","Auskunft (Art. 15)")
+D.ckF=new A.F("loeschung","L\xf6schung (Art. 17)")
+D.ch5=new A.F("berichtigung","Berichtigung (Art. 16)")
+D.ci_=new A.F("einschraenkung","Einschr\xe4nkung (Art. 18)")
+D.ciF=new A.F("uebertragbarkeit","\xdcbertragbarkeit (Art. 20)")
+D.ckv=new A.F("widerspruch","Widerspruch (Art. 21)")
+D.blW=w([D.cjP,D.ckF,D.ch5,D.ci_,D.ciF,D.ckv,D.zJ],x.L)
 D.aBm=new B.bG("art","Art",D.cJ,D.blW,!0,null,!0,null,!1)
-D.aBg=new B.bG("frist","Frist",D.ev,C.aA,!1,"wird berechnet",!0,null,!0)
+D.aBi=new B.bG("frist","Frist",D.ev,C.aA,!1,"wird berechnet",!0,null,!0)
 D.aBv=new B.bG("von","Von",D.bT,C.aA,!1,"z. B. \u201eInhaber Betrieb 3\u201c",!0,null,!1)
-D.ciP=new A.F("abgelehnt","abgelehnt")
-D.bAd=w([D.Ik,D.Ij,D.ae0,D.ciP],x.L)
-D.aAk=new B.bG("status","Status",D.cJ,D.bAd,!1,null,!0,"offen",!1)
-D.bRi=w([D.aBf,D.aBm,D.aBg,D.aBv,D.aAk,D.vX,D.P1],x.A)
+D.ciR=new A.F("abgelehnt","abgelehnt")
+D.bAd=w([D.Ik,D.Ij,D.ae0,D.ciR],x.L)
+D.aAl=new B.bG("status","Status",D.cJ,D.bAd,!1,null,!0,"offen",!1)
+D.bRi=w([D.aBh,D.aBm,D.aBi,D.aBv,D.aAl,D.vX,D.P1],x.A)
 D.bRK=w(["Stufe","Erreicht","Anteil von der Stufe davor"],x.s)
 D.bRY=w(["Betriebe","Datenbank","Dateien","Supabase","Supabase/Monat","KI/Monat"],x.s)
-D.aAz=new B.bG("schluessel","Schl\xfcssel",D.bT,C.aA,!0,"Buchstaben, Zahlen, _ und .",!0,null,!1)
-D.aAn=new B.bG("titel","Titel",D.bT,C.aA,!1,null,!0,null,!1)
-D.ciS=new A.F("an","an")
-D.ckT=new A.F("beta","nur Beta")
-D.ciW=new A.F("aus","aus")
-D.bt1=w([D.ciS,D.ckT,D.ciW],x.L)
-D.aB_=new B.bG("zustand","Zustand",D.cJ,D.bt1,!1,null,!0,"an",!1)
-D.bT_=w([D.aAz,D.aAn,D.aB_,D.P_],x.A)
-D.aB5=new B.bG("titel","Frage / Titel",D.bT,C.aA,!0,null,!0,null,!1)
-D.aAt=new B.bG("antwort","Antwort",D.eu,C.aA,!1,null,!1,null,!1)
-D.aA0=new B.bG("kategorie","Kategorie",D.cJ,D.H_,!1,null,!0,"frage",!1)
+D.aAC=new B.bG("schluessel","Schl\xfcssel",D.bT,C.aA,!0,"Buchstaben, Zahlen, _ und .",!0,null,!1)
+D.aAo=new B.bG("titel","Titel",D.bT,C.aA,!1,null,!0,null,!1)
+D.ciU=new A.F("an","an")
+D.ckU=new A.F("beta","nur Beta")
+D.ciY=new A.F("aus","aus")
+D.bt1=w([D.ciU,D.ckU,D.ciY],x.L)
+D.aB2=new B.bG("zustand","Zustand",D.cJ,D.bt1,!1,null,!0,"an",!1)
+D.bT_=w([D.aAC,D.aAo,D.aB2,D.P_],x.A)
+D.aB8=new B.bG("titel","Frage / Titel",D.bT,C.aA,!0,null,!0,null,!1)
+D.aAv=new B.bG("antwort","Antwort",D.eu,C.aA,!1,null,!1,null,!1)
+D.aA1=new B.bG("kategorie","Kategorie",D.cJ,D.H1,!1,null,!0,"frage",!1)
 D.aBz=new B.bG("stichworte","Stichworte",D.bT,C.aA,!1,"durch Komma getrennt; finden passende Tickets",!0,null,!1)
-D.cjw=new A.F("intern","intern")
-D.ckp=new A.F("hilfecenter","Hilfe-Center")
-D.b4Y=w([D.cjw,D.ckp],x.L)
-D.aBc=new B.bG("sichtbar","Sichtbar",D.cJ,D.b4Y,!1,null,!0,"intern",!1)
-D.cjf=new A.F("geprueft","gepr\xfcft")
-D.bRf=w([D.ae_,D.cjf],x.L)
-D.aB0=new B.bG("status","Status",D.cJ,D.bRf,!1,null,!0,"entwurf",!1)
-D.bT6=w([D.aB5,D.aAt,D.aA0,D.aBz,D.aBc,D.aB0],x.A)
+D.cjy=new A.F("intern","intern")
+D.ckq=new A.F("hilfecenter","Hilfe-Center")
+D.b4Y=w([D.cjy,D.ckq],x.L)
+D.aBf=new B.bG("sichtbar","Sichtbar",D.cJ,D.b4Y,!1,null,!0,"intern",!1)
+D.cjh=new A.F("geprueft","gepr\xfcft")
+D.bRf=w([D.ae_,D.cjh],x.L)
+D.aB3=new B.bG("status","Status",D.cJ,D.bRf,!1,null,!0,"entwurf",!1)
+D.bT6=w([D.aB8,D.aAv,D.aA1,D.aBz,D.aBf,D.aB3],x.A)
 D.bUb=w(["niedrig","normal","hoch","dringend"],x.s)
 D.bV8=w(["Nr.","Betreff","Kategorie","Status","Eingang"],x.s)
 D.bVv=w(["An","Automation","Zuletzt","Ergebnis",""],x.s)
 D.bVW=w(["Stufe","Aktion","F\xfchrt der Server nach Freigabe aus?"],x.s)
 D.bWH=w(["team","kunden","finanzen","marketing","vertrieb","support","ki","automation","produkt","infrastruktur","sicherheit","einstellungen","kontakt"],x.s)
 D.aBj=new B.bG("name","Name",D.bT,C.aA,!0,"z. B. Innung, Handwerkskammer, Gro\xdfh\xe4ndler, Steuerberater",!0,null,!1)
-D.aAY=new B.bG("status","Stand",D.bT,C.aA,!1,"z. B. angefragt, Gespr\xe4ch, vereinbart",!0,null,!1)
+D.aB0=new B.bG("status","Stand",D.bT,C.aA,!1,"z. B. angefragt, Gespr\xe4ch, vereinbart",!0,null,!1)
 D.aBB=new B.bG("link","Link",D.bT,C.aA,!1,null,!0,null,!1)
-D.aAT=new B.bG("geprueft_am","Zuletzt gepr\xfcft",D.ev,C.aA,!1,null,!0,null,!1)
-D.bX4=w([D.aBj,D.aAY,D.aBB,D.vX,D.aAT],x.A)
-D.ck_=new A.F("neu","Neu")
-D.ckr=new A.F("testphase","Testphase")
-D.ckg=new A.F("pilot","Pilot")
-D.ciR=new A.F("aktiv","Aktiv")
-D.cin=new A.F("gekuendigt","Gek\xfcndigt")
-D.Hi=w([D.ck_,D.ckr,D.ckg,D.ciR,D.cin,D.adY],x.L)
-D.aBe=new B.bG("kundenstatus","Status",D.cJ,D.Hi,!1,null,!0,null,!1)
-D.aAj=new B.bG("kanal","Gewonnen \xfcber (Kanal)",D.bT,C.aA,!1,y.D,!0,null,!1)
-D.aBi=new B.bG("vertrag_art","Vertrag",D.bT,C.aA,!1,"z. B. Pilotvereinbarung, betravo monatlich",!0,null,!1)
-D.aBo=new B.bG("vertrag_beginn","Vertragsbeginn",D.ev,C.aA,!1,null,!0,null,!1)
-D.aAW=new B.bG("gekuendigt_am","Gek\xfcndigt am",D.ev,C.aA,!1,null,!0,null,!1)
-D.aB4=new B.bG("kuendigung_zum","K\xfcndigung zum",D.ev,C.aA,!1,null,!0,null,!1)
-D.aBt=new B.bG("kuendigung_grund","K\xfcndigungsgrund",D.bT,C.aA,!1,null,!0,null,!1)
-D.aAl=new B.bG("notiz","Interne Notiz",D.eu,C.aA,!1,"Keine sensiblen Daten hineinschreiben.",!0,null,!1)
-D.aBk=new B.bG("ist_test","Testkonto (z\xe4hlt nicht in Kennzahlen)",D.nX,C.aA,!1,null,!0,null,!1)
-D.Hb=w([D.aBe,D.aAj,D.aBi,D.aBo,D.aAW,D.aB4,D.aBt,D.aAl,D.aBk],x.A)
-D.ciU=new A.F("ansprechpartner","Ansprechpartner")
-D.ckl=new A.F("strasse","Stra\xdfe")
-D.ckh=new A.F("plz","PLZ")
-D.ck7=new A.F("ort","Ort")
-D.bZw=w([D.ciU,D.ae5,D.ae9,D.ckl,D.ckh,D.ck7],x.L)
+D.aAW=new B.bG("geprueft_am","Zuletzt gepr\xfcft",D.ev,C.aA,!1,null,!0,null,!1)
+D.bX4=w([D.aBj,D.aB0,D.aBB,D.vX,D.aAW],x.A)
+D.ciW=new A.F("ansprechpartner","Ansprechpartner")
+D.ckm=new A.F("strasse","Stra\xdfe")
+D.cki=new A.F("plz","PLZ")
+D.ck9=new A.F("ort","Ort")
+D.bZw=w([D.ciW,D.ae5,D.ae9,D.ckm,D.cki,D.ck9],x.L)
 D.c0y=w(["E-Mail","Rolle","G\xfcltig bis","Konto da",""],x.s)
-D.aAy=new B.bG("version","Version",D.bT,C.aA,!0,null,!0,null,!1)
-D.aAw=new B.bG("datum","Datum",D.ev,C.aA,!1,null,!0,null,!1)
-D.ci9=new A.F("veroeffentlicht","ver\xf6ffentlicht")
-D.ckj=new A.F("zurueckgezogen","zur\xfcckgezogen")
-D.bUe=w([D.ae2,D.ae4,D.ci9,D.ckj],x.L)
+D.aAA=new B.bG("version","Version",D.bT,C.aA,!0,null,!0,null,!1)
+D.aAy=new B.bG("datum","Datum",D.ev,C.aA,!1,null,!0,null,!1)
+D.cic=new A.F("veroeffentlicht","ver\xf6ffentlicht")
+D.ckk=new A.F("zurueckgezogen","zur\xfcckgezogen")
+D.bUe=w([D.ae2,D.ae4,D.cic,D.ckk],x.L)
 D.aBx=new B.bG("status","Status",D.cJ,D.bUe,!1,null,!0,"geplant",!1)
-D.aBd=new B.bG("plattformen","Plattformen",D.bT,C.aA,!1,null,!0,"web",!1)
-D.aAg=new B.bG("notizen","Notizen",D.eu,C.aA,!1,null,!1,null,!1)
-D.c2L=w([D.aAy,D.aAw,D.aBx,D.aBd,D.aAg],x.A)
+D.aBg=new B.bG("plattformen","Plattformen",D.bT,C.aA,!1,null,!0,"web",!1)
+D.aAh=new B.bG("notizen","Notizen",D.eu,C.aA,!1,null,!1,null,!1)
+D.c2L=w([D.aAA,D.aAy,D.aBx,D.aBg,D.aAh],x.A)
 D.c9q={cfo:0,cto:1,cpo:2,coo:3,cmo:4,risk:5,qa:6}
 D.kR=new A.aH(D.c9q,["CFO","CTO","CPO","COO","CMO","Risk & Compliance","QA"],x.w)
 D.c9b={geplant:0,wartet_bearbeitung:1,in_bearbeitung:2,wartet_abteilung:3,wartet_freigabe:4,blockiert:5,fehlgeschlagen:6,abgeschlossen:7,verifiziert:8,abgebrochen:9}
@@ -8351,12 +8350,12 @@ D.c8D={offen:0,freigegeben:1,teilweise:2,bedingt:3,budget:4,info:5,alternative:6
 D.a87=new A.aH(D.c8D,["offen","freigegeben","teilweise freigegeben","unter Bedingungen freigegeben","mit Budget freigegeben","Infos angefordert","Alternative angefordert","zur \xdcberarbeitung","zur\xfcckgestellt","abgelehnt"],x.w)
 D.a8L={gf:0,finanzen:1,marketing:2,vertrieb:3,success:4,support:5,it:6,produkt:7,compliance:8}
 D.Hz=new A.aH(D.a8L,["KI-Gesch\xe4ftsf\xfchrer-Assistent","KI-Finanzcontroller","KI-Marketing-Manager","KI-Vertriebsmanager","KI-Customer-Success-Manager","KI-Support-Mitarbeiter","KI-IT-Manager","KI-Produktmanager","KI-Compliance-Assistent"],x.w)
-D.c5H=new A.aH(D.a8L,["Erstelle einen kurzen Unternehmensbericht: Lage, drei Chancen, drei Risiken und die drei wichtigsten Ma\xdfnahmen der n\xe4chsten 30 Tage in Reihenfolge.","Pr\xfcfe Einnahmen und Ausgaben auf ungew\xf6hnliche Entwicklungen, bewerte die Profitabilit\xe4t und nenne, welche Daten f\xfcr eine belastbare Prognose fehlen.","Entwickle eine Marketingstrategie f\xfcr die ersten 10 zahlenden Betriebe mit kostenlosen oder sehr g\xfcnstigen Kan\xe4len.","Bereite die n\xe4chsten Vertriebsschritte f\xfcr Pilotbetriebe vor und nenne m\xf6gliche Gr\xfcnde f\xfcr eine niedrige Conversion.","Erkenne gef\xe4hrdete Betriebe, nenne je Risikozeichen eine Ma\xdfnahme zur Kundenbindung und Verbesserungen beim Onboarding.",y.e,y.v,y.C,y.k],x.w)
+D.c5H=new A.aH(D.a8L,["Erstelle einen kurzen Unternehmensbericht: Lage, drei Chancen, drei Risiken und die drei wichtigsten Ma\xdfnahmen der n\xe4chsten 30 Tage in Reihenfolge.","Pr\xfcfe Einnahmen und Ausgaben auf ungew\xf6hnliche Entwicklungen, bewerte die Profitabilit\xe4t und nenne, welche Daten f\xfcr eine belastbare Prognose fehlen.","Entwickle eine Marketingstrategie f\xfcr die ersten 10 zahlenden Betriebe mit kostenlosen oder sehr g\xfcnstigen Kan\xe4len.","Bereite die n\xe4chsten Vertriebsschritte im Direktverkauf vor (Warteliste, Vertrag, Einrichtung) und nenne m\xf6gliche Gr\xfcnde f\xfcr eine niedrige Conversion.","Erkenne gef\xe4hrdete Betriebe, nenne je Risikozeichen eine Ma\xdfnahme zur Kundenbindung und Verbesserungen beim Onboarding.",y.e,y.v,y.C,y.k],x.w)
 D.c8F={automatisch:0,auf_anstoss:1,keine:2}
-D.cip=new A.F("f\xfchrt selbst aus",D.Ev)
-D.cjp=new A.F("nur auf Ansto\xdf",D.lP)
+D.cir=new A.F("f\xfchrt selbst aus",D.Ev)
+D.cjr=new A.F("nur auf Ansto\xdf",D.lP)
 D.Ii=new A.F("schreibt nur Text",D.nP)
-D.a89=new A.aH(D.c8F,[D.cip,D.cjp,D.Ii],A.av("aH<i,+(i,FI)>"))
+D.a89=new A.aH(D.c8F,[D.cir,D.cjr,D.Ii],A.av("aH<i,+(i,FI)>"))
 D.c8W={inaktiv:0,nutzung_faellt:1,test_endet:2,beschwerde:3,zahlung_offen:4,gekuendigt:5,ki_kosten_hoch:6,speicher_hoch:7}
 D.HA=new A.aH(D.c8W,["Inaktiv","Nutzung f\xe4llt","Test endet","Beschwerde","Zahlung offen","Gek\xfcndigt","KI-Kosten hoch","Speicher hoch"],x.w)
 D.c8G={neu:0,laeuft:1,wartet:2,wartet_budget:3,bereit:4,in_arbeit:5,qa:6,erledigt:7,fehler:8,abgebrochen:9}
@@ -8379,29 +8378,28 @@ D.c8u=new B.ye("Sicherungen (Backups)","Supabase Free macht keine abrufbaren t\x
 D.c8v=new B.ye("Automatische Suche nach potenziellen Kunden","Daten Dritter automatisch sammeln (Scraping) ist rechtlich heikel und f\xfcr Kaltakquise per E-Mail ohne Einwilligung unzul\xe4ssig. Der KI-Vertriebsmanager arbeitet deshalb nur mit Kontakten, die du selbst eintr\xe4gst.",null,null)
 D.c8w=new B.ye("Websitebesucher und Registrierungsabbr\xfcche","Die Webseite misst heute nichts (keine Cookies, kein Tracking), und die Registrierung ist bis zum Start geschlossen. Darum gibt es daf\xfcr keine Zahlen.","Cookielose, kostenlose Messung (z. B. Cloudflare Web Analytics, sobald die Webseite dort liegt) und ein Ereignis \u201eregistrierung_begonnen/fertig\u201c in der App. Siehe docs/betreiber/abhaengigkeiten.md.",null)
 D.cay=new A.P(C.b1,C.jh,null)
-D.cAd=new A.A("JARVIS arbeitet \u2026",null,null,null,null,null,null,null,null,null,null)
-D.btp=w([C.Jf,C.d0,D.cAd],x.p)
-D.clc=new A.od(C.bw,C.p,C.t,C.A,null,C.v,null,0,D.btp,null)
-D.caN=new A.P(C.dj,D.clc,null)
+D.cAe=new A.A("JARVIS arbeitet \u2026",null,null,null,null,null,null,null,null,null,null)
+D.btp=w([C.Jf,C.d0,D.cAe],x.p)
+D.cld=new A.od(C.bw,C.p,C.t,C.A,null,C.v,null,0,D.btp,null)
+D.caN=new A.P(C.dj,D.cld,null)
 D.caR=new A.P(C.Ol,C.jh,null)
-D.ci2=new A.F(1.35,1)
-D.ckF=new A.F(1.55,-0.6)
+D.ci5=new A.F(1.35,1)
+D.ckG=new A.F(1.55,-0.6)
 D.aea=new A.cJ(0,0,0)
 D.c9r={sitzung:0,woche:1,monat:2,quartal:3,jahr:4}
-D.cmy=new A.eV(D.c9r,5,A.av("eV<i>"))
+D.cmz=new A.eV(D.c9r,5,A.av("eV<i>"))
 D.Jd=new A.au(12,8,null,null)
 D.cux=new A.A("KI-Entw\xfcrfe sind unter Einstellungen ausgeschaltet.",null,null,null,null,null,null,null,null,null,null)
-D.cpd=new A.eN(D.cux,null,null,null,null,null,null,null,null,null,null,null,null,C.L,!1,null,null,null,C.u,null)
-D.crc=new A.R(!0,null,null,null,null,null,24,C.a3,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null)
+D.cpe=new A.eN(D.cux,null,null,null,null,null,null,null,null,null,null,null,null,C.L,!1,null,null,null,C.u,null)
+D.crd=new A.R(!0,null,null,null,null,null,24,C.a3,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null)
 D.bD=new A.R(!0,D.eb,null,"AppMono",null,null,11,null,null,1.2,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null)
-D.cru=new A.R(!0,D.hn,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null)
+D.crv=new A.R(!0,D.hn,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null)
 D.aCj=new A.akm(1,"italic")
 D.mM=new A.R(!0,null,null,null,null,null,null,null,D.aCj,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null)
-D.cs2=new A.R(!0,null,null,null,null,null,11,null,null,1,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null)
-D.csd=new A.R(!0,C.E,null,null,null,null,15,null,null,null,null,null,1.4,null,null,null,null,null,null,null,null,null,null,null,null,null)
-D.cse=new A.R(!0,null,null,null,null,null,22,C.a3,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null)
-D.ct8=new A.A("nur offene",null,null,null,null,null,null,null,null,null,null)
-D.ctd=new A.A("Pilotbetriebe: Frage in Woche 6",null,C.aI,null,null,null,null,null,null,null,null)
+D.cs3=new A.R(!0,null,null,null,null,null,11,null,null,1,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null)
+D.cse=new A.R(!0,C.E,null,null,null,null,15,null,null,null,null,null,1.4,null,null,null,null,null,null,null,null,null,null,null,null,null)
+D.csf=new A.R(!0,null,null,null,null,null,22,C.a3,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null)
+D.ct9=new A.A("nur offene",null,null,null,null,null,null,null,null,null,null)
 D.ctp=new A.A("Bleiben die Betriebe dabei? (je Anmelde-Woche, Anteil aktiv)",null,C.aI,null,null,null,null,null,null,null,null)
 D.ctt=new A.A("Nur Ma\xdfnahmenliste",null,null,null,null,null,null,null,null,null,null)
 D.ctz=new A.A("Notabschaltung",null,null,null,null,null,null,null,null,null,null)
@@ -8414,108 +8412,109 @@ D.cu7=new A.A("Ist eine Grenze erreicht, lehnt der Server weitere KI-Anfragen ab
 D.cuc=new A.A("Mit JARVIS sprechen",null,null,null,null,null,null,null,null,null,null)
 D.cuh=new A.A("Vorgabe hinzuf\xfcgen",null,null,null,null,null,null,null,null,null,null)
 D.cum=new A.A("Ich habe die Code-App eingerichtet",null,null,null,null,null,null,null,null,null,null)
-D.cuQ=new A.A("Jetzt",null,null,null,null,null,null,null,null,null,null)
-D.cuS=new A.A("Erneut laden",null,null,null,null,null,null,null,null,null,null)
-D.cuZ=new A.A("Neu starten",null,null,null,null,null,null,null,null,null,null)
-D.cv_=new A.A("Verifizieren",null,null,null,null,null,null,null,null,null,null)
-D.cv1=new A.A("Abnahme nachtragen",null,null,null,null,null,null,null,null,null,null)
-D.cv9=new A.A("Sitzung einberufen",null,null,null,null,null,null,null,null,null,null)
+D.cuy=new A.A("Kunden: Frage in Woche 6",null,C.aI,null,null,null,null,null,null,null,null)
+D.cuR=new A.A("Jetzt",null,null,null,null,null,null,null,null,null,null)
+D.cuT=new A.A("Erneut laden",null,null,null,null,null,null,null,null,null,null)
+D.cv_=new A.A("Neu starten",null,null,null,null,null,null,null,null,null,null)
+D.cv0=new A.A("Verifizieren",null,null,null,null,null,null,null,null,null,null)
+D.cv2=new A.A("Abnahme nachtragen",null,null,null,null,null,null,null,null,null,null)
+D.cva=new A.A("Sitzung einberufen",null,null,null,null,null,null,null,null,null,null)
 D.ajY=new A.A("Als Excel",null,null,null,null,null,null,null,null,null,null)
-D.cvd=new A.A("Entscheidung speichern",null,null,null,null,null,null,null,null,null,null)
-D.cvf=new A.A("2. Antwort der KI hier einf\xfcgen. Sie wird ein Vorschlag, den du freigibst oder ablehnst.",null,null,null,null,null,null,null,null,null,null)
-D.cvj=new A.A("Claude Console \u2192 Workspace \u201eJARVIS\u201c \u2192 Usage: Kosten dieses Monats in US-Dollar eintragen. Liegt der Anbieter h\xf6her, bucht JARVIS die Differenz nach und das Restbudget sinkt.",null,null,null,null,null,null,null,null,null,null)
-D.cvk=new A.A("Abo und Vertrag bearbeiten",null,null,null,null,null,null,null,null,null,null)
+D.cve=new A.A("Entscheidung speichern",null,null,null,null,null,null,null,null,null,null)
+D.cvg=new A.A("2. Antwort der KI hier einf\xfcgen. Sie wird ein Vorschlag, den du freigibst oder ablehnst.",null,null,null,null,null,null,null,null,null,null)
+D.cvk=new A.A("Claude Console \u2192 Workspace \u201eJARVIS\u201c \u2192 Usage: Kosten dieses Monats in US-Dollar eintragen. Liegt der Anbieter h\xf6her, bucht JARVIS die Differenz nach und das Restbudget sinkt.",null,null,null,null,null,null,null,null,null,null)
+D.cvl=new A.A("Abo und Vertrag bearbeiten",null,null,null,null,null,null,null,null,null,null)
 D.ajZ=new A.A("Neue Wiedervorlage",null,null,null,null,null,null,null,null,null,null)
 D.ak_=new A.A("W\xe4hlen",null,null,null,null,null,null,null,null,null,null)
-D.cvo=new A.A("Als Text kopieren",null,null,null,null,null,null,null,null,null,null)
-D.cvP=new A.A("KI-Grenzen \xe4ndern",null,null,null,null,null,null,null,null,null,null)
-D.cvT=new A.A("1. Auftrag kopieren und in Claude (claude.ai) oder eine andere KI einf\xfcgen. Er enth\xe4lt nur Zahlen, keine Namen oder Kundentexte.",null,null,null,null,null,null,null,null,null,null)
-D.cvZ=new A.A("KI-Kostengrenzen",null,null,null,null,null,null,null,null,null,null)
-D.cw3=new A.A("Abgleich mit Anbieter",null,null,null,null,null,null,null,null,null,null)
-D.cwk=new A.A("Eintragen",null,null,null,null,null,null,null,null,null,null)
+D.cvp=new A.A("Als Text kopieren",null,null,null,null,null,null,null,null,null,null)
+D.cvQ=new A.A("KI-Grenzen \xe4ndern",null,null,null,null,null,null,null,null,null,null)
+D.cvU=new A.A("1. Auftrag kopieren und in Claude (claude.ai) oder eine andere KI einf\xfcgen. Er enth\xe4lt nur Zahlen, keine Namen oder Kundentexte.",null,null,null,null,null,null,null,null,null,null)
+D.cw_=new A.A("KI-Kostengrenzen",null,null,null,null,null,null,null,null,null,null)
+D.cw4=new A.A("Abgleich mit Anbieter",null,null,null,null,null,null,null,null,null,null)
+D.cwl=new A.A("Eintragen",null,null,null,null,null,null,null,null,null,null)
 D.ak5=new A.A("Vormerken",null,null,null,null,null,null,null,null,null,null)
-D.cwE=new A.A("GESPR\xc4CH BEENDEN",null,null,null,null,null,null,null,null,null,null)
-D.cwF=new A.A("Bericht anfordern",null,null,null,null,null,null,null,null,null,null)
-D.cwG=new A.A("Speichergrenze (Ausnahme)",null,null,null,null,null,null,null,null,null,null)
-D.cwO=new A.A("Code-App verwalten",null,null,null,null,null,null,null,null,null,null)
-D.cxc=new A.A("KI-Entwurf",null,null,null,null,null,null,null,null,null,null)
-D.cxd=new A.A("JARVIS wieder einschalten",null,null,null,null,null,null,null,null,null,null)
-D.cxh=new A.A("Freischalten",null,null,null,null,null,null,null,null,null,null)
-D.cxk=new A.A("Verlauf",null,C.aI,null,null,null,null,null,null,null,null)
-D.cxr=new A.A("Teammitglied vormerken",null,null,null,null,null,null,null,null,null,null)
-D.cxt=new A.A("Einberufen",null,null,null,null,null,null,null,null,null,null)
-D.cxw=new A.A("Feedback \xfcbernehmen",null,null,null,null,null,null,null,null,null,null)
-D.cxz=new A.A("Antwort kopieren",null,null,null,null,null,null,null,null,null,null)
-D.cxP=new A.A("Erledigt mit Nachweis",null,null,null,null,null,null,null,null,null,null)
-D.cxR=new A.A("Vorlesen",null,null,null,null,null,null,null,null,null,null)
-D.cxX=new A.A("MORGENBRIEFING VORLESEN",null,null,null,null,null,null,null,null,null,null)
-D.cxZ=new A.A("Speichergrenze",null,null,null,null,null,null,null,null,null,null)
+D.cwF=new A.A("GESPR\xc4CH BEENDEN",null,null,null,null,null,null,null,null,null,null)
+D.cwG=new A.A("Bericht anfordern",null,null,null,null,null,null,null,null,null,null)
+D.cwH=new A.A("Speichergrenze (Ausnahme)",null,null,null,null,null,null,null,null,null,null)
+D.cwP=new A.A("Code-App verwalten",null,null,null,null,null,null,null,null,null,null)
+D.cxd=new A.A("KI-Entwurf",null,null,null,null,null,null,null,null,null,null)
+D.cxe=new A.A("JARVIS wieder einschalten",null,null,null,null,null,null,null,null,null,null)
+D.cxi=new A.A("Freischalten",null,null,null,null,null,null,null,null,null,null)
+D.cxl=new A.A("Verlauf",null,C.aI,null,null,null,null,null,null,null,null)
+D.cxs=new A.A("Teammitglied vormerken",null,null,null,null,null,null,null,null,null,null)
+D.cxu=new A.A("Einberufen",null,null,null,null,null,null,null,null,null,null)
+D.cxx=new A.A("Feedback \xfcbernehmen",null,null,null,null,null,null,null,null,null,null)
+D.cxA=new A.A("Antwort kopieren",null,null,null,null,null,null,null,null,null,null)
+D.cxQ=new A.A("Erledigt mit Nachweis",null,null,null,null,null,null,null,null,null,null)
+D.cxS=new A.A("Vorlesen",null,null,null,null,null,null,null,null,null,null)
+D.cxY=new A.A("MORGENBRIEFING VORLESEN",null,null,null,null,null,null,null,null,null,null)
+D.cy_=new A.A("Speichergrenze",null,null,null,null,null,null,null,null,null,null)
 D.akf=new A.A("Auftrag erteilen",null,null,null,null,null,null,null,null,null,null)
-D.cyu=new A.A("Verlauf (montags)",null,C.aI,null,null,null,null,null,null,null,null)
+D.cyv=new A.A("Verlauf (montags)",null,C.aI,null,null,null,null,null,null,null,null)
 D.akg=new A.A("Excel",null,null,null,null,null,null,null,null,null,null)
-D.cyH=new A.A("Freigaben der Regel-Automatik",null,null,null,null,null,null,null,null,null,null)
-D.cyO=new A.A("Jetzt weiterarbeiten",null,null,null,null,null,null,null,null,null,null)
-D.cze=new A.A("Grenze beim Anbieter eintragen",null,null,null,null,null,null,null,null,null,null)
-D.czv=new A.A("QA-Bewertung anfordern",null,null,null,null,null,null,null,null,null,null)
-D.czL=new A.A("Ergebnis (JARVIS)",null,C.aI,null,null,null,null,null,null,null,null)
-D.czM=new A.A("Automatik an",null,null,null,null,null,null,null,null,null,null)
-D.czY=new A.A("Kontaktdaten anzeigen",null,null,null,null,null,null,null,null,null,null)
-D.czZ=new A.A("Wochenbericht jetzt",null,null,null,null,null,null,null,null,null,null)
-D.cA5=new A.A("Auftrag kopieren",null,null,null,null,null,null,null,null,null,null)
-D.cAc=new A.A("Die Person bekommt 14 Tage Zeit, ein Konto mit dieser E-Mail anzulegen und die Code-App einzurichten. Danach schaltest du sie hier frei. Es wird keine E-Mail verschickt: Sag ihr selbst Bescheid.",null,null,null,null,null,null,null,null,null,null)
-D.cAf=new A.A("Alle \xf6ffnen",null,null,null,null,null,null,null,null,null,null)
-D.cNY=new A.o("risiken_hinweis",x.O)
-D.cAi=new A.A("Jedes Risiko hat einen Zust\xe4ndigen und eine Kontrolle. Einmal im Monat erinnert eine Wiedervorlage an die Durchsicht. \xc4ndern: Unternehmensged\xe4chtnis, Eintrag \xf6ffnen.",null,null,null,null,null,null,null,null,null,D.cNY)
-D.cAC=new A.A("Testphase setzen",null,null,null,null,null,null,null,null,null,null)
-D.cB4=new A.A("Archiv einbeziehen",null,null,null,null,null,null,null,null,null,null)
-D.cBw=new A.A("Wer kann wirklich etwas ausf\xfchren? Stand aus den echten L\xe4ufen, nicht aus der Stellenbeschreibung.",null,null,null,null,null,null,null,null,null,null)
-D.cBB=new A.A("Als Vorschlag speichern",null,null,null,null,null,null,null,null,null,null)
-D.cEp=new A.o("alle_ausfuehren",x.O)
-D.cFc=new A.o("aufgabe_abnahme",x.O)
-D.cFd=new A.o("aufgabe_neu",x.O)
-D.cFe=new A.o("aufgabe_speichern",x.O)
-D.cFf=new A.o("aufgabe_titel",x.O)
-D.cFm=new A.o("automatik_schalter",x.O)
-D.cHH=new A.o("entscheidung_aktion",x.O)
-D.cHI=new A.o("entscheidung_kommentar",x.O)
-D.cHJ=new A.o("entscheidung_speichern",x.O)
-D.cI5=new A.o("gedaechtnis_suche",x.O)
-D.cIr=new A.o("grund_feld",x.O)
-D.cIs=new A.o("grund_ok",x.O)
-D.cIR=new A.o("jarvis_anbieter_grenze",x.O)
-D.cIS=new A.o("jarvis_ansicht_oeffnen",x.O)
-D.cIT=new A.o("jarvis_arbeiten",x.O)
-D.cIU=new A.o("jarvis_briefing_vorlesen",x.O)
-D.cIV=new A.o("jarvis_budget_euro",x.O)
-D.cIW=new A.o("jarvis_eingabe",x.O)
-D.cIX=new A.o("jarvis_einstellungen",x.O)
-D.cIY=new A.o("jarvis_gespraech_beenden",x.O)
-D.cIZ=new A.o("jarvis_hinweis_spracheingabe",x.O)
-D.cJ_=new A.o("jarvis_hud_eingabe",x.O)
-D.cJ0=new A.o("jarvis_klatschen",x.O)
-D.cJ1=new A.o("jarvis_kugel",x.O)
-D.cJ2=new A.o("jarvis_notaus",x.O)
-D.cJ3=new A.o("jarvis_pegel",x.O)
-D.cJ4=new A.o("jarvis_senden",x.O)
-D.cJ5=new A.o("jarvis_starten",x.O)
-D.cJ6=new A.o("jarvis_status_hinweis",x.O)
-D.cJ7=new A.o("jarvis_stimme",x.O)
-D.cJ8=new A.o("jarvis_stimme_hinweis",x.O)
-D.cJ9=new A.o("jarvis_tafel_zu",x.O)
-D.cJa=new A.o("jarvis_vertrieb_pilot",x.O)
-D.cJg=new A.o("kennzahlen_hinweis",x.O)
-D.cJh=new A.o("ki_antwort",x.O)
-D.cMR=new A.o("portal_abmelden",x.O)
-D.cPj=new A.o("testdaten",x.O)
-D.cPJ=new A.o("vertrieb_preisregel",x.O)
-D.cQ4=new A.o("wiedervorlage_neu",x.O)
-D.cQj=new A.o("zeile_speichern",x.O)
+D.cyI=new A.A("Freigaben der Regel-Automatik",null,null,null,null,null,null,null,null,null,null)
+D.cyP=new A.A("Jetzt weiterarbeiten",null,null,null,null,null,null,null,null,null,null)
+D.czf=new A.A("Grenze beim Anbieter eintragen",null,null,null,null,null,null,null,null,null,null)
+D.czw=new A.A("QA-Bewertung anfordern",null,null,null,null,null,null,null,null,null,null)
+D.czM=new A.A("Ergebnis (JARVIS)",null,C.aI,null,null,null,null,null,null,null,null)
+D.czN=new A.A("Automatik an",null,null,null,null,null,null,null,null,null,null)
+D.czZ=new A.A("Kontaktdaten anzeigen",null,null,null,null,null,null,null,null,null,null)
+D.cA_=new A.A("Wochenbericht jetzt",null,null,null,null,null,null,null,null,null,null)
+D.cA6=new A.A("Auftrag kopieren",null,null,null,null,null,null,null,null,null,null)
+D.cAd=new A.A("Die Person bekommt 14 Tage Zeit, ein Konto mit dieser E-Mail anzulegen und die Code-App einzurichten. Danach schaltest du sie hier frei. Es wird keine E-Mail verschickt: Sag ihr selbst Bescheid.",null,null,null,null,null,null,null,null,null,null)
+D.cAg=new A.A("Alle \xf6ffnen",null,null,null,null,null,null,null,null,null,null)
+D.cNZ=new A.o("risiken_hinweis",x.O)
+D.cAj=new A.A("Jedes Risiko hat einen Zust\xe4ndigen und eine Kontrolle. Einmal im Monat erinnert eine Wiedervorlage an die Durchsicht. \xc4ndern: Unternehmensged\xe4chtnis, Eintrag \xf6ffnen.",null,null,null,null,null,null,null,null,null,D.cNZ)
+D.cAD=new A.A("Testphase setzen",null,null,null,null,null,null,null,null,null,null)
+D.cB5=new A.A("Archiv einbeziehen",null,null,null,null,null,null,null,null,null,null)
+D.cBx=new A.A("Wer kann wirklich etwas ausf\xfchren? Stand aus den echten L\xe4ufen, nicht aus der Stellenbeschreibung.",null,null,null,null,null,null,null,null,null,null)
+D.cBC=new A.A("Als Vorschlag speichern",null,null,null,null,null,null,null,null,null,null)
+D.cEq=new A.o("alle_ausfuehren",x.O)
+D.cFd=new A.o("aufgabe_abnahme",x.O)
+D.cFe=new A.o("aufgabe_neu",x.O)
+D.cFf=new A.o("aufgabe_speichern",x.O)
+D.cFg=new A.o("aufgabe_titel",x.O)
+D.cFn=new A.o("automatik_schalter",x.O)
+D.cHI=new A.o("entscheidung_aktion",x.O)
+D.cHJ=new A.o("entscheidung_kommentar",x.O)
+D.cHK=new A.o("entscheidung_speichern",x.O)
+D.cI6=new A.o("gedaechtnis_suche",x.O)
+D.cIs=new A.o("grund_feld",x.O)
+D.cIt=new A.o("grund_ok",x.O)
+D.cIS=new A.o("jarvis_anbieter_grenze",x.O)
+D.cIT=new A.o("jarvis_ansicht_oeffnen",x.O)
+D.cIU=new A.o("jarvis_arbeiten",x.O)
+D.cIV=new A.o("jarvis_briefing_vorlesen",x.O)
+D.cIW=new A.o("jarvis_budget_euro",x.O)
+D.cIX=new A.o("jarvis_eingabe",x.O)
+D.cIY=new A.o("jarvis_einstellungen",x.O)
+D.cIZ=new A.o("jarvis_gespraech_beenden",x.O)
+D.cJ_=new A.o("jarvis_hinweis_spracheingabe",x.O)
+D.cJ0=new A.o("jarvis_hud_eingabe",x.O)
+D.cJ1=new A.o("jarvis_klatschen",x.O)
+D.cJ2=new A.o("jarvis_kugel",x.O)
+D.cJ3=new A.o("jarvis_notaus",x.O)
+D.cJ4=new A.o("jarvis_pegel",x.O)
+D.cJ5=new A.o("jarvis_senden",x.O)
+D.cJ6=new A.o("jarvis_starten",x.O)
+D.cJ7=new A.o("jarvis_status_hinweis",x.O)
+D.cJ8=new A.o("jarvis_stimme",x.O)
+D.cJ9=new A.o("jarvis_stimme_hinweis",x.O)
+D.cJa=new A.o("jarvis_tafel_zu",x.O)
+D.cJb=new A.o("jarvis_vertrieb_pilot",x.O)
+D.cJh=new A.o("kennzahlen_hinweis",x.O)
+D.cJi=new A.o("ki_antwort",x.O)
+D.cMS=new A.o("portal_abmelden",x.O)
+D.cPk=new A.o("testdaten",x.O)
+D.cPK=new A.o("vertrieb_preisregel",x.O)
+D.cQ5=new A.o("wiedervorlage_neu",x.O)
+D.cQk=new A.o("zeile_speichern",x.O)
 D.hP=new B.Tb(0,"bereit")
 D.lr=new B.Tb(1,"hoert")
 D.BY=new B.Tb(2,"denkt")
-D.ls=new B.Tb(3,"spricht")})();(function staticFields(){$.dqO=A.a([D.aB7,D.aAJ,D.P2,D.aBa,D.aAK,D.aBu,D.aAb,D.aBp,D.aAx],x.A)})();(function lazyInitializers(){var w=a.lazyFinal
+D.ls=new B.Tb(3,"spricht")})();(function staticFields(){$.dqO=A.a([D.aBa,D.aAM,D.P2,D.aBd,D.aAN,D.aBu,D.aAc,D.aBp,D.aAz],x.A)})();(function lazyInitializers(){var w=a.lazyFinal
 w($,"dBS","d49",()=>new B.c1O().$0())
 w($,"dBl","d3R",()=>A.an("^M\\d+ \xb7 ",!0,!1))
 w($,"dFE","cOH",()=>{var v="Finanzen \u203a Buchungen"
 return A.a([B.k7(new B.czB(),"Anzahl der Betriebe (Chef-Konto mit Betriebsdaten). Test- und Vorf\xfchrkonten z\xe4hlen nicht, au\xdfer \u201eTestdaten einblenden\u201c ist an.","betriebe","Registrierte Handwerksbetriebe","Tabelle betriebe, Kennzeichnung in betrieb_verwaltung"),B.k7(new B.czC(),"Betriebe, bei denen sich in den letzten 30 Tagen mindestens ein Konto (Chef oder Mitarbeiter) angemeldet hat.","aktiv","Aktive Kunden","Letzte Anmeldung der Konten (Supabase Auth)"),B.k7(new B.czD(),"Betriebe mit laufendem Abo beim Zahlungsdienst (Status aktiv, Probezeit beim Zahlungsdienst oder Zahlung \xfcberf\xe4llig).","zahlend","Zahlende Kunden","Tabelle zahlungs_abos (schreibt nur der Zahlungsdienst)"),B.k7(new B.czO(),"Aktive Mitarbeiter aller Betriebe (ohne Chefs). Dazu die Zahl der Konten, die sich anmelden k\xf6nnen.","mitarbeiter","Registrierte Mitarbeiter","Tabelle mitarbeiter"),B.k7(new B.czP(),"Betriebe, die sich in den letzten 30 Tagen registriert haben.","neu","Neukunden","Registrierungsdatum des Chef-Kontos"),B.k7(new B.czQ(),"(Neukunden \u2212 K\xfcndigungen der letzten 30 Tage) geteilt durch die Betriebe vor 30 Tagen, in Prozent.","wachstum","Kundenwachstum","Betriebe, K\xfcndigungen aus der Kundenverwaltung"),B.k7(new B.czR(),"Betriebe mit K\xfcndigungsdatum in den letzten 30 Tagen (in der Kundenverwaltung eingetragen oder vom Zahlungsdienst gemeldet).","kuendigungen","K\xfcndigungen","betrieb_verwaltung.gekuendigt_am"),B.k7(new B.czS(),"Gewonnene Vertriebskontakte geteilt durch alle in den letzten 90 Tagen abgeschlossenen (gewonnen oder verloren).","conversion","Conversion Rate","Vertrieb \u203a Kontakte (Phase)"),B.k7(new B.czT(),"Summe der monatlichen Abopreise aller zahlenden Betriebe, netto: Grundpreis plus Mitarbeiter mal Preis je Mitarbeiter; Jahresabos mit ihrem Monatsanteil.","mrr","Monthly Recurring Revenue (MRR)","Abos laut Zahlungsdienst, Preise aus lib/data/tarif.dart"),B.k7(new B.czU(),"MRR mal 12.","arr","Annual Recurring Revenue (ARR)","wie MRR"),B.k7(new B.czV(),"Marketingausgaben der letzten 90 Tage geteilt durch die Neukunden der letzten 90 Tage.","cac","Customer Acquisition Cost (CAC)","Finanzen \u203a Buchungen (Kategorie Marketing), Registrierungen"),B.k7(new B.czE(),"Durchschnittlicher monatlicher Deckungsbeitrag je zahlendem Kunden geteilt durch die monatliche Churn Rate.","clv","Customer Lifetime Value (CLV)","MRR, variable Kosten, Churn"),B.k7(new B.czF(),"K\xfcndigungen der letzten 30 Tage geteilt durch die zahlenden Kunden, in Prozent.","churn","Churn Rate","K\xfcndigungen, zahlende Kunden"),B.k7(new B.czG(),"Bezahlte Einnahmen des laufenden Monats laut Buchungen, netto, ohne R\xfcckerstattungen. Verlauf unter \u201eFinanzen\u201c.","umsatz","Umsatz diesen Monat",v),B.k7(new B.czH(),"Ausgaben des laufenden Monats laut Buchungen (netto). Dazu die gemessenen KI-Kosten aller Betriebe in US-Dollar.","kosten","Laufende Betriebskosten","Finanzen \u203a Buchungen, KI-Z\xe4hler (ki_budget_betrieb)"),B.k7(new B.czI(),"Einnahmen des laufenden Monats minus variable Kosten (Kategorien KI, Speicher, Zahlungsgeb\xfchren) laut Buchungen.","deckungsbeitrag","Deckungsbeitrag",v),B.k7(new B.czJ(),"Einnahmen minus alle Ausgaben des laufenden Monats.","profit","Profitabilit\xe4t",v),B.k7(new B.czK(),"Dateien (Fotos, Nachweise) und Datenbank, jeweils gegen die Grenze des heutigen Supabase-Tarifs.","speicher","Speicherverbrauch","storage.objects, pg_database_size"),B.k7(new B.czL(),"Datenbankgr\xf6\xdfe in Prozent der Tarifgrenze. Prozessor und Arbeitsspeicher zeigt nur das Supabase-Dashboard (Reports).","auslastung","Systemauslastung","pg_database_size"),B.k7(new B.czM(),"Tickets mit Status offen, in Arbeit oder wartet.","support","Offene Supportanfragen","Support \u203a Tickets"),B.k7(new B.czN(),"Fehlgeschlagene n\xe4chtliche L\xe4ufe (pg_cron) und KI-Aufrufe mit Fehler in den letzten 7 Tagen. Verf\xfcgbarkeit von au\xdfen wird noch nicht gemessen.","stoerungen","Technische St\xf6rungen","cron.job_run_details, ki_aufrufe")],A.av("z<am7>"))})})()};
-(a=>{a["oEFih/1gppDsPExl2LR/G8z28cs="]=a.current})($__dart_deferred_initializers__);
+(a=>{a["FlVWkwGblBReHa/7wb1FL2zSmwg="]=a.current})($__dart_deferred_initializers__);
