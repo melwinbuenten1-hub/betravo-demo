@@ -124,6 +124,24 @@ function wav(daten, rate) {
   return new Blob([v.buffer], { type: 'audio/wav' });
 }
 
+// Lautstärke-Hülle für die Kugel: ein Wert (0 bis 1) je 25 ms, damit sie
+// sich mit der Stimme bewegt. Wird aus denselben Tonwerten gerechnet.
+const HUELLE_MS = 25;
+function huelle(daten, rate) {
+  const schritt = Math.max(1, Math.round(rate * HUELLE_MS / 1000));
+  const werte = new Float32Array(Math.ceil(daten.length / schritt));
+  let hoechst = 1e-6;
+  for (let i = 0; i < werte.length; i++) {
+    let summe = 0;
+    const a = i * schritt, b = Math.min(daten.length, a + schritt);
+    for (let j = a; j < b; j++) summe += daten[j] * daten[j];
+    werte[i] = Math.sqrt(summe / Math.max(1, b - a));
+    if (werte[i] > hoechst) hoechst = werte[i];
+  }
+  for (let i = 0; i < werte.length; i++) werte[i] = Math.min(1, werte[i] / hoechst);
+  return werte;
+}
+
 async function sprich(text) {
   await laden();
   const ids = await lautschrift(text.trim());
@@ -137,7 +155,8 @@ async function sprich(text) {
     ein.sid = new ort.Tensor('int64', BigInt64Array.from([0n]), [1]);
   }
   const { output } = await sitzung.run(ein);
-  return wav(output.data, konfig.audio.sample_rate);
+  const rate = konfig.audio.sample_rate;
+  return { wav: wav(output.data, rate), huelle: huelle(output.data, rate) };
 }
 
 // Sätze nacheinander rechnen (eine Sitzung, keine Überholer).
@@ -149,7 +168,7 @@ self.onmessage = (e) => {
       (err) => self.postMessage({ typ: 'fehler', id: -1, text: String(err) }));
   } else if (m.typ === 'sprich') {
     kette = kette.then(() => sprich(m.text).then(
-      (w) => self.postMessage({ typ: 'wav', id: m.id, wav: w }),
+      (w) => self.postMessage({ typ: 'wav', id: m.id, wav: w.wav, huelle: w.huelle }),
       (err) => self.postMessage({ typ: 'fehler', id: m.id, text: String(err) })));
   }
 };
