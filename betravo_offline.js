@@ -7,6 +7,12 @@
 // zuletzt gespeicherte Fassung.
 'use strict';
 
+// Produktname aus der zentralen Quelle (marke/marke.json → web/marke.js).
+// Fehlt die Datei (alter Cache), bleibt der Titel leer statt falsch.
+try { importScripts('marke.js'); } catch (_) {}
+const TITEL = (self.MARKE && self.MARKE.mitteilungTitel) || '';
+
+// Technische Kennung (Cache-Name): bleibt bei einer Umbenennung gleich.
 const ABLAGE = 'betravo-app-v1';
 const WARTEN_MS = 4000;
 
@@ -14,7 +20,7 @@ self.addEventListener('install', (e) => {
   self.skipWaiting();
   e.waitUntil(
     caches.open(ABLAGE).then((c) =>
-      Promise.all(['./', 'index.html', 'flutter_bootstrap.js', 'manifest.json']
+      Promise.all(['./', 'index.html', 'flutter_bootstrap.js', 'manifest.json', 'marke.js']
         .map((u) => c.add(u).catch(() => {}))),
     ),
   );
@@ -93,27 +99,69 @@ self.addEventListener('message', (e) => {
 // (Einsatzplan oder Baustellen-Chat; das Gerät weiß nicht, welches);
 // der Text steht hier, in der Sprache des Geräts. Kein Kunde, kein Ort.
 const PUSH_TEXTE = {
-  de: ['betravo', 'Neues im Einsatzplan oder im Baustellen-Chat.'],
-  en: ['betravo', 'News in your schedule or site chat.'],
-  tr: ['betravo', 'İş planında veya şantiye sohbetinde yenilik var.'],
-  pl: ['betravo', 'Nowości w planie pracy lub na czacie budowy.'],
-  ro: ['betravo', 'Noutăți în planul de lucru sau în chatul de șantier.'],
-  ru: ['betravo', 'Новое в плане работ или в чате объекта.'],
-  uk: ['betravo', 'Нове в плані робіт або в чаті об\'єкта.'],
-  ar: ['betravo', 'جديد في جدول العمل أو في محادثة الموقع.'],
+  de: [TITEL, 'Neues im Einsatzplan oder im Baustellen-Chat.'],
+  en: [TITEL, 'News in your schedule or site chat.'],
+  tr: [TITEL, 'İş planında veya şantiye sohbetinde yenilik var.'],
+  pl: [TITEL, 'Nowości w planie pracy lub na czacie budowy.'],
+  ro: [TITEL, 'Noutăți în planul de lucru sau în chatul de șantier.'],
+  ru: [TITEL, 'Новое в плане работ или в чате объекта.'],
+  uk: [TITEL, 'Нове в плані робіт або в чаті об\'єкта.'],
+  ar: [TITEL, 'جديد في جدول العمل أو في محادثة الموقع.'],
 };
 
-self.addEventListener('push', (e) => {
+// Geräte, die im Betreiber-Portal für JARVIS-Meldungen angemeldet wurden,
+// tragen eine Markierung (Cache „betravo-geraet“, gesetzt von
+// betravoPush.anmeldenBetreiber in index.html). Die Mitteilung bleibt leer;
+// nur der Text auf dem Gerät ist ein anderer. Ohne Markierung: genau wie
+// bisher (Kunden und Mitarbeiter).
+const GERAET = 'betravo-geraet';
+const GERAET_SCHLUESSEL = 'betravo-geraet-rolle';
+const BETREIBER_TEXTE = {
+  de: ['JARVIS', 'Neue Meldung im Betreiber-Portal. Bitte im Portal ansehen.'],
+  en: ['JARVIS', 'New message in the operator portal.'],
+};
+
+async function geraetRolle() {
+  try {
+    const c = await caches.open(GERAET);
+    const r = await c.match(new URL(GERAET_SCHLUESSEL, self.registration.scope).href);
+    return r ? (await r.text()).trim() : '';
+  } catch (_) {
+    return '';
+  }
+}
+
+function kundenMitteilung() {
   const sprache = (self.navigator.language || 'de').slice(0, 2);
   const [titel, text] = PUSH_TEXTE[sprache] || PUSH_TEXTE.de;
-  e.waitUntil(self.registration.showNotification(titel, {
+  return self.registration.showNotification(titel, {
     body: text,
     icon: 'icons/Icon-192.png',
-    badge: 'icons/Icon-192.png',
+    // Android zeigt das Badge einfarbig: Bildmarke weiß auf transparent.
+    badge: 'icons/badge-96.png',
     tag: 'betravo-einsatzplan',
     // Gleiche Mitteilung ersetzt die alte still: kein Dauerklingeln.
     renotify: false,
-  }));
+  });
+}
+
+function betreiberMitteilung() {
+  const sprache = (self.navigator.language || 'de').slice(0, 2);
+  const [titel, text] = BETREIBER_TEXTE[sprache] || BETREIBER_TEXTE.de;
+  return self.registration.showNotification(titel, {
+    body: text,
+    icon: 'icons/Icon-192.png',
+    badge: 'icons/badge-96.png',
+    // Eigener Tag: ersetzt keine Kunden-Mitteilung; jede neue Meldung
+    // klingelt wieder (wichtige Meldungen, z. B. Fehler oder Blockade).
+    tag: 'betravo-betreiber',
+    renotify: true,
+  });
+}
+
+self.addEventListener('push', (e) => {
+  e.waitUntil(geraetRolle().then((rolle) =>
+    rolle === 'betreiber' ? betreiberMitteilung() : kundenMitteilung()));
 });
 
 self.addEventListener('notificationclick', (e) => {
